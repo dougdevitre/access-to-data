@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Access to Data: one source",
+  "description": "One open data source: what it is, how to reach it, what its license says and what to be careful about.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "summary", "publisher", "topics", "coverage", "home_page", "data", "access", "license", "credit", "trust_level", "updates", "care_note", "personal_data", "checked"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "The file name without .json." },
+    "name": { "type": "string", "minLength": 3, "maxLength": 80 },
+    "summary": { "type": "string", "minLength": 20, "maxLength": 300, "description": "What the source holds, in plain words." },
+    "publisher": { "type": "string", "minLength": 2 },
+    "topics": {
+      "type": "array", "minItems": 1, "uniqueItems": true,
+      "items": { "enum": ["benefits", "boundaries", "buildings", "business", "civics", "coast", "education", "environment", "food", "health", "housing", "imagery", "internet", "jobs", "land", "population", "recycling", "safety", "transit", "weather"] }
+    },
+    "coverage": {
+      "type": "object", "additionalProperties": false, "required": ["level", "places"],
+      "properties": {
+        "level": { "enum": ["city", "region", "state", "country", "global"] },
+        "places": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 2 } }
+      }
+    },
+    "home_page": { "$ref": "#/$defs/link", "description": "The publisher's own page about the source." },
+    "data": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["label", "url", "format", "tested"],
+        "properties": {
+          "label": { "type": "string", "minLength": 3 },
+          "url": { "$ref": "#/$defs/link" },
+          "format": { "type": "string", "minLength": 2 },
+          "note": { "type": "string" },
+          "tested": { "anyOf": [{ "type": "string", "format": "date" }, { "type": "null" }], "description": "The day this address last answered us, or null when we have not tried it." }
+        }
+      }
+    },
+    "access": {
+      "type": "object", "additionalProperties": false, "required": ["kind"],
+      "properties": {
+        "kind": { "enum": ["open", "free_key", "free_login", "on_request", "paid"] },
+        "sign_up_url": { "$ref": "#/$defs/link" },
+        "note": { "type": "string" }
+      }
+    },
+    "license": {
+      "type": "object", "additionalProperties": false, "required": ["name", "url", "basis", "commercial_use"],
+      "properties": {
+        "name": { "type": "string", "minLength": 3 },
+        "url": { "anyOf": [{ "$ref": "#/$defs/link" }, { "type": "null" }], "description": "The page where the terms can be read." },
+        "basis": { "enum": ["publisher_page", "official_listing", "to_confirm"], "description": "Where we read the terms: the publisher's own page, another official catalog, or not confirmed yet." },
+        "commercial_use": { "enum": ["yes", "conditions", "no", "unconfirmed"] },
+        "note": { "type": "string" }
+      }
+    },
+    "credit": {
+      "type": "object", "additionalProperties": false, "required": ["text", "required"],
+      "properties": {
+        "text": { "type": "string", "minLength": 5 },
+        "required": { "type": "boolean", "description": "True when the terms ask for credit. We suggest it either way." }
+      }
+    },
+    "trust_level": { "enum": ["official_record", "official_estimate", "research_model", "community"] },
+    "updates": { "enum": ["live", "daily", "weekly", "monthly", "yearly", "occasional", "one_time", "not_stated"] },
+    "care_note": { "type": "string", "minLength": 20, "description": "The mistake a careful person could still make with this source." },
+    "personal_data": {
+      "type": "object", "additionalProperties": false, "required": ["level", "note"],
+      "properties": {
+        "level": { "enum": ["none", "places", "personal"], "description": "personal: the files hold names, home addresses or contact details of people." },
+        "note": { "type": "string", "minLength": 5 }
+      }
+    },
+    "checked": {
+      "type": "object", "additionalProperties": false, "required": ["date", "method", "pages"],
+      "properties": {
+        "date": { "type": "string", "format": "date" },
+        "method": { "enum": ["person", "ai_reader", "automatic_request"], "description": "ai_reader: an AI assistant read the pages through a web reader, which may use a stored copy." },
+        "pages": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/link" } },
+        "note": { "type": "string" }
+      }
+    }
+  },
+  "$defs": { "link": { "type": "string", "format": "uri", "pattern": "^https://" } }
+}
