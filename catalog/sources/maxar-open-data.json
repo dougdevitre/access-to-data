@@ -1,9 +1,9 @@
 {
   "$schema": "../schema.json",
   "id": "maxar-open-data",
-  "name": "Disaster images (Maxar Open Data)",
+  "name": "Disaster images (Vantor Open Data, formerly Maxar)",
   "summary": "Very clear satellite pictures from before and after major disasters, shared to help with rescue and recovery.",
-  "publisher": "Maxar",
+  "publisher": "Vantor (formerly Maxar)",
   "topics": [
     "safety",
     "imagery"
@@ -14,13 +14,20 @@
       "Worldwide"
     ]
   },
-  "home_page": "https://www.maxar.com/open-data",
+  "home_page": "https://vantor.com/company/open-data-program/",
   "data": [
     {
-      "label": "AWS open data page, with file addresses",
-      "url": "https://registry.opendata.aws/maxar-open-data",
+      "label": "Newer images: AWS open data page, with file addresses",
+      "url": "https://registry.opendata.aws/vantor-open-data/",
       "format": "Web page. Files are cloud-ready GeoTIFF",
       "note": "You do not need an AWS account.",
+      "tested": null
+    },
+    {
+      "label": "Older images: AWS open data page, with file addresses",
+      "url": "https://registry.opendata.aws/maxar-open-data",
+      "format": "Web page. Files are cloud-ready GeoTIFF tiles",
+      "note": "Some older images may move to the newer set.",
       "tested": null
     }
   ],
@@ -29,12 +36,13 @@
   },
   "license": {
     "name": "Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0)",
-    "url": "https://registry.opendata.aws/maxar-open-data",
-    "basis": "official_listing",
-    "commercial_use": "no"
+    "url": "https://vantor.com/company/open-data-program/",
+    "basis": "publisher_page",
+    "commercial_use": "no",
+    "note": "The program's page and both AWS pages name this license."
   },
   "credit": {
-    "text": "Source: Maxar Open Data Program, CC BY-NC 4.0",
+    "text": "Source: Vantor Open Data Program, CC BY-NC 4.0",
     "required": true
   },
   "trust_level": "official_record",
@@ -48,7 +56,10 @@
     "date": "2026-12-25",
     "method": "ai_reader",
     "pages": [
+      "https://registry.opendata.aws/vantor-open-data/",
+      "https://vantor.com/company/open-data-program/",
       "https://registry.opendata.aws/maxar-open-data"
-    ]
+    ],
+    "note": "The first page was read through a web reader. The others were read as search excerpts."
   }
 }

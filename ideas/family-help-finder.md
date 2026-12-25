@@ -10,10 +10,10 @@ WIC offices, Head Start programs and health centers near a place, on one page.
 | Source | Access | Commercial use | Personal details |
 |---|---|---|---|
 | [WIC offices and stores, Missouri](../catalog/sources/mo-wic-offices.json) | No key | Not confirmed | Places and addresses |
-| [Head Start locations](../catalog/sources/ohs-head-start-locations.json) | No key | With conditions | Places and addresses |
+| [Head Start locations](../catalog/sources/ohs-head-start-locations.json) | No key | Not confirmed | Places and addresses |
 | [Federally funded health centers](../catalog/sources/hrsa-health-centers.json) | No key | Yes | Places and addresses |
 
-**Ask first:** we could not confirm the reuse terms for WIC offices and stores, Missouri. Read each entry and ask the publisher before you republish the data.
+**Ask first:** we could not confirm the reuse terms for WIC offices and stores, Missouri; Head Start locations. Read each entry and ask the publisher before you republish the data.
 <!-- END GENERATED: facts -->
 
 ## The problem
@@ -40,7 +40,7 @@ Parents of young children, home visitors, school staff and caseworkers.
 - Keep the chosen place out of the part of the web address that your server sees. For example, put it after a `#`.
 - Head Start sites are places with young children. Do not add photos, schedules or staff names.
 - This is not for emergencies. Keep 911 and 988 on the page.
-- Head Start's listing names a license with a share-alike rule. If you publish a changed copy of that list, read the license first.
+- We could not confirm the license of the Head Start list. Ask the Office of Head Start before you publish a changed copy.
 
 ## A small first version
 

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { describe, test } from 'node:test';
 import { readEntries } from '../scripts/catalog.ts';
-import { catalogTargets, checkAll, checkOne, joined, judge, judgeService, pageTargets, report, type Result, type Target } from '../scripts/links.ts';
+import { catalogTargets, checkAll, checkOne, chosen, joined, judge, judgeService, pageTargets, report, type Result, type Target } from '../scripts/links.ts';
 
 const target = (url: string, kind: Target['kind'] = 'page'): Target => ({ url, kind, where: ['test'] });
 interface Call { url: string; method: string }
@@ -25,6 +25,12 @@ describe('which links are checked', () => {
     const urls = joined(catalogTargets(sources)).map((t) => t.url);
     assert.equal(new Set(urls).size, urls.length);
     for (const s of sources) for (const d of s.data) assert.ok(urls.includes(d.url.split('#')[0]!), d.url);
+  });
+  test('only the entries that changed, when they are named', () => {
+    const entries = readEntries();
+    assert.equal(chosen(entries, []).length, entries.length);
+    assert.deepEqual(chosen(entries, ['catalog/sources/fdic-bank-branches.json']).map((e) => e.source.id), ['fdic-bank-branches']);
+    assert.deepEqual(chosen(entries, ['none']), []);
   });
   test('web links on a page, and not links inside the repo', () => {
     assert.deepEqual(pageTargets('a.md', '[x](https://example.org/a) [y](README.md) [z](http://example.org)').map((t) => t.url), ['https://example.org/a']);

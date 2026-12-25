@@ -131,12 +131,12 @@
       },
       "accrualPeriodicity": "annually",
       "accessRights": "Public. No key.",
-      "license": "https://catalog.data.gov/dataset/places-local-data-for-better-health-census-tract-data-2024-release",
+      "license": "https://catalog.data.gov/dataset/places-local-data-for-better-health-census-tract-data-2025-release",
       "rights": [
-        "License: Open Database License, as listed on data.gov.",
-        "This license asks for credit, and asks you to share a changed database under the same license. Government data is often in the public domain, so ask CDC (places@cdc.gov) if the difference matters to you.",
-        "Commercial use: with conditions.",
-        "Credit (required): Source: Centers for Disease Control and Prevention, PLACES"
+        "License: Public domain, as listed on data.gov.",
+        "The listing says that no rights are reserved. An older listing for the 2024 release, now gone, named a different license.",
+        "Commercial use: yes.",
+        "Credit: Source: Centers for Disease Control and Prevention, PLACES"
       ],
       "spatial": [
         {
@@ -1011,10 +1011,16 @@
       "distribution": [
         {
           "@type": "Distribution",
-          "title": "Public data API",
-          "accessURL": "https://broadbandmap.fcc.gov/api/public/map",
-          "format": "JSON and zipped CSV, with your login",
-          "description": "Send your username and token as request headers. Never put them in web page code."
+          "title": "Public data API: list of dates",
+          "accessURL": "https://broadbandmap.fcc.gov/api/public/map/listAsOfDates",
+          "format": "JSON, with your login",
+          "description": "Start here. Send your username and token as request headers, up to 10 times a minute. Never put them in web page code."
+        },
+        {
+          "@type": "Distribution",
+          "title": "How the API works",
+          "accessURL": "https://www.fcc.gov/sites/default/files/bdc-public-data-api-spec.pdf",
+          "format": "PDF"
         }
       ]
     },
@@ -1206,10 +1212,10 @@
       },
       "accrualPeriodicity": "annually",
       "accessRights": "Public. No key.",
-      "license": "https://catalog-old.data.gov/dataset/national-bridge-inventory-abd5a",
+      "license": "https://catalog.data.gov/dataset/national-bridge-inventory-2839c",
       "rights": [
-        "License: Public domain, as listed on data.gov.",
-        "One data.gov listing names the public domain. Another gives no license.",
+        "License: U.S. government work, CC0 1.0, as listed on data.gov.",
+        "The listing links to the U.S. government works page and gives CC0 1.0 as the rights.",
         "Commercial use: yes.",
         "Credit: Source: Federal Highway Administration, National Bridge Inventory"
       ],
@@ -1225,6 +1231,13 @@
           "title": "Map service",
           "accessURL": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Bridge_Inventory/FeatureServer/0",
           "format": "ArcGIS feature service (JSON)"
+        },
+        {
+          "@type": "Distribution",
+          "title": "All bridges, CSV",
+          "accessURL": "https://data.transportation.gov/api/v3/views/pced-83j4/export.csv?accessType=DOWNLOAD",
+          "format": "CSV",
+          "description": "A large file with every bridge in the country."
         },
         {
           "@type": "Distribution",
@@ -1362,7 +1375,7 @@
     {
       "@type": "Dataset",
       "identifier": "global-forest-watch",
-      "title": "Tree cover loss (Global Forest Watch)",
+      "title": "Tree cover loss (Global Nature Watch)",
       "description": "Where trees taller than 5 meters were lost each year from 2001 to 2025, in 30-meter squares. Take care: Loss is not the same as deforestation. It also counts fires, storms and planted trees that are cut and grow back. The method changed over the years, so be careful with long trends. Do not accuse a landowner.",
       "publisher": {
         "@type": "Organization",
@@ -1374,16 +1387,17 @@
       ],
       "landingPage": {
         "@type": "Document",
-        "title": "Tree cover loss (Global Forest Watch)",
-        "accessURL": "https://www.globalforestwatch.org"
+        "title": "Tree cover loss (Global Nature Watch)",
+        "accessURL": "https://globalnaturewatch.org/"
       },
       "accrualPeriodicity": "annually",
       "accessRights": "Public. No key.",
       "license": "https://data-api.globalforestwatch.org/dataset/umd_tree_cover_loss",
       "rights": [
         "License: Creative Commons Attribution 4.0 (CC BY 4.0).",
+        "Global Nature Watch is the new name of Global Forest Watch, since September 2026. The data address still uses the old name and may change.",
         "Commercial use: yes.",
-        "Credit (required): Source: Hansen/UMD/Google/USGS/NASA, accessed through Global Forest Watch"
+        "Credit (required): Source: Hansen/UMD/Google/USGS/NASA, accessed through Global Nature Watch"
       ],
       "spatial": [
         {
@@ -1868,11 +1882,11 @@
     {
       "@type": "Dataset",
       "identifier": "maxar-open-data",
-      "title": "Disaster images (Maxar Open Data)",
+      "title": "Disaster images (Vantor Open Data, formerly Maxar)",
       "description": "Very clear satellite pictures from before and after major disasters, shared to help with rescue and recovery. Take care: It covers only some disasters. A picture can be hours or days old, so do not use it to send people into an area. Follow local emergency officials, and keep 911 first.",
       "publisher": {
         "@type": "Organization",
-        "name": "Maxar"
+        "name": "Vantor (formerly Maxar)"
       },
       "keyword": [
         "safety",
@@ -1880,16 +1894,17 @@
       ],
       "landingPage": {
         "@type": "Document",
-        "title": "Disaster images (Maxar Open Data)",
-        "accessURL": "https://www.maxar.com/open-data"
+        "title": "Disaster images (Vantor Open Data, formerly Maxar)",
+        "accessURL": "https://vantor.com/company/open-data-program/"
       },
       "accrualPeriodicity": "irregular",
       "accessRights": "Public. No key.",
-      "license": "https://registry.opendata.aws/maxar-open-data",
+      "license": "https://vantor.com/company/open-data-program/",
       "rights": [
         "License: Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0).",
+        "The program's page and both AWS pages name this license.",
         "Commercial use: no.",
-        "Credit (required): Source: Maxar Open Data Program, CC BY-NC 4.0"
+        "Credit (required): Source: Vantor Open Data Program, CC BY-NC 4.0"
       ],
       "spatial": [
         {
@@ -1900,10 +1915,17 @@
       "distribution": [
         {
           "@type": "Distribution",
-          "title": "AWS open data page, with file addresses",
-          "accessURL": "https://registry.opendata.aws/maxar-open-data",
+          "title": "Newer images: AWS open data page, with file addresses",
+          "accessURL": "https://registry.opendata.aws/vantor-open-data/",
           "format": "Web page. Files are cloud-ready GeoTIFF",
           "description": "You do not need an AWS account."
+        },
+        {
+          "@type": "Distribution",
+          "title": "Older images: AWS open data page, with file addresses",
+          "accessURL": "https://registry.opendata.aws/maxar-open-data",
+          "format": "Web page. Files are cloud-ready GeoTIFF tiles",
+          "description": "Some older images may move to the newer set."
         }
       ]
     },
@@ -2203,7 +2225,7 @@
       "landingPage": {
         "@type": "Document",
         "title": "WIC offices and stores, Missouri",
-        "accessURL": "https://health.mo.gov/living/families/wic/families/"
+        "accessURL": "https://health.mo.gov/families/women-infants-children-wic/wic-families"
       },
       "accrualPeriodicity": "unknown",
       "accessRights": "Public. No key.",
@@ -2462,10 +2484,10 @@
       },
       "accrualPeriodicity": "annually",
       "accessRights": "Public. No key.",
-      "license": "https://catalog.data.gov/dataset/public-school-characteristics-2020-21",
+      "license": "https://catalog.data.gov/dataset/public-school-characteristics-2024-25",
       "rights": [
         "License: Public domain, as listed on data.gov.",
-        "NCES says in its data.gov listings that the information in these files is in the public domain.",
+        "The listing says that all information in the file is in the public domain.",
         "Commercial use: yes.",
         "Credit: Source: National Center for Education Statistics, EDGE"
       ],
@@ -2484,9 +2506,15 @@
         },
         {
           "@type": "Distribution",
-          "title": "Current schools, download page",
-          "accessURL": "https://data-nces.opendata.arcgis.com/datasets/nces::public-school-characteristics-current-1",
+          "title": "2024-25 schools, download page",
+          "accessURL": "https://data-nces.opendata.arcgis.com/datasets/nces::public-school-characteristics-2024-25",
           "format": "Web page with downloads"
+        },
+        {
+          "@type": "Distribution",
+          "title": "2024-25 schools, CSV",
+          "accessURL": "https://data-nces.opendata.arcgis.com/api/download/v1/items/b05af34a43c44a9b86ab45534e9f2724/csv?layers=1",
+          "format": "CSV"
         }
       ]
     },
@@ -2644,12 +2672,11 @@
       },
       "accrualPeriodicity": "daily",
       "accessRights": "Public. No key.",
-      "license": "https://catalog.data.gov/dataset/office-of-head-start-ohs-head-start-center-locations-search-tool",
       "rights": [
-        "License: Open Database License 1.0, as listed on data.gov.",
-        "The publisher's own page states no license. The data.gov listing names ODbL 1.0, which asks for credit and asks you to share a changed database under the same license.",
-        "Commercial use: with conditions.",
-        "Credit (required): Source: Office of Head Start, Head Start Service Location Datasets"
+        "We could not confirm the reuse terms. Ask the publisher before you republish this data.",
+        "The data.gov listing marks the data as public and names no license. An older listing, now gone, named the Open Database License 1.0, which has a share-alike rule. Ask the Office of Head Start before you publish a changed copy.",
+        "Commercial use: not confirmed.",
+        "Credit: Source: Office of Head Start, Head Start Service Location Datasets"
       ],
       "spatial": [
         {
@@ -4127,7 +4154,7 @@
       },
       "accrualPeriodicity": "daily",
       "accessRights": "Public. Free login. You need a free USGS login to download. Sign up: https://earthexplorer.usgs.gov",
-      "license": "https://usgs.gov/faqs/are-landsat-data-cloud-still-considered-be-within-public-domain",
+      "license": "https://www.usgs.gov/faqs/are-landsat-data-cloud-still-considered-be-within-public-domain",
       "rights": [
         "License: Public domain.",
         "USGS says you do not need permission. It asks you to name it as the source.",

@@ -1,7 +1,7 @@
 {
   "$schema": "../schema.json",
   "id": "global-forest-watch",
-  "name": "Tree cover loss (Global Forest Watch)",
+  "name": "Tree cover loss (Global Nature Watch)",
   "summary": "Where trees taller than 5 meters were lost each year from 2001 to 2025, in 30-meter squares.",
   "publisher": "University of Maryland and World Resources Institute",
   "topics": [
@@ -14,7 +14,7 @@
       "Worldwide"
     ]
   },
-  "home_page": "https://www.globalforestwatch.org",
+  "home_page": "https://globalnaturewatch.org/",
   "data": [
     {
       "label": "Dataset page (API)",
@@ -30,10 +30,11 @@
     "name": "Creative Commons Attribution 4.0 (CC BY 4.0)",
     "url": "https://data-api.globalforestwatch.org/dataset/umd_tree_cover_loss",
     "basis": "publisher_page",
-    "commercial_use": "yes"
+    "commercial_use": "yes",
+    "note": "Global Nature Watch is the new name of Global Forest Watch, since September 2026. The data address still uses the old name and may change."
   },
   "credit": {
-    "text": "Source: Hansen/UMD/Google/USGS/NASA, accessed through Global Forest Watch",
+    "text": "Source: Hansen/UMD/Google/USGS/NASA, accessed through Global Nature Watch",
     "required": true
   },
   "trust_level": "research_model",
@@ -48,8 +49,9 @@
     "method": "ai_reader",
     "pages": [
       "https://data-api.globalforestwatch.org/dataset/umd_tree_cover_loss",
+      "https://www.wri.org/news/release-global-forest-watch-becomes-global-nature-watch-expanding-cover-more-land-ecosystems",
       "https://www.globalforestwatch.org/blog/data-and-tools/2025-tree-cover-loss-data-explained/"
     ],
-    "note": "Read as search excerpts."
+    "note": "The first page was read through a web reader. The others were read as search excerpts."
   }
 }

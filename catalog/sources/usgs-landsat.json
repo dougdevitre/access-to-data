@@ -30,7 +30,7 @@
   },
   "license": {
     "name": "Public domain",
-    "url": "https://usgs.gov/faqs/are-landsat-data-cloud-still-considered-be-within-public-domain",
+    "url": "https://www.usgs.gov/faqs/are-landsat-data-cloud-still-considered-be-within-public-domain",
     "basis": "publisher_page",
     "commercial_use": "yes",
     "note": "USGS says you do not need permission. It asks you to name it as the source."
@@ -50,7 +50,7 @@
     "date": "2026-12-25",
     "method": "ai_reader",
     "pages": [
-      "https://usgs.gov/faqs/are-landsat-data-cloud-still-considered-be-within-public-domain",
+      "https://www.usgs.gov/faqs/are-landsat-data-cloud-still-considered-be-within-public-domain",
       "https://www.usgs.gov/centers/eros/data-citation"
     ],
     "note": "Read as search excerpts. The login detail comes from an earlier Access To list."

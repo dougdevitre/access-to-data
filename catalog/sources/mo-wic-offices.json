@@ -15,7 +15,7 @@
       "Missouri"
     ]
   },
-  "home_page": "https://health.mo.gov/living/families/wic/families/",
+  "home_page": "https://health.mo.gov/families/women-infants-children-wic/wic-families",
   "data": [
     {
       "label": "State map service: layer 0 offices, layer 1 stores",
@@ -51,7 +51,7 @@
     "method": "ai_reader",
     "pages": [
       "https://gis.mo.gov/arcgis/rest/services/DHSS/WIC/MapServer",
-      "https://health.mo.gov/living/families/wic/families/",
+      "https://health.mo.gov/families/women-infants-children-wic/wic-families",
       "https://mo.gov/data-policy"
     ],
     "note": "The first two pages were read as search excerpts. A 2020 date appears on the store layer, so check how current it is."
