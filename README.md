@@ -14,7 +14,7 @@ Part of the [Access To](https://github.com/dougdevitre/access-to) civic tech pro
 ## The catalog
 
 <!-- BEGIN GENERATED: catalog (npm run build) -->
-**76 sources**
+**96 sources**
 
 | Source | Publisher | Covers | Access | Commercial use | Last checked |
 |---|---|---|---|---|---|
@@ -23,9 +23,11 @@ Part of the [Access To](https://github.com/dougdevitre/access-to) civic tech pro
 | [American Community Survey, 5-year estimates](catalog/sources/census-acs5.json) | U.S. Census Bureau | United States | Free key | With conditions | 2026-12-25 |
 | [Bank branches](catalog/sources/fdic-bank-branches.json) | Federal Deposit Insurance Corporation (FDIC) | United States | No key | Yes | 2026-12-25 |
 | [Belize 2022 Population and Housing Census](catalog/sources/belize-census-2022.json) | Statistical Institute of Belize | Belize | No key | No | 2026-12-25 |
+| [Bike lanes and paths, City of St. Louis](catalog/sources/stl-bike-routes.json) | City of St. Louis, Traffic and bicycling program | City of St. Louis, Missouri | No key | Not confirmed | 2026-12-25 |
 | [Bridges and their condition](catalog/sources/fhwa-bridges.json) | Federal Highway Administration | United States | No key | Yes | 2026-12-25 |
 | [Brownfields program properties](catalog/sources/epa-brownfields.json) | U.S. Environmental Protection Agency | United States | No key | Yes | 2026-12-25 |
 | [Building outlines, worldwide (Microsoft)](catalog/sources/microsoft-building-footprints.json) | Microsoft | Worldwide | No key | Yes | 2026-12-25 |
+| [City trees, City of St. Louis](catalog/sources/stl-city-trees.json) | City of St. Louis, Forestry Division | City of St. Louis, Missouri | No key | Not confirmed | 2026-12-25 |
 | [Daily land measures (MODIS)](catalog/sources/nasa-modis-land.json) | NASA | Worldwide | Free login | Yes | 2026-12-25 |
 | [DeepSat SAT-4 and SAT-6 training images](catalog/sources/deepsat-training-set.json) | Louisiana State University and NASA Ames researchers | United States | No key | Not confirmed | 2026-12-25 |
 | [Disaster declarations](catalog/sources/fema-disaster-declarations.json) | Federal Emergency Management Agency (FEMA) | United States | No key | With conditions | 2026-12-25 |
@@ -40,7 +42,9 @@ Part of the [Access To](https://github.com/dougdevitre/access-to) civic tech pro
 | [Farmers markets](catalog/sources/usda-farmers-markets.json) | USDA Agricultural Marketing Service | United States | Free key | Not confirmed | 2026-12-25 |
 | [Federally funded health centers](catalog/sources/hrsa-health-centers.json) | Health Resources and Services Administration (HRSA) | United States | No key | Yes | 2026-12-25 |
 | [FEMA flood zones (National Flood Hazard Layer)](catalog/sources/fema-flood-zones.json) | Federal Emergency Management Agency (FEMA) | United States | No key | Not confirmed | 2026-12-25 |
+| [Firehouses, City of St. Louis](catalog/sources/stl-firehouses.json) | City of St. Louis, Fire Department | City of St. Louis, Missouri | No key | Not confirmed | 2026-12-25 |
 | [Flood insurance claims](catalog/sources/fema-flood-insurance-claims.json) | Federal Emergency Management Agency (FEMA) | United States | No key | With conditions | 2026-12-25 |
+| [Free Wi-Fi in parks, City of St. Louis](catalog/sources/stl-park-wifi.json) | City of St. Louis, Community Development Administration | City of St. Louis, Missouri | No key | Not confirmed | 2026-12-25 |
 | [Global Building Atlas](catalog/sources/global-building-atlas.json) | Technical University of Munich | Worldwide | No key | No | 2026-12-25 |
 | [Global Human Settlement Layer](catalog/sources/jrc-human-settlement.json) | European Commission, Joint Research Centre | Worldwide | No key | Yes | 2026-12-25 |
 | [Global Mangrove Watch](catalog/sources/global-mangrove-watch.json) | Aberystwyth University, soloEO, Wetlands International, The Nature Conservancy and JAXA | Worldwide | No key | Yes | 2026-12-25 |
@@ -52,28 +56,39 @@ Part of the [Access To](https://github.com/dougdevitre/access-to) civic tech pro
 | [Internet service reported by providers (National Broadband Map)](catalog/sources/fcc-broadband-map.json) | Federal Communications Commission (FCC) | United States | Free login | Not confirmed | 2026-12-25 |
 | [Jobs by where people work and live (LODES)](catalog/sources/census-lodes.json) | U.S. Census Bureau, LEHD program | United States | No key | Not confirmed | 2026-12-25 |
 | [Kontur Population](catalog/sources/kontur-population.json) | Kontur, through the Humanitarian Data Exchange | Worldwide | No key | Yes | 2026-12-25 |
+| [Land bank property (LRA), City of St. Louis](catalog/sources/stl-land-bank.json) | St. Louis Development Corporation, Land Reutilization Authority | City of St. Louis, Missouri | No key | Not confirmed | 2026-12-25 |
 | [Land height (Copernicus DEM)](catalog/sources/copernicus-elevation.json) | European Union, Copernicus programme | Worldwide | No key | With conditions | 2026-12-25 |
 | [Land height (SRTM)](catalog/sources/nasa-srtm-elevation.json) | NASA and U.S. Geological Survey | Worldwide | Free login | Yes | 2026-12-25 |
 | [LandCover.ai training images](catalog/sources/landcover-ai-training-set.json) | Linux Polska and University of Warsaw researchers | Poland | No key | No | 2026-12-25 |
 | [Landsat satellite images](catalog/sources/usgs-landsat.json) | U.S. Geological Survey and NASA | Worldwide | Free login | Yes | 2026-12-25 |
 | [Laser height maps, Scotland (LiDAR)](catalog/sources/scotland-lidar.json) | Scottish Government | Scotland | No key | With conditions | 2026-12-25 |
+| [Lead and other water service lines, City of St. Louis](catalog/sources/stl-water-service-lines.json) | City of St. Louis, Water Division | City of St. Louis, Missouri | No key | Not confirmed | 2026-12-25 |
 | [Licensed child care, Missouri](catalog/sources/mo-child-care-providers.json) | Missouri Department of Elementary and Secondary Education, Office of Childhood | Missouri | No key | Not confirmed | 2026-12-25 |
 | [Local health estimates (CDC PLACES)](catalog/sources/cdc-places.json) | Centers for Disease Control and Prevention (CDC) | United States | No key | With conditions | 2026-12-25 |
 | [Metro Transit schedules and live feeds, St. Louis](catalog/sources/metro-stl-transit-feeds.json) | Metro Transit (Bi-State Development) | St. Louis region, Missouri and Illinois | No key | With conditions | 2026-12-25 |
 | [Missouri House and Senate districts](catalog/sources/mo-legislative-districts.json) | Missouri Office of Administration, Redistricting Office | Missouri | No key | Not confirmed | 2026-12-25 |
 | [National Register of Historic Places](catalog/sources/nps-historic-places.json) | National Park Service | United States | No key | Not confirmed | 2026-12-25 |
 | [National Weather Service alerts and forecasts](catalog/sources/nws-weather-api.json) | National Weather Service (NOAA) | United States | No key | Yes | 2026-12-25 |
+| [Neighborhoods and 2020 census counts, City of St. Louis](catalog/sources/stl-neighborhoods.json) | City of St. Louis, Planning and Urban Design | City of St. Louis, Missouri | No key | Not confirmed | 2026-12-25 |
 | [Night lights (NASA Black Marble)](catalog/sources/nasa-black-marble.json) | NASA | Worldwide | Free login | Yes | 2026-12-25 |
 | [Nursing homes](catalog/sources/cms-nursing-homes.json) | Centers for Medicare & Medicaid Services | United States | No key | Yes | 2026-12-25 |
+| [Occupancy permits, City of St. Louis](catalog/sources/stl-occupancy-permits.json) | City of St. Louis, Building Division | City of St. Louis, Missouri | No key | Not confirmed | 2026-12-25 |
 | [Open Buildings (Google)](catalog/sources/google-open-buildings.json) | Google Research | Belize, Latin America and the Caribbean, Africa, South and Southeast Asia | No key | Yes | 2026-12-25 |
 | [Open Source Places (Foursquare)](catalog/sources/foursquare-open-places.json) | Foursquare | Worldwide | Free login | Yes | 2026-12-25 |
 | [OpenStreetMap](catalog/sources/openstreetmap.json) | OpenStreetMap Foundation and contributors | Worldwide | No key | With conditions | 2026-12-25 |
+| [Park fields, courts and pavilions to reserve, City of St. Louis](catalog/sources/stl-park-reservations.json) | City of St. Louis, Parks Division | City of St. Louis, Missouri | No key | Not confirmed | 2026-12-25 |
+| [Park restrooms, City of St. Louis](catalog/sources/stl-park-restrooms.json) | City of St. Louis, Parks Division | City of St. Louis, Missouri | No key | Not confirmed | 2026-12-25 |
 | [Places (Overture Maps)](catalog/sources/overture-places.json) | Overture Maps Foundation | Worldwide | No key | Yes | 2026-12-25 |
+| [Police crime reports, City of St. Louis](catalog/sources/stl-police-crime-reports.json) | St. Louis Metropolitan Police Department | City of St. Louis, Missouri | No key | Not confirmed | 2026-12-25 |
 | [Population density maps (Meta)](catalog/sources/meta-population-density.json) | Meta, with CIESIN at Columbia University | Worldwide | No key | Not confirmed | 2026-12-25 |
 | [Prithvi satellite image model (IBM and NASA)](catalog/sources/prithvi-earth-model.json) | IBM, NASA and Jülich Supercomputing Centre | Worldwide | No key | Yes | 2026-12-25 |
 | [Private schools](catalog/sources/nces-private-schools.json) | National Center for Education Statistics | United States | No key | Yes | 2026-12-25 |
+| [Property parcels, City of St. Louis](catalog/sources/stl-parcels.json) | City of St. Louis, Assessor's Office | City of St. Louis, Missouri | No key | Not confirmed | 2026-12-25 |
+| [Property sales, City of St. Louis](catalog/sources/stl-property-sales.json) | City of St. Louis, Assessor's Office | City of St. Louis, Missouri | No key | Not confirmed | 2026-12-25 |
 | [Public libraries](catalog/sources/imls-public-libraries.json) | Institute of Museum and Library Services (IMLS) | United States | No key | Yes | 2026-12-25 |
 | [Public schools](catalog/sources/nces-public-schools.json) | National Center for Education Statistics | United States | No key | Yes | 2026-12-25 |
+| [Railroad crossings at street level, City of St. Louis](catalog/sources/stl-rail-crossings.json) | City of St. Louis, Streets Department | City of St. Louis, Missouri | No key | Not confirmed | 2026-12-25 |
+| [Recreation centers and playgrounds, City of St. Louis](catalog/sources/stl-recreation.json) | City of St. Louis, Recreation and Parks Divisions | City of St. Louis, Missouri | No key | Not confirmed | 2026-12-25 |
 | [Recycling drop-off sites, City of St. Louis](catalog/sources/stl-recycling-dropoffs.json) | City of St. Louis, Street Department | City of St. Louis, Missouri | No key | Not confirmed | 2026-12-25 |
 | [Rental housing with HUD support](catalog/sources/hud-assisted-housing.json) | U.S. Department of Housing and Urban Development | United States | No key | Not confirmed | 2026-12-25 |
 | [River and stream readings (USGS)](catalog/sources/usgs-river-readings.json) | U.S. Geological Survey | United States | No key | Yes | 2026-12-25 |
@@ -83,10 +98,15 @@ Part of the [Access To](https://github.com/dougdevitre/access-to) civic tech pro
 | [Sen1Floods11 flood training images](catalog/sources/sen1floods11.json) | Cloud to Street | Worldwide | No key | Not confirmed | 2026-12-25 |
 | [Sentinel-1 radar images (corrected copy)](catalog/sources/sentinel-1-radar.json) | European Union, Copernicus programme (Microsoft Planetary Computer copy) | Worldwide | Free login | Not confirmed | 2026-12-25 |
 | [Sentinel-2 satellite images](catalog/sources/sentinel-2-images.json) | European Union, Copernicus programme (AWS copy) | Worldwide | No key | Yes | 2026-12-25 |
+| [Service requests (311), City of St. Louis](catalog/sources/stl-311-requests.json) | City of St. Louis, Citizens' Service Bureau | City of St. Louis, Missouri | No key | Not confirmed | 2026-12-25 |
+| [Snow routes, City of St. Louis](catalog/sources/stl-snow-routes.json) | City of St. Louis, Street Division | City of St. Louis, Missouri | No key | Not confirmed | 2026-12-25 |
 | [Stores that accept SNAP](catalog/sources/usda-snap-retailers.json) | USDA Food and Nutrition Administration | United States | No key | Yes | 2026-12-25 |
+| [Street cleaning days, City of St. Louis](catalog/sources/stl-street-cleaning.json) | City of St. Louis, Street Division | City of St. Louis, Missouri | No key | Not confirmed | 2026-12-25 |
 | [Toxics Release Inventory](catalog/sources/epa-toxics-release-inventory.json) | U.S. Environmental Protection Agency | United States | No key | Yes | 2026-12-25 |
 | [Tree cover loss (Global Forest Watch)](catalog/sources/global-forest-watch.json) | University of Maryland and World Resources Institute | Worldwide | No key | Yes | 2026-12-25 |
 | [Tree height maps (Meta and World Resources Institute)](catalog/sources/meta-canopy-height.json) | Meta and World Resources Institute | Worldwide | No key | Yes | 2026-12-25 |
+| [Vacant buildings, City of St. Louis](catalog/sources/stl-vacant-buildings.json) | City of St. Louis, Building Division | City of St. Louis, Missouri | No key | Not confirmed | 2026-12-25 |
+| [Ward boundaries, City of St. Louis](catalog/sources/stl-wards.json) | City of St. Louis, Planning and Urban Design | City of St. Louis, Missouri | No key | Not confirmed | 2026-12-25 |
 | [WIC offices and stores, Missouri](catalog/sources/mo-wic-offices.json) | Missouri Department of Health and Senior Services | Missouri | No key | Not confirmed | 2026-12-25 |
 | [World Settlement Footprint 2019](catalog/sources/world-settlement-footprint.json) | German Aerospace Center (DLR) | Worldwide | No key | Yes | 2026-12-25 |
 | [WorldCover land cover (European Space Agency)](catalog/sources/esa-worldcover.json) | European Space Agency and VITO | Worldwide | No key | Not confirmed | 2026-12-25 |

@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema.json",
+  "id": "stl-police-crime-reports",
+  "name": "Police crime reports, City of St. Louis",
+  "summary": "Monthly files of incidents reported to the police since 2021, with the kind of offense, date and neighborhood.",
+  "publisher": "St. Louis Metropolitan Police Department",
+  "topics": [
+    "safety"
+  ],
+  "coverage": {
+    "level": "city",
+    "places": [
+      "City of St. Louis, Missouri"
+    ]
+  },
+  "home_page": "https://slmpd.org/stats/",
+  "data": [
+    {
+      "label": "Page with the monthly files",
+      "url": "https://slmpd.org/stats/",
+      "format": "Web page with CSV files",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Terms to be confirmed with the police department",
+    "url": "https://slmpd.org/wp-content/uploads/2024/03/NIBRSCrimeDataFAQ.pdf",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "The department's guide to the files states no terms of use. Ask before you republish the rows."
+  },
+  "credit": {
+    "text": "Source: St. Louis Metropolitan Police Department",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "monthly",
+  "care_note": "These are reports, not proof, and not all crime. Records change later, so replace old copies. Files from before 2021 count in a different way. More reports in one place can mean more visitors or more trust in calling. Never rank or label a neighborhood, and keep 911 first.",
+  "personal_data": {
+    "level": "personal",
+    "note": "Rows can point to where something happened, and that may be a victim's home. Show only counts for large areas. Leave out sexual offenses, family violence and anything about children."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://slmpd.org/wp-content/uploads/2024/03/NIBRSCrimeDataFAQ.pdf",
+      "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=69"
+    ],
+    "note": "The first page was read in full. The second was read as a search excerpt. An earlier Access To project read the files in December 2026."
+  }
+}

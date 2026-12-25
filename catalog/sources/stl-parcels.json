@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema.json",
+  "id": "stl-parcels",
+  "name": "Property parcels, City of St. Louis",
+  "summary": "Every piece of property in the City, with its shape, address, use, assessed value and year built.",
+  "publisher": "City of St. Louis, Assessor's Office",
+  "topics": [
+    "land",
+    "buildings",
+    "housing"
+  ],
+  "coverage": {
+    "level": "city",
+    "places": [
+      "City of St. Louis, Missouri"
+    ]
+  },
+  "home_page": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=82",
+  "data": [
+    {
+      "label": "City map service",
+      "url": "https://maps8.stlouis-mo.gov/arcgis/rest/services/ASSESSOR/Assessor_Public_Parcels/MapServer/11",
+      "format": "ArcGIS map service (JSON)",
+      "note": "Ask the service for counts by area, so you never download names.",
+      "tested": null
+    },
+    {
+      "label": "Yearly files",
+      "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=82",
+      "format": "Web page with downloads",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Terms to be confirmed with the City",
+    "url": "https://dynamic.stlouis-mo.gov/opendata/terms.cfm",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "This is in the City's open data list, but its page states no license. The City's open data terms say access is free and give no warranty. They do not say clearly if you may republish the data. Ask the City before you do."
+  },
+  "credit": {
+    "text": "Source: City of St. Louis, Assessor's Office",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "not_stated",
+  "care_note": "The City warns that its map data changes all the time. The assessed value is for taxes. It is not a price, or a sign that someone can afford to pay more. The service's vacancy fields have no published meaning, so do not use them.",
+  "personal_data": {
+    "level": "personal",
+    "note": "The records can name owners and give home addresses. Do not copy or show owner names, and do not build a tool that looks people up by name."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://www.stlouis-mo.gov/data/datasets/distribution.cfm?id=189",
+      "https://www.stlouis-mo.gov/data/departments/department.cfm?id=48",
+      "https://dynamic.stlouis-mo.gov/opendata/terms.cfm"
+    ],
+    "note": "The City's web pages were read as search excerpts. The parcel dataset's own page was not opened. An earlier Access To project read the data address in December 2026."
+  }
+}

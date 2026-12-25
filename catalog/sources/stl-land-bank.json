@@ -1,0 +1,72 @@
+{
+  "$schema": "../schema.json",
+  "id": "stl-land-bank",
+  "name": "Land bank property (LRA), City of St. Louis",
+  "summary": "Lots and buildings held by the City's land bank, with a second list of the ones for sale.",
+  "publisher": "St. Louis Development Corporation, Land Reutilization Authority",
+  "topics": [
+    "land",
+    "housing",
+    "buildings"
+  ],
+  "coverage": {
+    "level": "city",
+    "places": [
+      "City of St. Louis, Missouri"
+    ]
+  },
+  "home_page": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=30",
+  "data": [
+    {
+      "label": "Full list",
+      "url": "https://static.stlouis-mo.gov/open-data/SLDC/REAL-ESTATE/LRA_INVENTORY.csv",
+      "format": "CSV",
+      "note": "Leaves out property that was sold or retired.",
+      "tested": null
+    },
+    {
+      "label": "For sale, map service",
+      "url": "https://maps9.stlouis-mo.gov/arcgis/rest/services/SLDC/Available_LRA_Real_Estate/MapServer/0",
+      "format": "ArcGIS map service (JSON)",
+      "tested": null
+    },
+    {
+      "label": "For sale, download page",
+      "url": "https://www.stlouis-mo.gov/data/datasets/distribution.cfm?id=146",
+      "format": "CSV",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Terms to be confirmed with the City",
+    "url": "https://dynamic.stlouis-mo.gov/opendata/terms.cfm",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "This is in the City's open data list, but its page states no license. The City's open data terms say access is free and give no warranty. They do not say clearly if you may republish the data. Ask the City before you do."
+  },
+  "credit": {
+    "text": "Source: St. Louis Development Corporation, Land Reutilization Authority",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "daily",
+  "care_note": "Being on the list does not mean a property is for sale or safe to enter. It is not a list of all vacant property, because most of that is privately owned. Send people to the land bank to ask about one address.",
+  "personal_data": {
+    "level": "places",
+    "note": "Public property and addresses. Someone may still be living in or next to a listed building."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=30",
+      "https://www.stlouis-mo.gov/data/datasets/distribution.cfm?id=145",
+      "https://www.stlouis-mo.gov/data/datasets/distribution.cfm?id=146",
+      "https://dynamic.stlouis-mo.gov/opendata/terms.cfm"
+    ],
+    "note": "The City's web pages were read as search excerpts. An earlier Access To project read the data address in December 2026."
+  }
+}

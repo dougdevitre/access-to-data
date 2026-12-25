@@ -1,0 +1,61 @@
+{
+  "$schema": "../schema.json",
+  "id": "stl-311-requests",
+  "name": "Service requests (311), City of St. Louis",
+  "summary": "Requests that people make to the Citizens' Service Bureau, such as potholes, missed trash and tall grass, with date, kind and neighborhood.",
+  "publisher": "City of St. Louis, Citizens' Service Bureau",
+  "topics": [
+    "civics"
+  ],
+  "coverage": {
+    "level": "city",
+    "places": [
+      "City of St. Louis, Missouri"
+    ]
+  },
+  "home_page": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=5",
+  "data": [
+    {
+      "label": "All requests, CSV",
+      "url": "https://www.stlouis-mo.gov/data/upload/data-files/csb.zip",
+      "format": "CSV (zip)",
+      "tested": null
+    },
+    {
+      "label": "Dataset page, with a live API",
+      "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=5",
+      "format": "Web page",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Terms to be confirmed with the City",
+    "url": "https://dynamic.stlouis-mo.gov/opendata/terms.cfm",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "This is in the City's open data list, but its page states no license. The City's open data terms say access is free and give no warranty. They do not say clearly if you may republish the data. Ask the City before you do."
+  },
+  "credit": {
+    "text": "Source: City of St. Louis, Citizens' Service Bureau",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "weekly",
+  "care_note": "More requests can mean more problems, or just more people who call. An area with few requests may need the most help. Do not rank neighborhoods by it.",
+  "personal_data": {
+    "level": "personal",
+    "note": "Rows hold addresses and notes in the caller's own words, which can include names or health details. Never publish the notes. Show only counts by area."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=5",
+      "https://dynamic.stlouis-mo.gov/opendata/terms.cfm"
+    ],
+    "note": "The dataset page was read as a stored copy from October 2026. An earlier Access To project read the data address in December 2026."
+  }
+}

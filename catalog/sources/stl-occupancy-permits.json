@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema.json",
+  "id": "stl-occupancy-permits",
+  "name": "Occupancy permits, City of St. Louis",
+  "summary": "Permits to live in or use a building, since September 1991, by address and date.",
+  "publisher": "City of St. Louis, Building Division",
+  "topics": [
+    "housing",
+    "buildings",
+    "business"
+  ],
+  "coverage": {
+    "level": "city",
+    "places": [
+      "City of St. Louis, Missouri"
+    ]
+  },
+  "home_page": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=6",
+  "data": [
+    {
+      "label": "All permits, CSV",
+      "url": "https://www.stlouis-mo.gov/data/upload/data-files/occupancy-permits.zip",
+      "format": "CSV (zip)",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Terms to be confirmed with the City",
+    "url": "https://dynamic.stlouis-mo.gov/opendata/terms.cfm",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "This is in the City's open data list, but its page states no license. The City's open data terms say access is free and give no warranty. They do not say clearly if you may republish the data. Ask the City before you do."
+  },
+  "credit": {
+    "text": "Source: City of St. Louis, Building Division",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "daily",
+  "care_note": "A permit shows that someone applied to move in. It does not show who lives there now, or that a home has no problems. Count permits by area and month, and leave out canceled ones.",
+  "personal_data": {
+    "level": "personal",
+    "note": "The file holds addresses and the names of owners and occupants, including renters. Keep only counts. Never publish or search by name."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=6",
+      "https://www.stlouis-mo.gov/data/datasets/distribution.cfm?id=133",
+      "https://dynamic.stlouis-mo.gov/opendata/terms.cfm"
+    ],
+    "note": "The City's web pages were read as search excerpts. An earlier Access To project read the data address in December 2026."
+  }
+}

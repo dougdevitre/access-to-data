@@ -1,0 +1,62 @@
+{
+  "$schema": "../schema.json",
+  "id": "stl-wards",
+  "name": "Ward boundaries, City of St. Louis",
+  "summary": "The City's 14 wards, in use since the April 2023 election. Each ward elects one alderperson.",
+  "publisher": "City of St. Louis, Planning and Urban Design",
+  "topics": [
+    "boundaries",
+    "civics"
+  ],
+  "coverage": {
+    "level": "city",
+    "places": [
+      "City of St. Louis, Missouri"
+    ]
+  },
+  "home_page": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=131",
+  "data": [
+    {
+      "label": "City map service",
+      "url": "https://maps8.stlouis-mo.gov/arcgis/rest/services/WARDS/Wards_2020/MapServer/0",
+      "format": "ArcGIS map service (JSON)",
+      "tested": null
+    },
+    {
+      "label": "Dataset page, with a shapefile",
+      "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=131",
+      "format": "Web page with downloads",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Terms to be confirmed with the City",
+    "url": "https://dynamic.stlouis-mo.gov/opendata/terms.cfm",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "This is in the City's open data list, but its page states no license. The City's open data terms say access is free and give no warranty. They do not say clearly if you may republish the data. Ask the City before you do."
+  },
+  "credit": {
+    "text": "Source: City of St. Louis, Planning and Urban Design",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "occasional",
+  "care_note": "Older data still uses the 28 wards from before 2023, so check which set a file means. Wards and neighborhoods do not line up. For voting, send people to the Board of Election Commissioners.",
+  "personal_data": {
+    "level": "none",
+    "note": "Boundaries only. Look up a person's address in their own browser and do not save it."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=131",
+      "https://dynamic.stlouis-mo.gov/opendata/terms.cfm"
+    ],
+    "note": "The City's web pages were read as search excerpts. An earlier Access To project read the data address in December 2026."
+  }
+}

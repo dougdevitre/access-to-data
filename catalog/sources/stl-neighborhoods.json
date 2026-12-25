@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema.json",
+  "id": "stl-neighborhoods",
+  "name": "Neighborhoods and 2020 census counts, City of St. Louis",
+  "summary": "The shape of each City neighborhood and large park, with how many people and homes the 2020 census counted there.",
+  "publisher": "City of St. Louis, Planning and Urban Design",
+  "topics": [
+    "boundaries",
+    "population"
+  ],
+  "coverage": {
+    "level": "city",
+    "places": [
+      "City of St. Louis, Missouri"
+    ]
+  },
+  "home_page": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=136",
+  "data": [
+    {
+      "label": "City map service",
+      "url": "https://services6.arcgis.com/HZXbCkpCSqbGd0vK/arcgis/rest/services/2020_Census_Neighborhoods/FeatureServer/0",
+      "format": "ArcGIS feature service (JSON, GeoJSON)",
+      "tested": null
+    },
+    {
+      "label": "Boundaries only, shapefile",
+      "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=85",
+      "format": "Web page with downloads",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Terms to be confirmed with the City",
+    "url": "https://dynamic.stlouis-mo.gov/opendata/terms.cfm",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "This is in the City's open data list, but its page states no license. The City's open data terms say access is free and give no warranty. They do not say clearly if you may republish the data. Ask the City before you do."
+  },
+  "credit": {
+    "text": "Source: City of St. Louis, Planning and Urban Design",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "one_time",
+  "care_note": "These counts are from 2020. People may use a different name, or draw the line in a different place, than the City does. Do not turn the numbers into a score for a neighborhood.",
+  "personal_data": {
+    "level": "none",
+    "note": "Group counts only."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=136",
+      "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=85",
+      "https://dynamic.stlouis-mo.gov/opendata/terms.cfm"
+    ],
+    "note": "The City's web pages were read as search excerpts. An earlier Access To project read the data address in December 2026."
+  }
+}
