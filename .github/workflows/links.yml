@@ -1,0 +1,85 @@
+name: Link check
+
+# Opens every link in the catalog and the pages once a month. When something is
+# broken, has moved or is due to be read again, it writes ONE issue and updates
+# the same issue next time. When all is well, it closes that issue.
+#
+# A pull request that changes this check also runs it, but writes no issue and
+# never fails: a publisher's slow site must not block a change.
+#
+# GitHub may pause a schedule in a public repo after 60 days with no activity.
+# The Actions tab shows a button to turn it on again.
+on:
+  schedule:
+    - cron: '23 11 7 * *' # 11:23 UTC on the 7th of each month
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - .github/workflows/links.yml
+      - scripts/links.ts
+
+permissions:
+  contents: read
+
+concurrency:
+  group: links-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Open every link
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      needs_work: ${{ steps.links.outputs.needs_work }}
+      report: ${{ steps.report.outputs.report }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Set up Node
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - name: Open the links
+        id: links
+        run: node scripts/links.ts "$RUNNER_TEMP/report.md"
+      - name: Pass the report on
+        id: report
+        run: |
+          mark="end-$(openssl rand -hex 16)"
+          { echo "report<<$mark"; cat "$RUNNER_TEMP/report.md"; echo "$mark"; } >> "$GITHUB_OUTPUT"
+          cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY"
+          echo "::notice title=Link check::$(head -n 1 "$RUNNER_TEMP/report.md")"
+
+  # Only this job can write, it only writes issues, and it runs none of the repo's code.
+  issue:
+    name: Update the issue
+    needs: check
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      REPORT: ${{ needs.check.outputs.report }}
+      NEEDS_WORK: ${{ needs.check.outputs.needs_work }}
+      TITLE: Links to check (monthly)
+    steps:
+      - name: Write, update or close the one issue
+        run: |
+          printf '%s\n' "$REPORT" > "$RUNNER_TEMP/issue.md"
+          number="$(gh issue list --state open --limit 200 --json number,title \
+            --jq "[.[] | select(.title == env.TITLE)][0].number // empty")"
+          if [ "$NEEDS_WORK" = true ]; then
+            if [ -n "$number" ]; then gh issue edit "$number" --body-file "$RUNNER_TEMP/issue.md"
+            else gh issue create --title "$TITLE" --body-file "$RUNNER_TEMP/issue.md"; fi
+          elif [ -n "$number" ]; then
+            gh issue edit "$number" --body-file "$RUNNER_TEMP/issue.md"
+            gh issue close "$number" --comment "Nothing is left to fix in this month's check."
+          fi

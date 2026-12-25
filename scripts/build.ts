@@ -2,6 +2,7 @@
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { readEntries, ROOT } from './catalog.ts';
+import { dcatJson } from './dcat.ts';
 import { ideaOutputs, readIdeas } from './ideas.ts';
 import { catalogCsv, catalogJson, withTable } from './outputs.ts';
 
@@ -11,6 +12,7 @@ export function outputs(root: string = ROOT): Map<string, string> {
     ['README.md', withTable(readFileSync(path.join(root, 'README.md'), 'utf8'), sources)],
     ['exports/catalog.json', catalogJson(sources)],
     ['exports/catalog.csv', catalogCsv(sources)],
+    ['exports/data.json', dcatJson(sources)],
     ...ideaOutputs(readIdeas(root), sources, root),
   ]);
 }
