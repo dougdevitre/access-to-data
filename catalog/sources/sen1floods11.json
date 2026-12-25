@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema.json",
+  "id": "sen1floods11",
+  "name": "Sen1Floods11 flood training images",
+  "summary": "Radar pictures of 11 floods around the world, with flood water marked, for training computer models.",
+  "publisher": "Cloud to Street",
+  "topics": [
+    "flood",
+    "imagery"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://github.com/cloudtostreet/Sen1Floods11",
+  "data": [
+    {
+      "label": "Project page",
+      "url": "https://github.com/cloudtostreet/Sen1Floods11",
+      "format": "Web page. Files are GeoTIFF (about 14 GB)",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Terms to be confirmed",
+    "url": "https://github.com/cloudtostreet/Sen1Floods11",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "The project page states no license."
+  },
+  "credit": {
+    "text": "Source: Bonafilia and others (2020), Sen1Floods11",
+    "required": true
+  },
+  "trust_level": "compiled",
+  "updates": "one_time",
+  "care_note": "Eleven floods cannot teach a model about every place. Do not use a model trained on it to warn people or to say an area is dry.",
+  "personal_data": {
+    "level": "none",
+    "note": "Too coarse to show a person or a car."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://github.com/cloudtostreet/Sen1Floods11"
+    ],
+    "note": "Read as a stored copy. The number of floods comes from an earlier Access To list."
+  }
+}

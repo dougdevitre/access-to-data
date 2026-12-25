@@ -1,0 +1,57 @@
+{
+  "$schema": "../schema.json",
+  "id": "landcover-ai-training-set",
+  "name": "LandCover.ai training images",
+  "summary": "Airplane pictures of rural Poland with buildings, woods, water and roads marked by hand, for training computer models.",
+  "publisher": "Linux Polska and University of Warsaw researchers",
+  "topics": [
+    "imagery",
+    "land",
+    "buildings"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "Poland"
+    ]
+  },
+  "home_page": "https://landcover.ai.linuxpolska.com/",
+  "data": [
+    {
+      "label": "Dataset page",
+      "url": "https://landcover.ai.linuxpolska.com/",
+      "format": "GeoTIFF (zip)",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "CC BY-NC-SA 4.0",
+    "url": "https://landcover.ai.linuxpolska.com/",
+    "basis": "publisher_page",
+    "commercial_use": "no",
+    "note": "Non-commercial use only, with credit. If you change it, share it under the same license."
+  },
+  "credit": {
+    "text": "Source: Boguszewski and others (2021), LandCover.ai, CC BY-NC-SA 4.0",
+    "required": true
+  },
+  "trust_level": "compiled",
+  "updates": "one_time",
+  "care_note": "It shows farmland in one country, so a model trained on it may fail in a city or in another climate.",
+  "personal_data": {
+    "level": "none",
+    "note": "Pictures of rural land from above. Do not try to identify a home."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://landcover.ai.linuxpolska.com/",
+      "https://arxiv.org/pdf/2005.02264.pdf"
+    ],
+    "note": "Read as search excerpts."
+  }
+}

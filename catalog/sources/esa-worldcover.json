@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema.json",
+  "id": "esa-worldcover",
+  "name": "WorldCover land cover (European Space Agency)",
+  "summary": "What covers the land in 2020 and in 2021, such as trees, crops, water, wetland or mangroves, in 10-meter squares.",
+  "publisher": "European Space Agency and VITO",
+  "topics": [
+    "land",
+    "environment"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://esa-worldcover.org",
+  "data": [
+    {
+      "label": "Data access page",
+      "url": "https://esa-worldcover.org/en/data-access",
+      "format": "Web page. Files are cloud-ready GeoTIFF",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Terms to be confirmed",
+    "url": "https://esa-worldcover.org/",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "The home page does not show the license. An earlier Access To list says CC BY 4.0, and that using it in advertising needs approval from the European Space Agency."
+  },
+  "credit": {
+    "text": "Source: ESA WorldCover project, © VITO",
+    "required": true
+  },
+  "trust_level": "research_model",
+  "updates": "one_time",
+  "care_note": "The two maps were made in different ways, so a difference between 2020 and 2021 may not be a real change. Do not use the pair to measure loss.",
+  "personal_data": {
+    "level": "none",
+    "note": "Land cover only."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://esa-worldcover.org/"
+    ],
+    "note": "The caution about comparing the two years was not on the page we read."
+  }
+}

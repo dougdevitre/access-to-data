@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema.json",
+  "id": "scotland-lidar",
+  "name": "Laser height maps, Scotland (LiDAR)",
+  "summary": "Very detailed heights of land, trees and buildings for parts of Scotland, collected in phases since 2011.",
+  "publisher": "Scottish Government",
+  "topics": [
+    "land",
+    "buildings"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "Scotland"
+    ]
+  },
+  "home_page": "https://remotesensingdata.gov.scot",
+  "data": [
+    {
+      "label": "Data portal",
+      "url": "https://remotesensingdata.gov.scot",
+      "format": "Web page. Files are LAS and GeoTIFF",
+      "tested": null
+    },
+    {
+      "label": "AWS open data page",
+      "url": "https://registry.opendata.aws/scottish-lidar/",
+      "format": "Web page",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Open Government Licence v3, with one exception",
+    "url": "https://registry.opendata.aws/scottish-lidar/",
+    "basis": "official_listing",
+    "commercial_use": "conditions",
+    "note": "Everything is under this license except the phase 2 LAZ files, which are for non-commercial use. It asks for credit, and some phases have their own credit line."
+  },
+  "credit": {
+    "text": "© Crown copyright, Scottish Government. Check the credit line for the phase you use",
+    "required": true
+  },
+  "trust_level": "official_record",
+  "updates": "occasional",
+  "care_note": "It does not cover all of Scotland, and each phase has its own date. The surface maps include roofs and trees, so pick the terrain version for bare ground.",
+  "personal_data": {
+    "level": "none",
+    "note": "Heights only. Detailed enough to show one home, so do not single out a household."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://registry.opendata.aws/scottish-lidar/",
+      "https://spatialdata.gov.scot/geonetwork/srv/api/records/92367c84-74d3-4426-8b0f-6f4a8096f593",
+      "https://data.gov.uk/dataset/75fc7ede-9faa-4129-a43b-121e87290754/lidar-for-scotland-phase-1-las"
+    ],
+    "note": "Read as search excerpts."
+  }
+}

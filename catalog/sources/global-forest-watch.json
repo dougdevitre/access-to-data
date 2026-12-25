@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema.json",
+  "id": "global-forest-watch",
+  "name": "Tree cover loss (Global Forest Watch)",
+  "summary": "Where trees taller than 5 meters were lost each year from 2001 to 2025, in 30-meter squares.",
+  "publisher": "University of Maryland and World Resources Institute",
+  "topics": [
+    "environment",
+    "land"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://www.globalforestwatch.org",
+  "data": [
+    {
+      "label": "Dataset page (API)",
+      "url": "https://data-api.globalforestwatch.org/dataset/umd_tree_cover_loss",
+      "format": "JSON",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+    "url": "https://data-api.globalforestwatch.org/dataset/umd_tree_cover_loss",
+    "basis": "publisher_page",
+    "commercial_use": "yes"
+  },
+  "credit": {
+    "text": "Source: Hansen/UMD/Google/USGS/NASA, accessed through Global Forest Watch",
+    "required": true
+  },
+  "trust_level": "research_model",
+  "updates": "yearly",
+  "care_note": "Loss is not the same as deforestation. It also counts fires, storms and planted trees that are cut and grow back. The method changed over the years, so be careful with long trends. Do not accuse a landowner.",
+  "personal_data": {
+    "level": "none",
+    "note": "Tree cover only."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://data-api.globalforestwatch.org/dataset/umd_tree_cover_loss",
+      "https://www.globalforestwatch.org/blog/data-and-tools/2025-tree-cover-loss-data-explained/"
+    ],
+    "note": "Read as search excerpts."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "../schema.json",
+  "id": "nasa-srtm-elevation",
+  "name": "Land height (SRTM)",
+  "summary": "Height of the land and what stood on it in February 2000, in squares about 30 meters wide.",
+  "publisher": "NASA and U.S. Geological Survey",
+  "topics": [
+    "land"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://doi.org/10.5067/MEASURES/SRTM/SRTMGL1.003",
+  "data": [
+    {
+      "label": "Dataset page",
+      "url": "https://doi.org/10.5067/MEASURES/SRTM/SRTMGL1.003",
+      "format": "Web page. Files are HGT",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "free_login",
+    "sign_up_url": "https://urs.earthdata.nasa.gov",
+    "note": "You need a free Earthdata login."
+  },
+  "license": {
+    "name": "Creative Commons Zero (CC0), NASA data policy",
+    "url": "https://www.earthdata.nasa.gov/learn/use-data/data-use-policy",
+    "basis": "publisher_page",
+    "commercial_use": "yes",
+    "note": "NASA says data from its missions have no limits on use unless a file is marked with its own license. It asks you to cite the data."
+  },
+  "credit": {
+    "text": "Source: NASA, Shuttle Radar Topography Mission (SRTM)",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "one_time",
+  "care_note": "The heights are from 2000 and include trees and buildings. The Copernicus land height source in this list is newer and is usually the better pick.",
+  "personal_data": {
+    "level": "none",
+    "note": "Land heights only."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://www.earthdata.nasa.gov/learn/use-data/data-use-policy",
+      "https://www.earthdata.nasa.gov/earth-observation-data/data-use-policy"
+    ],
+    "note": "Read as search excerpts. They cover NASA data in general. Details of this dataset come from an earlier Access To list."
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema.json",
+  "id": "maxar-open-data",
+  "name": "Disaster images (Maxar Open Data)",
+  "summary": "Very clear satellite pictures from before and after major disasters, shared to help with rescue and recovery.",
+  "publisher": "Maxar",
+  "topics": [
+    "safety",
+    "imagery"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://www.maxar.com/open-data",
+  "data": [
+    {
+      "label": "AWS open data page, with file addresses",
+      "url": "https://registry.opendata.aws/maxar-open-data",
+      "format": "Web page. Files are cloud-ready GeoTIFF",
+      "note": "You do not need an AWS account.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0)",
+    "url": "https://registry.opendata.aws/maxar-open-data",
+    "basis": "official_listing",
+    "commercial_use": "no"
+  },
+  "credit": {
+    "text": "Source: Maxar Open Data Program, CC BY-NC 4.0",
+    "required": true
+  },
+  "trust_level": "official_record",
+  "updates": "occasional",
+  "care_note": "It covers only some disasters. A picture can be hours or days old, so do not use it to send people into an area. Follow local emergency officials, and keep 911 first.",
+  "personal_data": {
+    "level": "places",
+    "note": "Clear enough to show homes, cars and yards after a disaster. Do not point out one family's home."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://registry.opendata.aws/maxar-open-data"
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "../schema.json",
+  "id": "dstl-image-labels",
+  "name": "DSTL satellite image labels (Kaggle)",
+  "summary": "A small set of detailed satellite pictures with labels for buildings, roads, crops, water and vehicles, made for a 2016 to 2017 contest.",
+  "publisher": "UK Defence Science and Technology Laboratory, on Kaggle",
+  "topics": [
+    "imagery"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://www.kaggle.com/c/dstl-satellite-imagery-feature-detection",
+  "data": [
+    {
+      "label": "Contest page",
+      "url": "https://www.kaggle.com/c/dstl-satellite-imagery-feature-detection",
+      "format": "Web page. Files are GeoTIFF and CSV",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "free_login",
+    "sign_up_url": "https://www.kaggle.com/c/dstl-satellite-imagery-feature-detection",
+    "note": "You need a Kaggle account and must accept the contest rules."
+  },
+  "license": {
+    "name": "Terms to be confirmed",
+    "url": "https://www.kaggle.com/c/dstl-satellite-imagery-feature-detection",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "We could not find a license, and neither could a developer who asked on a public forum. The pictures belong to a satellite company. Read the contest rules first."
+  },
+  "credit": {
+    "text": "Source: Defence Science and Technology Laboratory (Dstl) and DigitalGlobe, through Kaggle",
+    "required": false
+  },
+  "trust_level": "compiled",
+  "updates": "one_time",
+  "care_note": "A tool trained on one small area often fails somewhere else. Only use it to learn, and only if the rules let you.",
+  "personal_data": {
+    "level": "none",
+    "note": "Pictures of land and vehicles from above. Do not try to identify anyone."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://community.drivendata.org/t/official-pre-trained-models-external-data-thread/4003",
+      "https://gov.uk/government/news/dstls-kaggle-competition-has-been-a-great-success"
+    ],
+    "note": "Read as search excerpts. The contest page was not opened."
+  }
+}

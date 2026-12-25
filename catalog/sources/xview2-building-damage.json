@@ -1,0 +1,60 @@
+{
+  "$schema": "../schema.json",
+  "id": "xview2-building-damage",
+  "name": "xView2 building damage images",
+  "summary": "Before and after pictures of 19 disasters, with about 850,000 buildings marked by how badly they were damaged.",
+  "publisher": "Defense Innovation Unit and Carnegie Mellon University",
+  "topics": [
+    "safety",
+    "buildings",
+    "imagery"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://xview2.org",
+  "data": [
+    {
+      "label": "Project page",
+      "url": "https://xview2.org",
+      "format": "Web page. Files are PNG and JSON",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "free_login",
+    "sign_up_url": "https://xview2.org",
+    "note": "You must register and accept the terms."
+  },
+  "license": {
+    "name": "Terms to be confirmed",
+    "url": "https://xview2.org",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "We did not open the terms. Two other sites that quote them say CC BY-NC-SA 4.0, so treat it as non-commercial."
+  },
+  "credit": {
+    "text": "Source: Gupta and others (2019), xBD. Imagery © Maxar",
+    "required": true
+  },
+  "trust_level": "compiled",
+  "updates": "one_time",
+  "care_note": "These are real homes on someone's worst day. Use it for training only. Never tell a family that their home is safe or destroyed from a computer's guess.",
+  "personal_data": {
+    "level": "places",
+    "note": "Clear pictures of damaged homes. Do not show single homes, and do not try to find who lives there."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://forums.fast.ai/t/interesting-challenge-project-xview2/58725",
+      "https://arxiv.org/pdf/1911.09296.pdf",
+      "https://huggingface.co/datasets/hannan022/xview2-xbd"
+    ],
+    "note": "Read as search excerpts. The number of disasters comes from an earlier Access To list."
+  }
+}

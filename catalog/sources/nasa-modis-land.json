@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema.json",
+  "id": "nasa-modis-land",
+  "name": "Daily land measures (MODIS)",
+  "summary": "Plant growth, fires, snow and more for the whole world since 2000, in squares from 250 meters to 1 kilometer wide.",
+  "publisher": "NASA",
+  "topics": [
+    "environment",
+    "imagery"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://modis.gsfc.nasa.gov/data/dataprod/",
+  "data": [
+    {
+      "label": "List of products",
+      "url": "https://modis.gsfc.nasa.gov/data/dataprod/",
+      "format": "Web page. Files are HDF",
+      "note": "Use version 6.1. Version 6.0 was retired in 2023.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "free_login",
+    "sign_up_url": "https://urs.earthdata.nasa.gov",
+    "note": "You need a free Earthdata login."
+  },
+  "license": {
+    "name": "Creative Commons Zero (CC0), NASA data policy",
+    "url": "https://www.earthdata.nasa.gov/learn/use-data/data-use-policy",
+    "basis": "publisher_page",
+    "commercial_use": "yes",
+    "note": "NASA says data from its missions have no limits on use unless a file is marked with its own license. It asks you to cite the data."
+  },
+  "credit": {
+    "text": "Source: NASA, MODIS land products",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "daily",
+  "care_note": "A fire dot marks the middle of a square up to 1 kilometer wide, not the exact place. Never use it as a fire warning. Point people to local alerts and keep 911 first.",
+  "personal_data": {
+    "level": "none",
+    "note": "Too coarse to show a person or a car."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://www.earthdata.nasa.gov/learn/use-data/data-use-policy",
+      "https://modaps.modaps.eosdis.nasa.gov/services/faq/LAADS_Data-Use_Citation_Policies.pdf"
+    ],
+    "note": "Read as search excerpts. They cover NASA data in general. Details of this dataset come from an earlier Access To list."
+  }
+}

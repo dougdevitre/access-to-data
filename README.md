@@ -14,7 +14,7 @@ Part of the [Access To](https://github.com/dougdevitre/access-to) civic tech pro
 ## The catalog
 
 <!-- BEGIN GENERATED: catalog (npm run build) -->
-**52 sources**
+**76 sources**
 
 | Source | Publisher | Covers | Access | Commercial use | Last checked |
 |---|---|---|---|---|---|
@@ -26,17 +26,26 @@ Part of the [Access To](https://github.com/dougdevitre/access-to) civic tech pro
 | [Bridges and their condition](catalog/sources/fhwa-bridges.json) | Federal Highway Administration | United States | No key | Yes | 2026-12-25 |
 | [Brownfields program properties](catalog/sources/epa-brownfields.json) | U.S. Environmental Protection Agency | United States | No key | Yes | 2026-12-25 |
 | [Building outlines, worldwide (Microsoft)](catalog/sources/microsoft-building-footprints.json) | Microsoft | Worldwide | No key | Yes | 2026-12-25 |
+| [Daily land measures (MODIS)](catalog/sources/nasa-modis-land.json) | NASA | Worldwide | Free login | Yes | 2026-12-25 |
+| [DeepSat SAT-4 and SAT-6 training images](catalog/sources/deepsat-training-set.json) | Louisiana State University and NASA Ames researchers | United States | No key | Not confirmed | 2026-12-25 |
 | [Disaster declarations](catalog/sources/fema-disaster-declarations.json) | Federal Emergency Management Agency (FEMA) | United States | No key | With conditions | 2026-12-25 |
+| [Disaster images (Maxar Open Data)](catalog/sources/maxar-open-data.json) | Maxar | Worldwide | No key | No | 2026-12-25 |
 | [Distance to a supermarket (Food Access Research Atlas)](catalog/sources/usda-food-access-atlas.json) | USDA Economic Research Service | United States | No key | Yes | 2026-12-25 |
+| [DSTL satellite image labels (Kaggle)](catalog/sources/dstl-image-labels.json) | UK Defence Science and Technology Laboratory, on Kaggle | Worldwide | Free login | Not confirmed | 2026-12-25 |
+| [Dynamic World land cover (Google and WRI)](catalog/sources/dynamic-world.json) | Google and World Resources Institute | Worldwide | Free login | With conditions | 2026-12-25 |
 | [Electric car charging and other fuel stations](catalog/sources/doe-charging-stations.json) | U.S. Department of Energy, Alternative Fuels Data Center | United States | Free key | With conditions | 2026-12-25 |
+| [Emergency maps (Copernicus)](catalog/sources/copernicus-emergency-maps.json) | European Union, Copernicus Emergency Management Service | Worldwide | No key | With conditions | 2026-12-25 |
 | [EnviroAtlas: trees, parks and green space](catalog/sources/epa-enviroatlas.json) | U.S. Environmental Protection Agency | United States | No key | Yes | 2026-12-25 |
+| [Europe census grid 2021 (Eurostat)](catalog/sources/eurostat-census-grid.json) | Eurostat | European Union and a few nearby countries | No key | Not confirmed | 2026-12-25 |
 | [Farmers markets](catalog/sources/usda-farmers-markets.json) | USDA Agricultural Marketing Service | United States | Free key | Not confirmed | 2026-12-25 |
 | [Federally funded health centers](catalog/sources/hrsa-health-centers.json) | Health Resources and Services Administration (HRSA) | United States | No key | Yes | 2026-12-25 |
 | [FEMA flood zones (National Flood Hazard Layer)](catalog/sources/fema-flood-zones.json) | Federal Emergency Management Agency (FEMA) | United States | No key | Not confirmed | 2026-12-25 |
 | [Flood insurance claims](catalog/sources/fema-flood-insurance-claims.json) | Federal Emergency Management Agency (FEMA) | United States | No key | With conditions | 2026-12-25 |
+| [Global Building Atlas](catalog/sources/global-building-atlas.json) | Technical University of Munich | Worldwide | No key | No | 2026-12-25 |
 | [Global Human Settlement Layer](catalog/sources/jrc-human-settlement.json) | European Commission, Joint Research Centre | Worldwide | No key | Yes | 2026-12-25 |
 | [Global Mangrove Watch](catalog/sources/global-mangrove-watch.json) | Aberystwyth University, soloEO, Wetlands International, The Nature Conservancy and JAXA | Worldwide | No key | Yes | 2026-12-25 |
 | [Global Surface Water](catalog/sources/jrc-surface-water.json) | European Commission, Joint Research Centre, with Google | Worldwide | No key | Yes | 2026-12-25 |
+| [Harmonized Landsat and Sentinel-2 images](catalog/sources/nasa-hls.json) | NASA | Worldwide | Free login | Yes | 2026-12-25 |
 | [Head Start locations](catalog/sources/ohs-head-start-locations.json) | Office of Head Start, U.S. Department of Health and Human Services | United States | No key | With conditions | 2026-12-25 |
 | [Hospitals](catalog/sources/cms-hospitals.json) | Centers for Medicare & Medicaid Services | United States | No key | Yes | 2026-12-25 |
 | [HUD-approved housing counselors](catalog/sources/hud-housing-counselors.json) | U.S. Department of Housing and Urban Development | United States | No key | Not confirmed | 2026-12-25 |
@@ -44,18 +53,24 @@ Part of the [Access To](https://github.com/dougdevitre/access-to) civic tech pro
 | [Jobs by where people work and live (LODES)](catalog/sources/census-lodes.json) | U.S. Census Bureau, LEHD program | United States | No key | Not confirmed | 2026-12-25 |
 | [Kontur Population](catalog/sources/kontur-population.json) | Kontur, through the Humanitarian Data Exchange | Worldwide | No key | Yes | 2026-12-25 |
 | [Land height (Copernicus DEM)](catalog/sources/copernicus-elevation.json) | European Union, Copernicus programme | Worldwide | No key | With conditions | 2026-12-25 |
+| [Land height (SRTM)](catalog/sources/nasa-srtm-elevation.json) | NASA and U.S. Geological Survey | Worldwide | Free login | Yes | 2026-12-25 |
+| [LandCover.ai training images](catalog/sources/landcover-ai-training-set.json) | Linux Polska and University of Warsaw researchers | Poland | No key | No | 2026-12-25 |
+| [Landsat satellite images](catalog/sources/usgs-landsat.json) | U.S. Geological Survey and NASA | Worldwide | Free login | Yes | 2026-12-25 |
+| [Laser height maps, Scotland (LiDAR)](catalog/sources/scotland-lidar.json) | Scottish Government | Scotland | No key | With conditions | 2026-12-25 |
 | [Licensed child care, Missouri](catalog/sources/mo-child-care-providers.json) | Missouri Department of Elementary and Secondary Education, Office of Childhood | Missouri | No key | Not confirmed | 2026-12-25 |
 | [Local health estimates (CDC PLACES)](catalog/sources/cdc-places.json) | Centers for Disease Control and Prevention (CDC) | United States | No key | With conditions | 2026-12-25 |
 | [Metro Transit schedules and live feeds, St. Louis](catalog/sources/metro-stl-transit-feeds.json) | Metro Transit (Bi-State Development) | St. Louis region, Missouri and Illinois | No key | With conditions | 2026-12-25 |
 | [Missouri House and Senate districts](catalog/sources/mo-legislative-districts.json) | Missouri Office of Administration, Redistricting Office | Missouri | No key | Not confirmed | 2026-12-25 |
 | [National Register of Historic Places](catalog/sources/nps-historic-places.json) | National Park Service | United States | No key | Not confirmed | 2026-12-25 |
 | [National Weather Service alerts and forecasts](catalog/sources/nws-weather-api.json) | National Weather Service (NOAA) | United States | No key | Yes | 2026-12-25 |
+| [Night lights (NASA Black Marble)](catalog/sources/nasa-black-marble.json) | NASA | Worldwide | Free login | Yes | 2026-12-25 |
 | [Nursing homes](catalog/sources/cms-nursing-homes.json) | Centers for Medicare & Medicaid Services | United States | No key | Yes | 2026-12-25 |
 | [Open Buildings (Google)](catalog/sources/google-open-buildings.json) | Google Research | Belize, Latin America and the Caribbean, Africa, South and Southeast Asia | No key | Yes | 2026-12-25 |
 | [Open Source Places (Foursquare)](catalog/sources/foursquare-open-places.json) | Foursquare | Worldwide | Free login | Yes | 2026-12-25 |
 | [OpenStreetMap](catalog/sources/openstreetmap.json) | OpenStreetMap Foundation and contributors | Worldwide | No key | With conditions | 2026-12-25 |
 | [Places (Overture Maps)](catalog/sources/overture-places.json) | Overture Maps Foundation | Worldwide | No key | Yes | 2026-12-25 |
 | [Population density maps (Meta)](catalog/sources/meta-population-density.json) | Meta, with CIESIN at Columbia University | Worldwide | No key | Not confirmed | 2026-12-25 |
+| [Prithvi satellite image model (IBM and NASA)](catalog/sources/prithvi-earth-model.json) | IBM, NASA and Jülich Supercomputing Centre | Worldwide | No key | Yes | 2026-12-25 |
 | [Private schools](catalog/sources/nces-private-schools.json) | National Center for Education Statistics | United States | No key | Yes | 2026-12-25 |
 | [Public libraries](catalog/sources/imls-public-libraries.json) | Institute of Museum and Library Services (IMLS) | United States | No key | Yes | 2026-12-25 |
 | [Public schools](catalog/sources/nces-public-schools.json) | National Center for Education Statistics | United States | No key | Yes | 2026-12-25 |
@@ -64,11 +79,20 @@ Part of the [Access To](https://github.com/dougdevitre/access-to) civic tech pro
 | [River and stream readings (USGS)](catalog/sources/usgs-river-readings.json) | U.S. Geological Survey | United States | No key | Yes | 2026-12-25 |
 | [River forecasts and flood stages (NOAA)](catalog/sources/noaa-river-forecasts.json) | NOAA National Water Prediction Service | United States | No key | Not confirmed | 2026-12-25 |
 | [Seabed and land heights (GEBCO)](catalog/sources/gebco-seabed.json) | General Bathymetric Chart of the Oceans (GEBCO) | Worldwide | No key | With conditions | 2026-12-25 |
+| [SEN12MS training images](catalog/sources/sen12ms-training-set.json) | Technical University of Munich | Worldwide | No key | Not confirmed | 2026-12-25 |
+| [Sen1Floods11 flood training images](catalog/sources/sen1floods11.json) | Cloud to Street | Worldwide | No key | Not confirmed | 2026-12-25 |
+| [Sentinel-1 radar images (corrected copy)](catalog/sources/sentinel-1-radar.json) | European Union, Copernicus programme (Microsoft Planetary Computer copy) | Worldwide | Free login | Not confirmed | 2026-12-25 |
+| [Sentinel-2 satellite images](catalog/sources/sentinel-2-images.json) | European Union, Copernicus programme (AWS copy) | Worldwide | No key | Yes | 2026-12-25 |
 | [Stores that accept SNAP](catalog/sources/usda-snap-retailers.json) | USDA Food and Nutrition Administration | United States | No key | Yes | 2026-12-25 |
 | [Toxics Release Inventory](catalog/sources/epa-toxics-release-inventory.json) | U.S. Environmental Protection Agency | United States | No key | Yes | 2026-12-25 |
+| [Tree cover loss (Global Forest Watch)](catalog/sources/global-forest-watch.json) | University of Maryland and World Resources Institute | Worldwide | No key | Yes | 2026-12-25 |
 | [Tree height maps (Meta and World Resources Institute)](catalog/sources/meta-canopy-height.json) | Meta and World Resources Institute | Worldwide | No key | Yes | 2026-12-25 |
 | [WIC offices and stores, Missouri](catalog/sources/mo-wic-offices.json) | Missouri Department of Health and Senior Services | Missouri | No key | Not confirmed | 2026-12-25 |
+| [World Settlement Footprint 2019](catalog/sources/world-settlement-footprint.json) | German Aerospace Center (DLR) | Worldwide | No key | Yes | 2026-12-25 |
+| [WorldCover land cover (European Space Agency)](catalog/sources/esa-worldcover.json) | European Space Agency and VITO | Worldwide | No key | Not confirmed | 2026-12-25 |
 | [WorldPop population grids](catalog/sources/worldpop.json) | WorldPop, University of Southampton | Worldwide | No key | Yes | 2026-12-25 |
+| [xView2 building damage images](catalog/sources/xview2-building-damage.json) | Defense Innovation Unit and Carnegie Mellon University | Worldwide | Free login | Not confirmed | 2026-12-25 |
+| [Yearly land cover (Esri and Impact Observatory)](catalog/sources/esri-land-cover.json) | Impact Observatory, Microsoft and Esri | Worldwide | No key | Yes | 2026-12-25 |
 | [ZIP Code areas for maps (ZCTAs)](catalog/sources/census-zip-code-areas.json) | U.S. Census Bureau | United States | No key | Not confirmed | 2026-12-25 |
 <!-- END GENERATED: catalog -->
 
@@ -81,6 +105,16 @@ Take the whole list as [JSON](exports/catalog.json) or as a [spreadsheet file (C
 3. **Try the data address.** `tested` is the day it last answered us. `null` means we have not tried it.
 4. **Give credit** with the line in the entry, next to the number or map.
 5. **Show the date** of the data, so people know how old it is.
+
+## Where to look for more
+
+These are search tools and collections, not single datasets. Each dataset inside has its own terms, and we have not checked them all.
+
+- [Google Dataset Search](https://datasetsearch.research.google.com): a search engine for datasets.
+- [Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/catalog): a catalog of satellite and climate data. Downloads without an account are slower.
+- [Google Earth Engine Data Catalog](https://developers.google.com/earth-engine/datasets/catalog): a very large catalog. You need an account, and business use needs a paid license.
+- [IBM and NASA on Hugging Face](https://huggingface.co/ibm-nasa-geospatial): models and datasets for satellite pictures.
+- [SATIN](https://huggingface.co/datasets/jonathan-roberts1/SATIN): 27 sets of labeled satellite and airplane pictures, for testing computer models. Check the license of each one.
 
 ## What the labels mean
 

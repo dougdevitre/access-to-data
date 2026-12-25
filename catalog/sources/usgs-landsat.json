@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema.json",
+  "id": "usgs-landsat",
+  "name": "Landsat satellite images",
+  "summary": "Pictures of the Earth's land since 1972, the longest record of its kind, now in 30-meter squares.",
+  "publisher": "U.S. Geological Survey and NASA",
+  "topics": [
+    "imagery",
+    "environment"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://www.usgs.gov/landsat-missions/landsat-collection-2",
+  "data": [
+    {
+      "label": "EarthExplorer search",
+      "url": "https://earthexplorer.usgs.gov",
+      "format": "Web search. Files are cloud-ready GeoTIFF",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "free_login",
+    "sign_up_url": "https://earthexplorer.usgs.gov",
+    "note": "You need a free USGS login to download."
+  },
+  "license": {
+    "name": "Public domain",
+    "url": "https://usgs.gov/faqs/are-landsat-data-cloud-still-considered-be-within-public-domain",
+    "basis": "publisher_page",
+    "commercial_use": "yes",
+    "note": "USGS says you do not need permission. It asks you to name it as the source."
+  },
+  "credit": {
+    "text": "Landsat image courtesy of the U.S. Geological Survey",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "daily",
+  "care_note": "Old and new pictures come from different cameras. Use Collection 2 for all years, and compare the same season, or a normal change can look like damage.",
+  "personal_data": {
+    "level": "none",
+    "note": "Too coarse to show a person or a car."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://usgs.gov/faqs/are-landsat-data-cloud-still-considered-be-within-public-domain",
+      "https://www.usgs.gov/centers/eros/data-citation"
+    ],
+    "note": "Read as search excerpts. The login detail comes from an earlier Access To list."
+  }
+}
