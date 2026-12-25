@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema.json",
+  "id": "nces-private-schools",
+  "name": "Private schools",
+  "summary": "Private schools that answered the federal Private School Survey, with a map point for each.",
+  "publisher": "National Center for Education Statistics",
+  "topics": [
+    "education"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
+  "home_page": "https://nces.ed.gov/surveys/pss/privateschoolsearch/",
+  "data": [
+    {
+      "label": "Map service, 2023-24",
+      "url": "https://nces.ed.gov/opengis/rest/services/K12_School_Locations/EDGE_GEOCODE_PRIVATESCH_2324/MapServer/0",
+      "format": "ArcGIS map service (JSON)",
+      "tested": null
+    },
+    {
+      "label": "Current list, CSV",
+      "url": "https://data-nces.opendata.arcgis.com/api/download/v1/items/1c004a108b18460bba1ddb29ec1f7982/csv?layers=0",
+      "format": "CSV",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Public domain, as listed on data.gov",
+    "url": "https://catalog.data.gov/dataset/private-school-locations-current",
+    "basis": "official_listing",
+    "commercial_use": "yes"
+  },
+  "credit": {
+    "text": "Source: National Center for Education Statistics, Private School Survey and EDGE",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "occasional",
+  "care_note": "The survey runs every two years, so a school may have closed, moved or opened since. A school that did not answer may be missing. Say \"call first\".",
+  "personal_data": {
+    "level": "places",
+    "note": "School names and addresses. These are places with children: do not add photos, schedules or staff names."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://catalog.data.gov/dataset/private-school-locations-current"
+    ]
+  }
+}

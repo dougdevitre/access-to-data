@@ -1,0 +1,57 @@
+{
+  "$schema": "../schema.json",
+  "id": "noaa-river-forecasts",
+  "name": "River forecasts and flood stages (NOAA)",
+  "summary": "For river gauges across the United States: current level, forecast, the levels that count as minor, moderate and major flooding, and past crests.",
+  "publisher": "NOAA National Water Prediction Service",
+  "topics": [
+    "flood",
+    "safety",
+    "weather"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
+  "home_page": "https://water.noaa.gov/",
+  "data": [
+    {
+      "label": "One gauge",
+      "url": "https://api.water.noaa.gov/nwps/v1/gauges/EADM7",
+      "format": "JSON",
+      "note": "EADM7 is the Mississippi River at St. Louis. The guide to every request is at api.water.noaa.gov/nwps/v1/docs.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Terms to be confirmed",
+    "url": "https://water.noaa.gov/about/api",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "NOAA's page for this service states no terms of use."
+  },
+  "credit": {
+    "text": "Source: NOAA National Water Prediction Service",
+    "required": false
+  },
+  "trust_level": "official_estimate",
+  "updates": "live",
+  "care_note": "A forecast can change within hours, and not every gauge has one. This is not a warning service. Point people to Weather Service alerts, and keep 911 first.",
+  "personal_data": {
+    "level": "none",
+    "note": "River levels only."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://water.noaa.gov/about/api"
+    ],
+    "note": "NOAA marks some related services as experimental. This one is not. The example gauge comes from earlier Access To work."
+  }
+}

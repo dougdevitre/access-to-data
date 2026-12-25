@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema.json",
+  "id": "census-zip-code-areas",
+  "name": "ZIP Code areas for maps (ZCTAs)",
+  "summary": "Map shapes the Census Bureau draws to stand in for ZIP Codes, built from 2020 census blocks.",
+  "publisher": "U.S. Census Bureau",
+  "topics": [
+    "boundaries",
+    "population"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
+  "home_page": "https://www.census.gov/programs-surveys/geography/guidance/geo-areas/zctas.html",
+  "data": [
+    {
+      "label": "Map service",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/PUMA_TAD_TAZ_UGA_ZCTA/MapServer",
+      "format": "ArcGIS map service (JSON, GeoJSON)",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Terms to be confirmed",
+    "url": "https://census.gov/about/policies/citation.html",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "The Census Bureau's citation page asks for credit and says nothing about permission."
+  },
+  "credit": {
+    "text": "Source: U.S. Census Bureau, TIGERweb",
+    "required": false
+  },
+  "trust_level": "official_estimate",
+  "updates": "occasional",
+  "care_note": "These are not real ZIP Codes. Some ZIP Codes have no area, and an address can fall in an area with a different number. Do not use them for mail or to decide who can get a service.",
+  "personal_data": {
+    "level": "none",
+    "note": "Map shapes only."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://www.census.gov/programs-surveys/geography/guidance/geo-areas/zctas.html",
+      "https://census.gov/about/policies/citation.html"
+    ],
+    "note": "The first page was read as a search excerpt."
+  }
+}

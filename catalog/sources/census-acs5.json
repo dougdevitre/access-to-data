@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema.json",
+  "id": "census-acs5",
+  "name": "American Community Survey, 5-year estimates",
+  "summary": "Estimates of population, income, housing, work, schooling, language and more, down to small areas called tracts and block groups.",
+  "publisher": "U.S. Census Bureau",
+  "topics": [
+    "population",
+    "housing",
+    "jobs",
+    "education"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
+  "home_page": "https://www.census.gov/data/developers/data-sets/acs-5year.html",
+  "data": [
+    {
+      "label": "Data API",
+      "url": "https://api.census.gov/data.html",
+      "format": "JSON, with your key",
+      "note": "Lists every dataset and year. The 5-year survey is under acs/acs5.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "free_key",
+    "sign_up_url": "https://api.census.gov/data/key_signup.html"
+  },
+  "license": {
+    "name": "Census Bureau API Terms of Service",
+    "url": "https://census.gov/data/developers/terms-of-service.html",
+    "basis": "publisher_page",
+    "commercial_use": "conditions",
+    "note": "Show the Census Bureau's notice prominently in your app. Never try to identify a person, household or business. If you change the numbers, do not present them as the Census Bureau's. The terms neither allow nor forbid commercial use."
+  },
+  "credit": {
+    "text": "This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.",
+    "required": true
+  },
+  "trust_level": "official_estimate",
+  "updates": "yearly",
+  "care_note": "These are survey estimates with a margin of error, and small areas can have a very large one. Show it. You can add counts across areas, but you cannot add or average medians.",
+  "personal_data": {
+    "level": "none",
+    "note": "Group figures only. The terms forbid trying to identify anyone."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://census.gov/data/developers/terms-of-service.html"
+    ],
+    "note": "The survey page and the key sign-up address come from earlier Access To work."
+  }
+}

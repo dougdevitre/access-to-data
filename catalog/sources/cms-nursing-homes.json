@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema.json",
+  "id": "cms-nursing-homes",
+  "name": "Nursing homes",
+  "summary": "Nursing homes certified by Medicare or Medicaid, with address, beds, staffing, inspections and star ratings.",
+  "publisher": "Centers for Medicare & Medicaid Services",
+  "topics": [
+    "health"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
+  "home_page": "https://data.cms.gov/provider-data/dataset/4pq5-n9py",
+  "data": [
+    {
+      "label": "Dataset details, with the newest CSV link",
+      "url": "https://data.cms.gov/provider-data/api/1/metastore/schemas/dataset/items/4pq5-n9py",
+      "format": "JSON",
+      "note": "The CSV address changes with each release, so read it from here.",
+      "tested": "2026-12-25"
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "U.S. government work, public domain",
+    "url": "https://data.cms.gov/sites/default/files/2024-10/7ef65521-65a4-41ed-b600-3a0011f8ec4b/API%20Guide%20Formatted%201_6.pdf",
+    "basis": "publisher_page",
+    "commercial_use": "yes",
+    "note": "CMS's guide to data.cms.gov says you do not need permission to reuse government works, that credit is appreciated, and that a few datasets have their own license. Do not suggest that the government endorses you. The guide covers data.cms.gov as a whole. We found no license on this dataset's own listing."
+  },
+  "credit": {
+    "text": "Source: Centers for Medicare & Medicaid Services, Provider Information",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "monthly",
+  "care_note": "One star rating cannot carry the whole story, and parts of it are reported by the homes themselves. Do not make your own score. Link to Care Compare on Medicare.gov, and suggest a visit.",
+  "personal_data": {
+    "level": "places",
+    "note": "Facility names, addresses and phones. Do not save who searched for care."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://data.cms.gov/provider-data/api/1/metastore/schemas/dataset/items/4pq5-n9py",
+      "https://data.cms.gov/sites/default/files/2024-10/7ef65521-65a4-41ed-b600-3a0011f8ec4b/API%20Guide%20Formatted%201_6.pdf"
+    ],
+    "note": "The monthly schedule comes from earlier Access To work. CMS lists the next update as January 27, 2027."
+  }
+}
