@@ -9,18 +9,27 @@ A list of open data that people can use to build helpful things, with plain note
 
 Part of the [Access To](https://github.com/dougdevitre/access-to) civic tech projects by Doug Devitre, Community Development Catalyst.
 
-> **Early days.** The first entries are samples to settle the format. More sources and a set of project ideas are on the way.
+> **Early days.** The list is growing in small batches. Project ideas are on the way.
 
 ## The catalog
 
 <!-- BEGIN GENERATED: catalog (npm run build) -->
-**3 sources**
+**12 sources**
 
 | Source | Publisher | Covers | Access | Commercial use | Last checked |
 |---|---|---|---|---|---|
+| [AirNow air quality](catalog/sources/epa-airnow.json) | U.S. Environmental Protection Agency, AirNow | United States | Free key | With conditions | 2026-12-25 |
+| [Farmers markets](catalog/sources/usda-farmers-markets.json) | USDA Agricultural Marketing Service | United States | Free key | Not confirmed | 2026-12-25 |
+| [Federally funded health centers](catalog/sources/hrsa-health-centers.json) | Health Resources and Services Administration (HRSA) | United States | No key | Yes | 2026-12-25 |
+| [Head Start locations](catalog/sources/ohs-head-start-locations.json) | Office of Head Start, U.S. Department of Health and Human Services | United States | No key | With conditions | 2026-12-25 |
+| [HUD-approved housing counselors](catalog/sources/hud-housing-counselors.json) | U.S. Department of Housing and Urban Development | United States | No key | Not confirmed | 2026-12-25 |
 | [Metro Transit schedules and live feeds, St. Louis](catalog/sources/metro-stl-transit-feeds.json) | Metro Transit (Bi-State Development) | St. Louis region, Missouri and Illinois | No key | With conditions | 2026-12-25 |
+| [Missouri House and Senate districts](catalog/sources/mo-legislative-districts.json) | Missouri Office of Administration, Redistricting Office | Missouri | No key | Not confirmed | 2026-12-25 |
+| [National Weather Service alerts and forecasts](catalog/sources/nws-weather-api.json) | National Weather Service (NOAA) | United States | No key | Yes | 2026-12-25 |
 | [Recycling drop-off sites, City of St. Louis](catalog/sources/stl-recycling-dropoffs.json) | City of St. Louis, Street Department | City of St. Louis, Missouri | No key | Not confirmed | 2026-12-25 |
+| [Rental housing with HUD support](catalog/sources/hud-assisted-housing.json) | U.S. Department of Housing and Urban Development | United States | No key | Not confirmed | 2026-12-25 |
 | [Stores that accept SNAP](catalog/sources/usda-snap-retailers.json) | USDA Food and Nutrition Administration | United States | No key | Yes | 2026-12-25 |
+| [WIC offices and stores, Missouri](catalog/sources/mo-wic-offices.json) | Missouri Department of Health and Senior Services | Missouri | No key | Not confirmed | 2026-12-25 |
 <!-- END GENERATED: catalog -->
 
 Take the whole list as [JSON](exports/catalog.json) or as a [spreadsheet file (CSV)](exports/catalog.csv).

@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema.json",
+  "id": "nws-weather-api",
+  "name": "National Weather Service alerts and forecasts",
+  "summary": "Active weather alerts, 7-day and hourly forecasts, and station readings for any place in the United States.",
+  "publisher": "National Weather Service (NOAA)",
+  "topics": [
+    "weather",
+    "safety"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
+  "home_page": "https://www.weather.gov/documentation/services-web-api",
+  "data": [
+    {
+      "label": "Active alerts for a state",
+      "url": "https://api.weather.gov/alerts/active?area=MO",
+      "format": "GeoJSON",
+      "note": "Change MO to another state's two-letter code.",
+      "tested": null
+    },
+    {
+      "label": "Forecast lookup for a point",
+      "url": "https://api.weather.gov/points/38.627,-90.1994",
+      "format": "GeoJSON",
+      "note": "This example is downtown St. Louis. The answer holds the address of that place's forecast. Ask for that address next.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open",
+    "note": "No key today. Every request must send a User-Agent header that names your app and how to reach you. The Weather Service says a key will replace this in the future."
+  },
+  "license": {
+    "name": "Open data, free to use for any purpose",
+    "url": "https://www.weather.gov/documentation/services-web-api",
+    "basis": "publisher_page",
+    "commercial_use": "yes"
+  },
+  "credit": {
+    "text": "Source: National Weather Service",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "live",
+  "care_note": "This is not an emergency service. An alert can arrive late or fail to load. Say when you last checked, keep 911 first, and never show \"no alerts\" when the request failed.",
+  "personal_data": {
+    "level": "none",
+    "note": "Weather only. The point you ask about can reveal where a person is, so do not save it."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://weather.gov/documentation/services-web-api"
+    ],
+    "note": "Alerts are official notices. Forecasts are estimates."
+  }
+}

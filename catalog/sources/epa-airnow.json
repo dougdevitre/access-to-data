@@ -1,0 +1,57 @@
+{
+  "$schema": "../schema.json",
+  "id": "epa-airnow",
+  "name": "AirNow air quality",
+  "summary": "Current Air Quality Index readings and forecasts for reporting areas across the United States, gathered from federal, state, local and tribal agencies.",
+  "publisher": "U.S. Environmental Protection Agency, AirNow",
+  "topics": [
+    "environment",
+    "health"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
+  "home_page": "https://docs.airnowapi.org/",
+  "data": [
+    {
+      "label": "Current readings near a point",
+      "url": "https://www.airnowapi.org/aq/observation/current/ziplatlong/",
+      "format": "JSON or CSV, with your key",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "free_key",
+    "sign_up_url": "https://docs.airnowapi.org/account/request/",
+    "note": "Free account. You agree to the data use guidelines when you sign up."
+  },
+  "license": {
+    "name": "EPA AirNow Data Use Guidelines",
+    "url": "https://docs.airnowapi.org/account/request/",
+    "basis": "publisher_page",
+    "commercial_use": "conditions",
+    "note": "Say that the data is preliminary, give credit, do not change the values, and do not use them for trends or regulation. Tell AirNow and the agencies about products that rely on the data. The guidelines do not mention commercial use."
+  },
+  "credit": {
+    "text": "Air quality data: EPA AirNow and participating agencies. Preliminary and subject to change.",
+    "required": true
+  },
+  "trust_level": "official_record",
+  "updates": "hourly",
+  "care_note": "A reading covers a whole reporting area, not one street. Show AirNow's own category name, say the data is preliminary, and do not add health advice of your own.",
+  "personal_data": {
+    "level": "none",
+    "note": "Air readings only. The point you ask about can reveal where a person is, so do not save it."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://docs.airnowapi.org/account/request/"
+    ],
+    "note": "The data address and the hourly schedule come from earlier Access To work, not from a page read on this date."
+  }
+}

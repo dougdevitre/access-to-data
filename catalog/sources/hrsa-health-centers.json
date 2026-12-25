@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema.json",
+  "id": "hrsa-health-centers",
+  "name": "Federally funded health centers",
+  "summary": "Health center sites that see patients whether or not they can pay, including look-alike sites that follow the same rules.",
+  "publisher": "Health Resources and Services Administration (HRSA)",
+  "topics": [
+    "health",
+    "benefits"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
+  "home_page": "https://data.hrsa.gov/topics/health-centers",
+  "data": [
+    {
+      "label": "Download page: Health Center Service Delivery and Look-Alike Sites",
+      "url": "https://data.hrsa.gov/data/download",
+      "format": "CSV and Excel",
+      "tested": null
+    },
+    {
+      "label": "Map service",
+      "url": "https://gisportal.hrsa.gov/server/rest/services/HealthCareFacilities/PrimaryHealthCareFacilities_FS/MapServer/0",
+      "format": "ArcGIS map service (JSON)",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Usage limitations: none",
+    "url": "https://data.hrsa.gov/data/data-sources",
+    "basis": "publisher_page",
+    "commercial_use": "yes",
+    "note": "HRSA's list of data sources gives \"None\" as the usage limitations for its health center sites."
+  },
+  "credit": {
+    "text": "Source: Health Resources and Services Administration, data.hrsa.gov",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "not_stated",
+  "care_note": "Some sites are offices, mobile vans, school clinics or open only part of the year. Check the site type and status, and say \"call first\". This is not for emergencies: keep 911 first.",
+  "personal_data": {
+    "level": "places",
+    "note": "Clinic names and addresses. Do not save who looked for care."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://data.hrsa.gov/data/data-sources",
+      "https://data.hrsa.gov/topics/health-centers",
+      "https://data.hrsa.gov/about/faq"
+    ],
+    "note": "The last two pages were read as search excerpts. The map service address comes from earlier Access To work."
+  }
+}
