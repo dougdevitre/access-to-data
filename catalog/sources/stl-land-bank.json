@@ -25,10 +25,11 @@
       "tested": null
     },
     {
-      "label": "For sale, map service",
+      "label": "Land bank map service",
       "url": "https://maps9.stlouis-mo.gov/arcgis/rest/services/SLDC/Available_LRA_Real_Estate/MapServer/0",
       "format": "ArcGIS map service (JSON)",
-      "tested": null
+      "tested": null,
+      "note": "The City says this holds property that is available and property that is not. Keep only rows with the status \"Available\"."
     },
     {
       "label": "For sale, download page",

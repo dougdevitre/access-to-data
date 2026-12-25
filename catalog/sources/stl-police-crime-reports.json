@@ -27,7 +27,7 @@
   },
   "license": {
     "name": "Terms to be confirmed with the police department",
-    "url": "https://slmpd.org/wp-content/uploads/2024/03/NIBRSCrimeDataFAQ.pdf",
+    "url": "https://slmpd.org/stats/",
     "basis": "to_confirm",
     "commercial_use": "unconfirmed",
     "note": "The department's guide to the files states no terms of use. Ask before you republish the rows."
@@ -47,9 +47,8 @@
     "date": "2026-12-25",
     "method": "ai_reader",
     "pages": [
-      "https://slmpd.org/wp-content/uploads/2024/03/NIBRSCrimeDataFAQ.pdf",
       "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=69"
     ],
-    "note": "The first page was read in full. The second was read as a search excerpt. An earlier Access To project read the files in December 2026."
+    "note": "The department's guide to these files, a PDF on its website, was read in full. The City's dataset page was read as a search excerpt. The page with the files was not opened this time. An earlier Access To project read the files in December 2026."
   }
 }

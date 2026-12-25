@@ -56,10 +56,11 @@
     "date": "2026-12-25",
     "method": "ai_reader",
     "pages": [
+      "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=82",
       "https://www.stlouis-mo.gov/data/datasets/distribution.cfm?id=189",
       "https://www.stlouis-mo.gov/data/departments/department.cfm?id=48",
       "https://dynamic.stlouis-mo.gov/opendata/terms.cfm"
     ],
-    "note": "The City's web pages were read as search excerpts. The parcel dataset's own page was not opened. An earlier Access To project read the data address in December 2026."
+    "note": "The City's web pages, including the parcel dataset's own page, were read as search excerpts. An earlier Access To project read the data address in December 2026."
   }
 }
