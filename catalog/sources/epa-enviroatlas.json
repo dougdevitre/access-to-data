@@ -1,0 +1,64 @@
+{
+  "$schema": "../schema.json",
+  "id": "epa-enviroatlas",
+  "name": "EnviroAtlas: trees, parks and green space",
+  "summary": "Small-area measures of tree cover, park access and other green space for St. Louis and other city areas, with some layers for the whole country.",
+  "publisher": "U.S. Environmental Protection Agency",
+  "topics": [
+    "environment",
+    "health"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
+  "home_page": "https://www.epa.gov/enviroatlas",
+  "data": [
+    {
+      "label": "City-area measures, map service",
+      "url": "https://enviroatlas.epa.gov/arcgis/rest/services/Communities/Community_BGmetrics/MapServer",
+      "format": "ArcGIS map service (JSON)",
+      "tested": null
+    },
+    {
+      "label": "Download page",
+      "url": "https://www.epa.gov/enviroatlas/forms/enviroatlas-data-download",
+      "format": "Web page with downloads",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Public domain, EPA data license",
+    "url": "https://edg.epa.gov/EPA_Data_License.html",
+    "basis": "publisher_page",
+    "commercial_use": "yes",
+    "note": "EPA says data it produces are in the public domain unless a dataset says otherwise. Some EnviroAtlas layers come from other groups, so check each layer. EnviroAtlas's own terms page does not mention reuse."
+  },
+  "credit": {
+    "text": "Source: U.S. Environmental Protection Agency, EnviroAtlas",
+    "required": false
+  },
+  "trust_level": "research_model",
+  "updates": "occasional",
+  "care_note": "Many layers are models, and the St. Louis set came out in 2019, so trees may have grown or been lost since. EPA says it does not replace a look at the ground. Treat -99999 as \"no data\", not as a number.",
+  "personal_data": {
+    "level": "none",
+    "note": "Area measures only."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://edg.epa.gov/EPA_Data_License.html",
+      "https://www.epa.gov/node/180195",
+      "https://www.epa.gov/node/246471",
+      "https://www.epa.gov/enviroatlas/enviroatlas-web-services"
+    ],
+    "note": "The first page is a stored copy. The last two were read as search excerpts. The no-data value comes from earlier Access To work."
+  }
+}

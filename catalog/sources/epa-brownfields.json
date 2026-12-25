@@ -1,0 +1,57 @@
+{
+  "$schema": "../schema.json",
+  "id": "epa-brownfields",
+  "name": "Brownfields program properties",
+  "summary": "Properties that a community assessed or cleaned up with help from EPA's Brownfields program.",
+  "publisher": "U.S. Environmental Protection Agency",
+  "topics": [
+    "environment",
+    "land"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
+  "home_page": "https://www.epa.gov/cleanups/cleanups-my-community",
+  "data": [
+    {
+      "label": "Map service",
+      "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Cleanups_in_my_Community_Sites/FeatureServer/0",
+      "format": "ArcGIS feature service (JSON)",
+      "note": "This layer holds several cleanup programs. Use its grant markers to pick out Brownfields properties.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Public domain, EPA data license",
+    "url": "https://edg.epa.gov/EPA_Data_License.html",
+    "basis": "publisher_page",
+    "commercial_use": "yes",
+    "note": "EPA says data it produces are in the public domain unless a dataset says otherwise."
+  },
+  "credit": {
+    "text": "Source: U.S. Environmental Protection Agency, Brownfields program (ACRES)",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "not_stated",
+  "care_note": "Being listed means a property got help. It does not say what was found, whether cleanup is finished, or whether the land is safe today. Do not label a place \"contaminated\". Link to EPA's page for one property.",
+  "personal_data": {
+    "level": "places",
+    "note": "Property names and addresses. Some may be privately owned."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://edg.epa.gov/EPA_Data_License.html",
+      "https://catalog.data.gov/dataset/acres-brownfields-properties"
+    ],
+    "note": "The first page is a stored copy. The second was read as a search excerpt. What the layer leaves out comes from earlier Access To work."
+  }
+}

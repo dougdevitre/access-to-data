@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema.json",
+  "id": "doe-charging-stations",
+  "name": "Electric car charging and other fuel stations",
+  "summary": "Public stations for electric cars and other alternative fuels, with plug types, hours and who can use them.",
+  "publisher": "U.S. Department of Energy, Alternative Fuels Data Center",
+  "topics": [
+    "transportation",
+    "environment"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
+  "home_page": "https://afdc.energy.gov/stations",
+  "data": [
+    {
+      "label": "Data API",
+      "url": "https://developer.nlr.gov/api/alt-fuel-stations/v1.json",
+      "format": "JSON, with your key",
+      "note": "Use fuel_type=ELEC for electric charging.",
+      "tested": null
+    },
+    {
+      "label": "Download page",
+      "url": "https://afdc.energy.gov/data_download",
+      "format": "Web page with downloads",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "free_key",
+    "sign_up_url": "https://developer.nlr.gov/signup/",
+    "note": "The lab changed its name from NREL to NLR, so older guides show developer.nrel.gov. We did not open the sign-up page."
+  },
+  "license": {
+    "name": "Alternative Fuels Data Center data terms",
+    "url": "https://afdc.energy.gov/data_download",
+    "basis": "publisher_page",
+    "commercial_use": "conditions",
+    "note": "You may use the data for any purpose. By using it you agree to cover the Energy Department and the lab against claims that come from your use, so a business may want legal advice. Do not use their names to promote your product."
+  },
+  "credit": {
+    "text": "Source: U.S. Department of Energy, Alternative Fuels Data Center",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "daily",
+  "care_note": "A listed station may be broken, busy or behind a gate. Say \"check before you go\", and never count on one station for a long trip.",
+  "personal_data": {
+    "level": "places",
+    "note": "Station names, addresses and phones. Do not save where a person drives."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://afdc.energy.gov/data_download",
+      "https://catalog.data.gov/dataset/alternative-fueling-stations1"
+    ],
+    "note": "The first page is a stored copy. The second was read as a search excerpt. It says the data are updated daily."
+  }
+}

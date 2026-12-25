@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema.json",
+  "id": "usda-food-access-atlas",
+  "name": "Distance to a supermarket (Food Access Research Atlas)",
+  "summary": "For each census tract, how many people live far from a supermarket, supercenter or large grocery store, with income and car access.",
+  "publisher": "USDA Economic Research Service",
+  "topics": [
+    "food",
+    "population"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
+  "home_page": "https://www.ers.usda.gov/data-products/food-access-research-atlas/",
+  "data": [
+    {
+      "label": "Map service, 2019",
+      "url": "https://gisportal.ers.usda.gov/server/rest/services/FARA/FARA_2019/MapServer",
+      "format": "ArcGIS map service (JSON)",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Creative Commons Zero (CC0), as listed on data.gov",
+    "url": "https://catalog.data.gov/dataset/food-access-research-atlas",
+    "basis": "official_listing",
+    "commercial_use": "yes"
+  },
+  "credit": {
+    "text": "Source: USDA Economic Research Service, Food Access Research Atlas, 2019",
+    "required": false
+  },
+  "trust_level": "official_estimate",
+  "updates": "occasional",
+  "care_note": "The stores are from 2019, and the areas are 2010 census tracts, which do not match 2020 tracts. Small shops, markets and pantries are not counted. Do not use it to find food today, or as a label for a neighborhood.",
+  "personal_data": {
+    "level": "none",
+    "note": "Area figures only."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://catalog.data.gov/dataset/food-access-research-atlas",
+      "https://www.ers.usda.gov/data-products/food-access-research-atlas/documentation/large-retailer-access-map-data-sources-and-technical-methods"
+    ],
+    "note": "Both pages were read as search excerpts. The map service address and the 2010 tracts come from earlier Access To work. USDA has added a second map, of stores that accept SNAP, which we have not read."
+  }
+}
