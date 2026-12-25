@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema.json",
+  "id": "fema-disaster-declarations",
+  "name": "Disaster declarations",
+  "summary": "Every federal disaster and emergency declaration, with the kind of event, the dates and the counties named.",
+  "publisher": "Federal Emergency Management Agency (FEMA)",
+  "topics": [
+    "safety"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
+  "home_page": "https://www.fema.gov/openfema-data-page/disaster-declarations-summaries-v2",
+  "data": [
+    {
+      "label": "Data API",
+      "url": "https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries",
+      "format": "JSON and CSV",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "OpenFEMA Terms and Conditions",
+    "url": "https://www.fema.gov/about/openfema/terms-conditions",
+    "basis": "publisher_page",
+    "commercial_use": "conditions",
+    "note": "Cite the dataset and the date you downloaded it, and say that FEMA does not endorse your product. We read these terms as a search excerpt because the full page did not load, so read them yourself first."
+  },
+  "credit": {
+    "text": "Source: FEMA, OpenFEMA. This product uses the FEMA OpenFEMA API, but is not endorsed by FEMA.",
+    "required": true
+  },
+  "trust_level": "official_record",
+  "updates": "not_stated",
+  "care_note": "A declaration means federal help was made available. It does not say how much damage a place had, or that a person qualifies for help. Send people to DisasterAssistance.gov to apply.",
+  "personal_data": {
+    "level": "none",
+    "note": "Events and counties only."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://fema.gov/about/openfema/terms-conditions",
+      "https://www.fema.gov/api/open/v1/OpenFemaDataSets"
+    ],
+    "note": "Both pages were read as search excerpts."
+  }
+}

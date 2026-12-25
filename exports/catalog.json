@@ -1,8 +1,286 @@
 {
   "name": "Access to Data catalog",
   "note": "Each dataset keeps its publisher's own license. Read it before you use the data.",
-  "count": 12,
+  "count": 24,
   "sources": [
+    {
+      "id": "census-acs5",
+      "name": "American Community Survey, 5-year estimates",
+      "summary": "Estimates of population, income, housing, work, schooling, language and more, down to small areas called tracts and block groups.",
+      "publisher": "U.S. Census Bureau",
+      "topics": [
+        "population",
+        "housing",
+        "jobs",
+        "education"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://www.census.gov/data/developers/data-sets/acs-5year.html",
+      "data": [
+        {
+          "label": "Data API",
+          "url": "https://api.census.gov/data.html",
+          "format": "JSON, with your key",
+          "note": "Lists every dataset and year. The 5-year survey is under acs/acs5.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "free_key",
+        "sign_up_url": "https://api.census.gov/data/key_signup.html"
+      },
+      "license": {
+        "name": "Census Bureau API Terms of Service",
+        "url": "https://census.gov/data/developers/terms-of-service.html",
+        "basis": "publisher_page",
+        "commercial_use": "conditions",
+        "note": "Show the Census Bureau's notice prominently in your app. Never try to identify a person, household or business. If you change the numbers, do not present them as the Census Bureau's. The terms neither allow nor forbid commercial use."
+      },
+      "credit": {
+        "text": "This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.",
+        "required": true
+      },
+      "trust_level": "official_estimate",
+      "updates": "yearly",
+      "care_note": "These are survey estimates with a margin of error, and small areas can have a very large one. Show it. You can add counts across areas, but you cannot add or average medians.",
+      "personal_data": {
+        "level": "none",
+        "note": "Group figures only. The terms forbid trying to identify anyone."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://census.gov/data/developers/terms-of-service.html"
+        ],
+        "note": "The survey page and the key sign-up address come from earlier Access To work."
+      }
+    },
+    {
+      "id": "census-lodes",
+      "name": "Jobs by where people work and live (LODES)",
+      "summary": "Counts of jobs for each census block, by where the work is and where workers live, with industry groups.",
+      "publisher": "U.S. Census Bureau, LEHD program",
+      "topics": [
+        "jobs"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://lehd.ces.census.gov/data/",
+      "data": [
+        {
+          "label": "All files, by state",
+          "url": "https://lehd.ces.census.gov/data/lodes/LODES8/",
+          "format": "CSV (gzip)",
+          "note": "\"wac\" files count jobs at the workplace, \"rac\" files at the worker's home, and \"od\" files link the two.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed",
+        "url": "https://census.gov/about/policies/citation.html",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "The Census Bureau's citation page asks for credit and says nothing about permission."
+      },
+      "credit": {
+        "text": "Source: U.S. Census Bureau, LEHD Origin-Destination Employment Statistics (LODES)",
+        "required": false
+      },
+      "trust_level": "official_estimate",
+      "updates": "yearly",
+      "care_note": "The numbers run about two years behind, and the Census Bureau adds small random changes to protect privacy. Use areas larger than a block. A job count does not mean a job is open.",
+      "personal_data": {
+        "level": "none",
+        "note": "Group figures only. Do not use the age, race or pay columns to steer people."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.census.gov/programs-surveys/ces/news-and-updates/updates/11052026.html",
+          "https://lehd.ces.census.gov/data",
+          "https://census.gov/about/policies/citation.html"
+        ],
+        "note": "The first two pages were read as search excerpts. The newest year on this date is 2024, released in November 2026. Some states can be missing from some years. The note on privacy changes comes from earlier Access To work."
+      }
+    },
+    {
+      "id": "census-zip-code-areas",
+      "name": "ZIP Code areas for maps (ZCTAs)",
+      "summary": "Map shapes the Census Bureau draws to stand in for ZIP Codes, built from 2020 census blocks.",
+      "publisher": "U.S. Census Bureau",
+      "topics": [
+        "boundaries",
+        "population"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://www.census.gov/programs-surveys/geography/guidance/geo-areas/zctas.html",
+      "data": [
+        {
+          "label": "Map service",
+          "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/PUMA_TAD_TAZ_UGA_ZCTA/MapServer",
+          "format": "ArcGIS map service (JSON, GeoJSON)",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed",
+        "url": "https://census.gov/about/policies/citation.html",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "The Census Bureau's citation page asks for credit and says nothing about permission."
+      },
+      "credit": {
+        "text": "Source: U.S. Census Bureau, TIGERweb",
+        "required": false
+      },
+      "trust_level": "official_estimate",
+      "updates": "occasional",
+      "care_note": "These are not real ZIP Codes. Some ZIP Codes have no area, and an address can fall in an area with a different number. Do not use them for mail or to decide who can get a service.",
+      "personal_data": {
+        "level": "none",
+        "note": "Map shapes only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.census.gov/programs-surveys/geography/guidance/geo-areas/zctas.html",
+          "https://census.gov/about/policies/citation.html"
+        ],
+        "note": "The first page was read as a search excerpt."
+      }
+    },
+    {
+      "id": "cms-hospitals",
+      "name": "Hospitals",
+      "summary": "Hospitals registered with Medicare, with address, phone, type, whether they have emergency services, and an overall rating.",
+      "publisher": "Centers for Medicare & Medicaid Services",
+      "topics": [
+        "health"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://data.cms.gov/provider-data/dataset/xubh-q36u",
+      "data": [
+        {
+          "label": "Dataset details, with the newest CSV link",
+          "url": "https://data.cms.gov/provider-data/api/1/metastore/schemas/dataset/items/xubh-q36u",
+          "format": "JSON",
+          "note": "The CSV address changes with each release, so read it from here.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "U.S. government work, public domain",
+        "url": "https://data.cms.gov/sites/default/files/2024-10/7ef65521-65a4-41ed-b600-3a0011f8ec4b/API%20Guide%20Formatted%201_6.pdf",
+        "basis": "publisher_page",
+        "commercial_use": "yes",
+        "note": "CMS's guide to data.cms.gov says you do not need permission to reuse government works, that credit is appreciated, and that a few datasets have their own license. Do not suggest that the government endorses you. The guide covers data.cms.gov as a whole. We found no license on this dataset's own listing."
+      },
+      "credit": {
+        "text": "Source: Centers for Medicare & Medicaid Services, Hospital General Information",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "not_stated",
+      "care_note": "This is not for emergencies: keep 911 first. The file gives addresses, not map points, and a mailing city can differ from the real one. Do not rank hospitals by one number.",
+      "personal_data": {
+        "level": "places",
+        "note": "Hospital names, addresses and phones. Do not save who searched for care."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://catalog.data.gov/dataset/hospital-general-information",
+          "https://data.cms.gov/sites/default/files/2024-10/7ef65521-65a4-41ed-b600-3a0011f8ec4b/API%20Guide%20Formatted%201_6.pdf"
+        ]
+      }
+    },
+    {
+      "id": "cms-nursing-homes",
+      "name": "Nursing homes",
+      "summary": "Nursing homes certified by Medicare or Medicaid, with address, beds, staffing, inspections and star ratings.",
+      "publisher": "Centers for Medicare & Medicaid Services",
+      "topics": [
+        "health"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://data.cms.gov/provider-data/dataset/4pq5-n9py",
+      "data": [
+        {
+          "label": "Dataset details, with the newest CSV link",
+          "url": "https://data.cms.gov/provider-data/api/1/metastore/schemas/dataset/items/4pq5-n9py",
+          "format": "JSON",
+          "note": "The CSV address changes with each release, so read it from here.",
+          "tested": "2026-12-25"
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "U.S. government work, public domain",
+        "url": "https://data.cms.gov/sites/default/files/2024-10/7ef65521-65a4-41ed-b600-3a0011f8ec4b/API%20Guide%20Formatted%201_6.pdf",
+        "basis": "publisher_page",
+        "commercial_use": "yes",
+        "note": "CMS's guide to data.cms.gov says you do not need permission to reuse government works, that credit is appreciated, and that a few datasets have their own license. Do not suggest that the government endorses you. The guide covers data.cms.gov as a whole. We found no license on this dataset's own listing."
+      },
+      "credit": {
+        "text": "Source: Centers for Medicare & Medicaid Services, Provider Information",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "monthly",
+      "care_note": "One star rating cannot carry the whole story, and parts of it are reported by the homes themselves. Do not make your own score. Link to Care Compare on Medicare.gov, and suggest a visit.",
+      "personal_data": {
+        "level": "places",
+        "note": "Facility names, addresses and phones. Do not save who searched for care."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://data.cms.gov/provider-data/api/1/metastore/schemas/dataset/items/4pq5-n9py",
+          "https://data.cms.gov/sites/default/files/2024-10/7ef65521-65a4-41ed-b600-3a0011f8ec4b/API%20Guide%20Formatted%201_6.pdf"
+        ],
+        "note": "The monthly schedule comes from earlier Access To work. CMS lists the next update as January 27, 2027."
+      }
+    },
     {
       "id": "epa-airnow",
       "name": "AirNow air quality",
@@ -57,6 +335,172 @@
           "https://docs.airnowapi.org/account/request/"
         ],
         "note": "The data address and the hourly schedule come from earlier Access To work, not from a page read on this date."
+      }
+    },
+    {
+      "id": "fema-disaster-declarations",
+      "name": "Disaster declarations",
+      "summary": "Every federal disaster and emergency declaration, with the kind of event, the dates and the counties named.",
+      "publisher": "Federal Emergency Management Agency (FEMA)",
+      "topics": [
+        "safety"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://www.fema.gov/openfema-data-page/disaster-declarations-summaries-v2",
+      "data": [
+        {
+          "label": "Data API",
+          "url": "https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries",
+          "format": "JSON and CSV",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "OpenFEMA Terms and Conditions",
+        "url": "https://www.fema.gov/about/openfema/terms-conditions",
+        "basis": "publisher_page",
+        "commercial_use": "conditions",
+        "note": "Cite the dataset and the date you downloaded it, and say that FEMA does not endorse your product. We read these terms as a search excerpt because the full page did not load, so read them yourself first."
+      },
+      "credit": {
+        "text": "Source: FEMA, OpenFEMA. This product uses the FEMA OpenFEMA API, but is not endorsed by FEMA.",
+        "required": true
+      },
+      "trust_level": "official_record",
+      "updates": "not_stated",
+      "care_note": "A declaration means federal help was made available. It does not say how much damage a place had, or that a person qualifies for help. Send people to DisasterAssistance.gov to apply.",
+      "personal_data": {
+        "level": "none",
+        "note": "Events and counties only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://fema.gov/about/openfema/terms-conditions",
+          "https://www.fema.gov/api/open/v1/OpenFemaDataSets"
+        ],
+        "note": "Both pages were read as search excerpts."
+      }
+    },
+    {
+      "id": "fema-flood-insurance-claims",
+      "name": "Flood insurance claims",
+      "summary": "Claims filed with the National Flood Insurance Program, with names and addresses removed. Places are given only roughly.",
+      "publisher": "Federal Emergency Management Agency (FEMA)",
+      "topics": [
+        "flood",
+        "housing"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://www.fema.gov/openfema-data-page/nfip-redacted-claims-v3",
+      "data": [
+        {
+          "label": "Data API",
+          "url": "https://www.fema.gov/api/open/v3/NfipClaims",
+          "format": "JSON and CSV",
+          "note": "Millions of rows. Ask for one state or county at a time.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "OpenFEMA Terms and Conditions",
+        "url": "https://www.fema.gov/about/openfema/terms-conditions",
+        "basis": "publisher_page",
+        "commercial_use": "conditions",
+        "note": "Cite the dataset and the date you downloaded it, and say that FEMA does not endorse your product. We read these terms as a search excerpt because the full page did not load, so read them yourself first."
+      },
+      "credit": {
+        "text": "Source: FEMA, OpenFEMA. This product uses the FEMA OpenFEMA API, but is not endorsed by FEMA.",
+        "required": true
+      },
+      "trust_level": "official_record",
+      "updates": "monthly",
+      "care_note": "Most homes have no flood insurance, so few claims does not mean few floods. Map points are rounded and pile up in one spot. Never show them as homes.",
+      "personal_data": {
+        "level": "places",
+        "note": "FEMA removes names and addresses and rounds each location to protect people. Do not try to work out which home a claim belongs to."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://fema.gov/about/openfema/terms-conditions",
+          "https://agents.floodsmart.gov/flood-maps-and-data/faqs-about-nfip-data"
+        ],
+        "note": "Both pages were read as search excerpts. The version 3 address comes from earlier Access To work. FEMA pages found on this date still describe version 2, and the monthly schedule is stated there."
+      }
+    },
+    {
+      "id": "fema-flood-zones",
+      "name": "FEMA flood zones (National Flood Hazard Layer)",
+      "summary": "The flood zones on FEMA's official maps, which set insurance and building rules.",
+      "publisher": "Federal Emergency Management Agency (FEMA)",
+      "topics": [
+        "flood",
+        "housing",
+        "safety"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://www.fema.gov/flood-maps/national-flood-hazard-layer",
+      "data": [
+        {
+          "label": "Map service",
+          "url": "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer",
+          "format": "ArcGIS map service (JSON)",
+          "note": "Find the \"Flood Hazard Zones\" layer by its name. Detailed layers show only when you zoom in past 1:50,000.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed",
+        "url": "https://hazards.fema.gov/femaportal/resources/flood_map_svc.htm",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "FEMA's page for this service states no license."
+      },
+      "credit": {
+        "text": "Source: FEMA, National Flood Hazard Layer",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "occasional",
+      "care_note": "This is not a flood determination, a forecast or a promise of safety. Floods also happen outside the mapped zones, and some places have no digital map. Link to FEMA's Flood Map Service Center for one address.",
+      "personal_data": {
+        "level": "none",
+        "note": "Map zones only. Look up a person's address in their own browser and do not save it."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://hazards.fema.gov/femaportal/resources/flood_map_svc.htm"
+        ],
+        "note": "Preliminary and pending maps are separate services and cannot be used for insurance decisions."
       }
     },
     {
@@ -443,6 +887,179 @@
       }
     },
     {
+      "id": "nces-private-schools",
+      "name": "Private schools",
+      "summary": "Private schools that answered the federal Private School Survey, with a map point for each.",
+      "publisher": "National Center for Education Statistics",
+      "topics": [
+        "education"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://nces.ed.gov/surveys/pss/privateschoolsearch/",
+      "data": [
+        {
+          "label": "Map service, 2023-24",
+          "url": "https://nces.ed.gov/opengis/rest/services/K12_School_Locations/EDGE_GEOCODE_PRIVATESCH_2324/MapServer/0",
+          "format": "ArcGIS map service (JSON)",
+          "tested": null
+        },
+        {
+          "label": "Current list, CSV",
+          "url": "https://data-nces.opendata.arcgis.com/api/download/v1/items/1c004a108b18460bba1ddb29ec1f7982/csv?layers=0",
+          "format": "CSV",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Public domain, as listed on data.gov",
+        "url": "https://catalog.data.gov/dataset/private-school-locations-current",
+        "basis": "official_listing",
+        "commercial_use": "yes"
+      },
+      "credit": {
+        "text": "Source: National Center for Education Statistics, Private School Survey and EDGE",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "occasional",
+      "care_note": "The survey runs every two years, so a school may have closed, moved or opened since. A school that did not answer may be missing. Say \"call first\".",
+      "personal_data": {
+        "level": "places",
+        "note": "School names and addresses. These are places with children: do not add photos, schedules or staff names."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://catalog.data.gov/dataset/private-school-locations-current"
+        ]
+      }
+    },
+    {
+      "id": "nces-public-schools",
+      "name": "Public schools",
+      "summary": "Public elementary and secondary schools across the United States, with map point, grades and number of students.",
+      "publisher": "National Center for Education Statistics",
+      "topics": [
+        "education"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://nces.ed.gov/programs/edge/Geographic/SchoolLocations",
+      "data": [
+        {
+          "label": "Current schools, map service",
+          "url": "https://services1.arcgis.com/Ua5sjt3LWTPigjyD/arcgis/rest/services/School_Characteristics_Current/FeatureServer/1",
+          "format": "ArcGIS feature service (JSON)",
+          "tested": null
+        },
+        {
+          "label": "Current schools, download page",
+          "url": "https://data-nces.opendata.arcgis.com/datasets/nces::public-school-characteristics-current-1",
+          "format": "Web page with downloads",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Public domain, as listed on data.gov",
+        "url": "https://catalog.data.gov/dataset/public-school-characteristics-2020-21",
+        "basis": "official_listing",
+        "commercial_use": "yes",
+        "note": "NCES says in its data.gov listings that the information in these files is in the public domain."
+      },
+      "credit": {
+        "text": "Source: National Center for Education Statistics, EDGE",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "yearly",
+      "care_note": "The list runs a school year or more behind, and some rows are offices, not schools. It does not show which school a child is assigned to. Do not turn it into a school or neighborhood rating.",
+      "personal_data": {
+        "level": "places",
+        "note": "Schools and group counts of students. These are places with children: do not add photos, schedules or staff names."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://catalog.data.gov/dataset/public-school-characteristics-2020-21",
+          "https://catalog.data.gov/harvest_record/610e1991-74fd-4cd4-9ff1-4ce81b48f7aa/raw"
+        ],
+        "note": "Both pages were read as search excerpts. The map service address comes from earlier Access To work."
+      }
+    },
+    {
+      "id": "noaa-river-forecasts",
+      "name": "River forecasts and flood stages (NOAA)",
+      "summary": "For river gauges across the United States: current level, forecast, the levels that count as minor, moderate and major flooding, and past crests.",
+      "publisher": "NOAA National Water Prediction Service",
+      "topics": [
+        "flood",
+        "safety",
+        "weather"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://water.noaa.gov/",
+      "data": [
+        {
+          "label": "One gauge",
+          "url": "https://api.water.noaa.gov/nwps/v1/gauges/EADM7",
+          "format": "JSON",
+          "note": "EADM7 is the Mississippi River at St. Louis. The guide to every request is at api.water.noaa.gov/nwps/v1/docs.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed",
+        "url": "https://water.noaa.gov/about/api",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "NOAA's page for this service states no terms of use."
+      },
+      "credit": {
+        "text": "Source: NOAA National Water Prediction Service",
+        "required": false
+      },
+      "trust_level": "official_estimate",
+      "updates": "live",
+      "care_note": "A forecast can change within hours, and not every gauge has one. This is not a warning service. Point people to Weather Service alerts, and keep 911 first.",
+      "personal_data": {
+        "level": "none",
+        "note": "River levels only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://water.noaa.gov/about/api"
+        ],
+        "note": "NOAA marks some related services as experimental. This one is not. The example gauge comes from earlier Access To work."
+      }
+    },
+    {
       "id": "nws-weather-api",
       "name": "National Weather Service alerts and forecasts",
       "summary": "Active weather alerts, 7-day and hourly forecasts, and station readings for any place in the United States.",
@@ -742,6 +1359,64 @@
           "https://catalog.data.gov/dataset/snap-retail-locator"
         ],
         "note": "The agency was called the Food and Nutrition Service until June 1, 2026. Older links on fns.usda.gov now point to fna.usda.gov."
+      }
+    },
+    {
+      "id": "usgs-river-readings",
+      "name": "River and stream readings (USGS)",
+      "summary": "Water levels, stream flow and other readings from thousands of gauges, most sent automatically.",
+      "publisher": "U.S. Geological Survey",
+      "topics": [
+        "flood",
+        "environment"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://api.waterdata.usgs.gov/",
+      "data": [
+        {
+          "label": "Newest reading at each gauge",
+          "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/latest-continuous/items",
+          "format": "GeoJSON",
+          "note": "Add monitoring_location_id, such as USGS-07010000 for the Mississippi River at St. Louis. Some USGS pages still show v0 in the address.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open",
+        "sign_up_url": "https://api.waterdata.usgs.gov/signup",
+        "note": "Works without a key. A free key allows more requests."
+      },
+      "license": {
+        "name": "Mostly public domain",
+        "url": "https://api.waterdata.usgs.gov/docs/agents/",
+        "basis": "publisher_page",
+        "commercial_use": "yes",
+        "note": "USGS says its material is mostly in the public domain. Some items may be copyrighted by others and need permission."
+      },
+      "credit": {
+        "text": "Source: U.S. Geological Survey, Water Data for the Nation",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "live",
+      "care_note": "New readings are provisional and can be corrected. A water level alone does not say whether a place will flood, so pair it with the Weather Service's flood stages. Keep 911 first.",
+      "personal_data": {
+        "level": "none",
+        "note": "Water readings only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://api.waterdata.usgs.gov/docs/agents/",
+          "https://api.waterdata.usgs.gov/docs"
+        ],
+        "note": "The second page was read as a search excerpt. Earlier Access To work found that USGS plans to retire its older Water Services in early 2027, so do not build on those."
       }
     }
   ]

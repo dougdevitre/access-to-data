@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema.json",
+  "id": "usgs-river-readings",
+  "name": "River and stream readings (USGS)",
+  "summary": "Water levels, stream flow and other readings from thousands of gauges, most sent automatically.",
+  "publisher": "U.S. Geological Survey",
+  "topics": [
+    "flood",
+    "environment"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
+  "home_page": "https://api.waterdata.usgs.gov/",
+  "data": [
+    {
+      "label": "Newest reading at each gauge",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/latest-continuous/items",
+      "format": "GeoJSON",
+      "note": "Add monitoring_location_id, such as USGS-07010000 for the Mississippi River at St. Louis. Some USGS pages still show v0 in the address.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open",
+    "sign_up_url": "https://api.waterdata.usgs.gov/signup",
+    "note": "Works without a key. A free key allows more requests."
+  },
+  "license": {
+    "name": "Mostly public domain",
+    "url": "https://api.waterdata.usgs.gov/docs/agents/",
+    "basis": "publisher_page",
+    "commercial_use": "yes",
+    "note": "USGS says its material is mostly in the public domain. Some items may be copyrighted by others and need permission."
+  },
+  "credit": {
+    "text": "Source: U.S. Geological Survey, Water Data for the Nation",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "live",
+  "care_note": "New readings are provisional and can be corrected. A water level alone does not say whether a place will flood, so pair it with the Weather Service's flood stages. Keep 911 first.",
+  "personal_data": {
+    "level": "none",
+    "note": "Water readings only."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://api.waterdata.usgs.gov/docs/agents/",
+      "https://api.waterdata.usgs.gov/docs"
+    ],
+    "note": "The second page was read as a search excerpt. Earlier Access To work found that USGS plans to retire its older Water Services in early 2027, so do not build on those."
+  }
+}

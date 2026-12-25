@@ -1,0 +1,57 @@
+{
+  "$schema": "../schema.json",
+  "id": "fema-flood-zones",
+  "name": "FEMA flood zones (National Flood Hazard Layer)",
+  "summary": "The flood zones on FEMA's official maps, which set insurance and building rules.",
+  "publisher": "Federal Emergency Management Agency (FEMA)",
+  "topics": [
+    "flood",
+    "housing",
+    "safety"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
+  "home_page": "https://www.fema.gov/flood-maps/national-flood-hazard-layer",
+  "data": [
+    {
+      "label": "Map service",
+      "url": "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer",
+      "format": "ArcGIS map service (JSON)",
+      "note": "Find the \"Flood Hazard Zones\" layer by its name. Detailed layers show only when you zoom in past 1:50,000.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Terms to be confirmed",
+    "url": "https://hazards.fema.gov/femaportal/resources/flood_map_svc.htm",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "FEMA's page for this service states no license."
+  },
+  "credit": {
+    "text": "Source: FEMA, National Flood Hazard Layer",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "occasional",
+  "care_note": "This is not a flood determination, a forecast or a promise of safety. Floods also happen outside the mapped zones, and some places have no digital map. Link to FEMA's Flood Map Service Center for one address.",
+  "personal_data": {
+    "level": "none",
+    "note": "Map zones only. Look up a person's address in their own browser and do not save it."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://hazards.fema.gov/femaportal/resources/flood_map_svc.htm"
+    ],
+    "note": "Preliminary and pending maps are separate services and cannot be used for insurance decisions."
+  }
+}

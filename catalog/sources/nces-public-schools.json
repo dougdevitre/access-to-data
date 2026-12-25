@@ -1,0 +1,61 @@
+{
+  "$schema": "../schema.json",
+  "id": "nces-public-schools",
+  "name": "Public schools",
+  "summary": "Public elementary and secondary schools across the United States, with map point, grades and number of students.",
+  "publisher": "National Center for Education Statistics",
+  "topics": [
+    "education"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
+  "home_page": "https://nces.ed.gov/programs/edge/Geographic/SchoolLocations",
+  "data": [
+    {
+      "label": "Current schools, map service",
+      "url": "https://services1.arcgis.com/Ua5sjt3LWTPigjyD/arcgis/rest/services/School_Characteristics_Current/FeatureServer/1",
+      "format": "ArcGIS feature service (JSON)",
+      "tested": null
+    },
+    {
+      "label": "Current schools, download page",
+      "url": "https://data-nces.opendata.arcgis.com/datasets/nces::public-school-characteristics-current-1",
+      "format": "Web page with downloads",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Public domain, as listed on data.gov",
+    "url": "https://catalog.data.gov/dataset/public-school-characteristics-2020-21",
+    "basis": "official_listing",
+    "commercial_use": "yes",
+    "note": "NCES says in its data.gov listings that the information in these files is in the public domain."
+  },
+  "credit": {
+    "text": "Source: National Center for Education Statistics, EDGE",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "yearly",
+  "care_note": "The list runs a school year or more behind, and some rows are offices, not schools. It does not show which school a child is assigned to. Do not turn it into a school or neighborhood rating.",
+  "personal_data": {
+    "level": "places",
+    "note": "Schools and group counts of students. These are places with children: do not add photos, schedules or staff names."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://catalog.data.gov/dataset/public-school-characteristics-2020-21",
+      "https://catalog.data.gov/harvest_record/610e1991-74fd-4cd4-9ff1-4ce81b48f7aa/raw"
+    ],
+    "note": "Both pages were read as search excerpts. The map service address comes from earlier Access To work."
+  }
+}

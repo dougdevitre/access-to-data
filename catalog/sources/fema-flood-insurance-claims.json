@@ -1,0 +1,57 @@
+{
+  "$schema": "../schema.json",
+  "id": "fema-flood-insurance-claims",
+  "name": "Flood insurance claims",
+  "summary": "Claims filed with the National Flood Insurance Program, with names and addresses removed. Places are given only roughly.",
+  "publisher": "Federal Emergency Management Agency (FEMA)",
+  "topics": [
+    "flood",
+    "housing"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
+  "home_page": "https://www.fema.gov/openfema-data-page/nfip-redacted-claims-v3",
+  "data": [
+    {
+      "label": "Data API",
+      "url": "https://www.fema.gov/api/open/v3/NfipClaims",
+      "format": "JSON and CSV",
+      "note": "Millions of rows. Ask for one state or county at a time.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "OpenFEMA Terms and Conditions",
+    "url": "https://www.fema.gov/about/openfema/terms-conditions",
+    "basis": "publisher_page",
+    "commercial_use": "conditions",
+    "note": "Cite the dataset and the date you downloaded it, and say that FEMA does not endorse your product. We read these terms as a search excerpt because the full page did not load, so read them yourself first."
+  },
+  "credit": {
+    "text": "Source: FEMA, OpenFEMA. This product uses the FEMA OpenFEMA API, but is not endorsed by FEMA.",
+    "required": true
+  },
+  "trust_level": "official_record",
+  "updates": "monthly",
+  "care_note": "Most homes have no flood insurance, so few claims does not mean few floods. Map points are rounded and pile up in one spot. Never show them as homes.",
+  "personal_data": {
+    "level": "places",
+    "note": "FEMA removes names and addresses and rounds each location to protect people. Do not try to work out which home a claim belongs to."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://fema.gov/about/openfema/terms-conditions",
+      "https://agents.floodsmart.gov/flood-maps-and-data/faqs-about-nfip-data"
+    ],
+    "note": "Both pages were read as search excerpts. The version 3 address comes from earlier Access To work. FEMA pages found on this date still describe version 2, and the monthly schedule is stated there."
+  }
+}
