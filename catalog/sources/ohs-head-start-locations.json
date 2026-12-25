@@ -1,0 +1,61 @@
+{
+  "$schema": "../schema.json",
+  "id": "ohs-head-start-locations",
+  "name": "Head Start locations",
+  "summary": "Places where Head Start and Early Head Start programs serve young children and families, with address, phone number, program type and status.",
+  "publisher": "Office of Head Start, U.S. Department of Health and Human Services",
+  "topics": [
+    "education",
+    "benefits"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
+  "home_page": "https://www.headstart.gov/about-us/article/head-start-service-location-datasets",
+  "data": [
+    {
+      "label": "Whole country, JSON",
+      "url": "https://s3foa.s3.us-east-1.amazonaws.com/HS_Service_Locations.json",
+      "format": "JSON",
+      "tested": null
+    },
+    {
+      "label": "Whole country, CSV",
+      "url": "https://s3foa.s3.us-east-1.amazonaws.com/HS_Service_Locations.csv",
+      "format": "CSV",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Open Database License 1.0, as listed on data.gov",
+    "url": "https://catalog.data.gov/dataset/office-of-head-start-ohs-head-start-center-locations-search-tool",
+    "basis": "official_listing",
+    "commercial_use": "conditions",
+    "note": "The publisher's own page states no license. The data.gov listing names ODbL 1.0, which asks for credit and asks you to share a changed database under the same license."
+  },
+  "credit": {
+    "text": "Source: Office of Head Start, Head Start Service Location Datasets",
+    "required": true
+  },
+  "trust_level": "official_record",
+  "updates": "daily",
+  "care_note": "Programs report their own details, often once a year. \"Open\" does not account for holidays or summer breaks. One building can appear on several rows. Say \"call first\".",
+  "personal_data": {
+    "level": "places",
+    "note": "Program names, addresses and public phone numbers. These are places with young children: list them to help families enroll, and do not add photos, schedules or staff names."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://www.headstart.gov/about-us/article/head-start-service-location-datasets",
+      "https://catalog.data.gov/dataset/office-of-head-start-ohs-head-start-center-locations-search-tool"
+    ]
+  }
+}

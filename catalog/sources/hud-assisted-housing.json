@@ -1,0 +1,73 @@
+{
+  "$schema": "../schema.json",
+  "id": "hud-assisted-housing",
+  "name": "Rental housing with HUD support",
+  "summary": "Apartment properties with federal rent help, public housing developments, and tax credit properties across the United States.",
+  "publisher": "U.S. Department of Housing and Urban Development",
+  "topics": [
+    "housing"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
+  "home_page": "https://hudgis-hud.opendata.arcgis.com/",
+  "data": [
+    {
+      "label": "Assisted multifamily properties",
+      "url": "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/MULTIFAMILY_PROPERTIES_ASSISTED/FeatureServer",
+      "format": "ArcGIS feature service (JSON)",
+      "tested": null
+    },
+    {
+      "label": "Assisted multifamily properties, CSV",
+      "url": "https://hudgis-hud.opendata.arcgis.com/api/download/v1/items/f4721da932a94b218bdb5a861fd7429e/csv?layers=0",
+      "format": "CSV",
+      "tested": null
+    },
+    {
+      "label": "Public housing developments",
+      "url": "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/Public_Housing_Developments/FeatureServer/0",
+      "format": "ArcGIS feature service (JSON)",
+      "tested": null
+    },
+    {
+      "label": "Low-Income Housing Tax Credit properties",
+      "url": "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/LIHTC/FeatureServer/0",
+      "format": "ArcGIS feature service (JSON)",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Terms to be confirmed",
+    "url": "https://catalog.data.gov/dataset/multifamily-properties-assisted",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "The data.gov listing marks the data as public and names no license. It says HUD takes no responsibility for how the data is used."
+  },
+  "credit": {
+    "text": "Source: HUD, eGIS open data",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "quarterly",
+  "care_note": "This is not a list of open apartments. A property can be in more than one program, so never add the three lists together. Map only points HUD located to an address (codes R and 4). Do not use this data to steer people toward or away from a place.",
+  "personal_data": {
+    "level": "places",
+    "note": "The files also hold group figures about tenants and contact details for managers. Leave both out. HUD hides figures for small groups."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://catalog.data.gov/dataset/multifamily-properties-assisted",
+      "https://catalog.data.gov/dataset/public-housing-buildings"
+    ],
+    "note": "Quarterly updates are stated for the multifamily and public housing lists only. The second page was read as a search excerpt. The addresses of the last two lists come from earlier Access To work."
+  }
+}

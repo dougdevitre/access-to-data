@@ -1,8 +1,255 @@
 {
   "name": "Access to Data catalog",
   "note": "Each dataset keeps its publisher's own license. Read it before you use the data.",
-  "count": 3,
+  "count": 12,
   "sources": [
+    {
+      "id": "epa-airnow",
+      "name": "AirNow air quality",
+      "summary": "Current Air Quality Index readings and forecasts for reporting areas across the United States, gathered from federal, state, local and tribal agencies.",
+      "publisher": "U.S. Environmental Protection Agency, AirNow",
+      "topics": [
+        "environment",
+        "health"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://docs.airnowapi.org/",
+      "data": [
+        {
+          "label": "Current readings near a point",
+          "url": "https://www.airnowapi.org/aq/observation/current/ziplatlong/",
+          "format": "JSON or CSV, with your key",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "free_key",
+        "sign_up_url": "https://docs.airnowapi.org/account/request/",
+        "note": "Free account. You agree to the data use guidelines when you sign up."
+      },
+      "license": {
+        "name": "EPA AirNow Data Use Guidelines",
+        "url": "https://docs.airnowapi.org/account/request/",
+        "basis": "publisher_page",
+        "commercial_use": "conditions",
+        "note": "Say that the data is preliminary, give credit, do not change the values, and do not use them for trends or regulation. Tell AirNow and the agencies about products that rely on the data. The guidelines do not mention commercial use."
+      },
+      "credit": {
+        "text": "Air quality data: EPA AirNow and participating agencies. Preliminary and subject to change.",
+        "required": true
+      },
+      "trust_level": "official_record",
+      "updates": "hourly",
+      "care_note": "A reading covers a whole reporting area, not one street. Show AirNow's own category name, say the data is preliminary, and do not add health advice of your own.",
+      "personal_data": {
+        "level": "none",
+        "note": "Air readings only. The point you ask about can reveal where a person is, so do not save it."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://docs.airnowapi.org/account/request/"
+        ],
+        "note": "The data address and the hourly schedule come from earlier Access To work, not from a page read on this date."
+      }
+    },
+    {
+      "id": "hrsa-health-centers",
+      "name": "Federally funded health centers",
+      "summary": "Health center sites that see patients whether or not they can pay, including look-alike sites that follow the same rules.",
+      "publisher": "Health Resources and Services Administration (HRSA)",
+      "topics": [
+        "health",
+        "benefits"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://data.hrsa.gov/topics/health-centers",
+      "data": [
+        {
+          "label": "Download page: Health Center Service Delivery and Look-Alike Sites",
+          "url": "https://data.hrsa.gov/data/download",
+          "format": "CSV and Excel",
+          "tested": null
+        },
+        {
+          "label": "Map service",
+          "url": "https://gisportal.hrsa.gov/server/rest/services/HealthCareFacilities/PrimaryHealthCareFacilities_FS/MapServer/0",
+          "format": "ArcGIS map service (JSON)",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Usage limitations: none",
+        "url": "https://data.hrsa.gov/data/data-sources",
+        "basis": "publisher_page",
+        "commercial_use": "yes",
+        "note": "HRSA's list of data sources gives \"None\" as the usage limitations for its health center sites."
+      },
+      "credit": {
+        "text": "Source: Health Resources and Services Administration, data.hrsa.gov",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "not_stated",
+      "care_note": "Some sites are offices, mobile vans, school clinics or open only part of the year. Check the site type and status, and say \"call first\". This is not for emergencies: keep 911 first.",
+      "personal_data": {
+        "level": "places",
+        "note": "Clinic names and addresses. Do not save who looked for care."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://data.hrsa.gov/data/data-sources",
+          "https://data.hrsa.gov/topics/health-centers",
+          "https://data.hrsa.gov/about/faq"
+        ],
+        "note": "The last two pages were read as search excerpts. The map service address comes from earlier Access To work."
+      }
+    },
+    {
+      "id": "hud-assisted-housing",
+      "name": "Rental housing with HUD support",
+      "summary": "Apartment properties with federal rent help, public housing developments, and tax credit properties across the United States.",
+      "publisher": "U.S. Department of Housing and Urban Development",
+      "topics": [
+        "housing"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://hudgis-hud.opendata.arcgis.com/",
+      "data": [
+        {
+          "label": "Assisted multifamily properties",
+          "url": "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/MULTIFAMILY_PROPERTIES_ASSISTED/FeatureServer",
+          "format": "ArcGIS feature service (JSON)",
+          "tested": null
+        },
+        {
+          "label": "Assisted multifamily properties, CSV",
+          "url": "https://hudgis-hud.opendata.arcgis.com/api/download/v1/items/f4721da932a94b218bdb5a861fd7429e/csv?layers=0",
+          "format": "CSV",
+          "tested": null
+        },
+        {
+          "label": "Public housing developments",
+          "url": "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/Public_Housing_Developments/FeatureServer/0",
+          "format": "ArcGIS feature service (JSON)",
+          "tested": null
+        },
+        {
+          "label": "Low-Income Housing Tax Credit properties",
+          "url": "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/LIHTC/FeatureServer/0",
+          "format": "ArcGIS feature service (JSON)",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed",
+        "url": "https://catalog.data.gov/dataset/multifamily-properties-assisted",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "The data.gov listing marks the data as public and names no license. It says HUD takes no responsibility for how the data is used."
+      },
+      "credit": {
+        "text": "Source: HUD, eGIS open data",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "quarterly",
+      "care_note": "This is not a list of open apartments. A property can be in more than one program, so never add the three lists together. Map only points HUD located to an address (codes R and 4). Do not use this data to steer people toward or away from a place.",
+      "personal_data": {
+        "level": "places",
+        "note": "The files also hold group figures about tenants and contact details for managers. Leave both out. HUD hides figures for small groups."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://catalog.data.gov/dataset/multifamily-properties-assisted",
+          "https://catalog.data.gov/dataset/public-housing-buildings"
+        ],
+        "note": "Quarterly updates are stated for the multifamily and public housing lists only. The second page was read as a search excerpt. The addresses of the last two lists come from earlier Access To work."
+      }
+    },
+    {
+      "id": "hud-housing-counselors",
+      "name": "HUD-approved housing counselors",
+      "summary": "Agencies approved by HUD to advise people on renting, buying a home, missed payments and foreclosure, with contact details, services and languages.",
+      "publisher": "U.S. Department of Housing and Urban Development",
+      "topics": [
+        "housing",
+        "benefits"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://data.hud.gov/housing_counseling.html",
+      "data": [
+        {
+          "label": "Search by state, city or name",
+          "url": "https://data.hud.gov/Housing_Counselor/search?AgencyName=&City=&State=MO",
+          "format": "JSON",
+          "note": "Change MO to another state's two-letter code. HUD's page writes this address with http. Use https.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open",
+        "note": "HUD's page mentions no key. Asking too often returns a \"too many requests\" answer."
+      },
+      "license": {
+        "name": "Terms to be confirmed",
+        "url": "https://data.hud.gov/housing_counseling.html",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "HUD's page states no license or terms."
+      },
+      "credit": {
+        "text": "Source: HUD, Housing Counselor web service",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "not_stated",
+      "care_note": "Many agencies charge little or nothing, but not every service is free. Some scams pose as housing help, so link to HUD's list and never add an agency yourself.",
+      "personal_data": {
+        "level": "places",
+        "note": "Agency names, addresses, phones and emails. Do not save who looked for help with missed payments."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://data.hud.gov/housing_counseling.html",
+          "https://consumerfinance.gov/find-a-housing-counselor/"
+        ],
+        "note": "The second page was read as a search excerpt."
+      }
+    },
     {
       "id": "metro-stl-transit-feeds",
       "name": "Metro Transit schedules and live feeds, St. Louis",
@@ -76,6 +323,248 @@
       }
     },
     {
+      "id": "mo-legislative-districts",
+      "name": "Missouri House and Senate districts",
+      "summary": "Boundaries of the Missouri House and Senate districts from the 2022 plans, used to find who represents a place.",
+      "publisher": "Missouri Office of Administration, Redistricting Office",
+      "topics": [
+        "civics",
+        "boundaries"
+      ],
+      "coverage": {
+        "level": "state",
+        "places": [
+          "Missouri"
+        ]
+      },
+      "home_page": "https://gis.mo.gov/arcgis/rest/services/LEGIS/StateSenateDistricts/MapServer",
+      "data": [
+        {
+          "label": "Senate districts",
+          "url": "https://gis.mo.gov/arcgis/rest/services/LEGIS/StateSenateDistricts/MapServer/2",
+          "format": "ArcGIS map service (JSON, GeoJSON)",
+          "note": "Each district also has a name and a web link.",
+          "tested": "2026-12-25"
+        },
+        {
+          "label": "House districts",
+          "url": "https://gis.mo.gov/arcgis/rest/services/LEGIS/StateHouseDistricts/MapServer",
+          "format": "ArcGIS map service (JSON, GeoJSON)",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "State of Missouri data policy, coverage to be confirmed",
+        "url": "https://mo.gov/data-policy",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "The map service names the Redistricting Office and states no terms. The State's data policy asks apps to show a set disclaimer. We have not confirmed that it covers this service."
+      },
+      "credit": {
+        "text": "Source: Missouri Office of Administration, Division of Budget and Planning, Redistricting Office",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "occasional",
+      "care_note": "Districts and office holders change. An address near a line can be placed on the wrong side. Send people to the State's own lookup before they rely on the answer. Do not use this for polling places.",
+      "personal_data": {
+        "level": "places",
+        "note": "Names of elected officials, who are public figures in this role. Look up a person's address in their own browser and do not save it."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://gis.mo.gov/arcgis/rest/services/LEGIS/StateSenateDistricts/MapServer/2",
+          "https://mo.gov/data-policy"
+        ],
+        "note": "The House district address was read as a search excerpt."
+      }
+    },
+    {
+      "id": "mo-wic-offices",
+      "name": "WIC offices and stores, Missouri",
+      "summary": "Places in Missouri where people can sign up for and receive WIC services, and stores that accept WIC. WIC helps with food for pregnant women, new mothers, babies and children under 5.",
+      "publisher": "Missouri Department of Health and Senior Services",
+      "topics": [
+        "food",
+        "benefits",
+        "health"
+      ],
+      "coverage": {
+        "level": "state",
+        "places": [
+          "Missouri"
+        ]
+      },
+      "home_page": "https://health.mo.gov/living/families/wic/families/",
+      "data": [
+        {
+          "label": "State map service: layer 0 offices, layer 1 stores",
+          "url": "https://gis.mo.gov/arcgis/rest/services/DHSS/WIC/MapServer",
+          "format": "ArcGIS map service (JSON, GeoJSON)",
+          "note": "Returns up to 2,000 records per request.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "State of Missouri data policy, coverage to be confirmed",
+        "url": "https://mo.gov/data-policy",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "The policy covers data offered through mo.gov. It asks apps to show a set disclaimer and lets the State end a use. We have not confirmed that it covers this map service. Until then, include the State's disclaimer."
+      },
+      "credit": {
+        "text": "Source: Missouri Department of Health and Senior Services, WIC",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "not_stated",
+      "care_note": "Hours change, and some sites open only on certain days or by appointment. Say \"call first\". Never tell someone that they do or do not qualify.",
+      "personal_data": {
+        "level": "places",
+        "note": "Office and store names, addresses and hours. Looking up WIC can reveal that someone is pregnant or has a young child, so do not save searches."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://gis.mo.gov/arcgis/rest/services/DHSS/WIC/MapServer",
+          "https://health.mo.gov/living/families/wic/families/",
+          "https://mo.gov/data-policy"
+        ],
+        "note": "The first two pages were read as search excerpts. A 2020 date appears on the store layer, so check how current it is."
+      }
+    },
+    {
+      "id": "nws-weather-api",
+      "name": "National Weather Service alerts and forecasts",
+      "summary": "Active weather alerts, 7-day and hourly forecasts, and station readings for any place in the United States.",
+      "publisher": "National Weather Service (NOAA)",
+      "topics": [
+        "weather",
+        "safety"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://www.weather.gov/documentation/services-web-api",
+      "data": [
+        {
+          "label": "Active alerts for a state",
+          "url": "https://api.weather.gov/alerts/active?area=MO",
+          "format": "GeoJSON",
+          "note": "Change MO to another state's two-letter code.",
+          "tested": null
+        },
+        {
+          "label": "Forecast lookup for a point",
+          "url": "https://api.weather.gov/points/38.627,-90.1994",
+          "format": "GeoJSON",
+          "note": "This example is downtown St. Louis. The answer holds the address of that place's forecast. Ask for that address next.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open",
+        "note": "No key today. Every request must send a User-Agent header that names your app and how to reach you. The Weather Service says a key will replace this in the future."
+      },
+      "license": {
+        "name": "Open data, free to use for any purpose",
+        "url": "https://www.weather.gov/documentation/services-web-api",
+        "basis": "publisher_page",
+        "commercial_use": "yes"
+      },
+      "credit": {
+        "text": "Source: National Weather Service",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "live",
+      "care_note": "This is not an emergency service. An alert can arrive late or fail to load. Say when you last checked, keep 911 first, and never show \"no alerts\" when the request failed.",
+      "personal_data": {
+        "level": "none",
+        "note": "Weather only. The point you ask about can reveal where a person is, so do not save it."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://weather.gov/documentation/services-web-api"
+        ],
+        "note": "Alerts are official notices. Forecasts are estimates."
+      }
+    },
+    {
+      "id": "ohs-head-start-locations",
+      "name": "Head Start locations",
+      "summary": "Places where Head Start and Early Head Start programs serve young children and families, with address, phone number, program type and status.",
+      "publisher": "Office of Head Start, U.S. Department of Health and Human Services",
+      "topics": [
+        "education",
+        "benefits"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://www.headstart.gov/about-us/article/head-start-service-location-datasets",
+      "data": [
+        {
+          "label": "Whole country, JSON",
+          "url": "https://s3foa.s3.us-east-1.amazonaws.com/HS_Service_Locations.json",
+          "format": "JSON",
+          "tested": null
+        },
+        {
+          "label": "Whole country, CSV",
+          "url": "https://s3foa.s3.us-east-1.amazonaws.com/HS_Service_Locations.csv",
+          "format": "CSV",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Open Database License 1.0, as listed on data.gov",
+        "url": "https://catalog.data.gov/dataset/office-of-head-start-ohs-head-start-center-locations-search-tool",
+        "basis": "official_listing",
+        "commercial_use": "conditions",
+        "note": "The publisher's own page states no license. The data.gov listing names ODbL 1.0, which asks for credit and asks you to share a changed database under the same license."
+      },
+      "credit": {
+        "text": "Source: Office of Head Start, Head Start Service Location Datasets",
+        "required": true
+      },
+      "trust_level": "official_record",
+      "updates": "daily",
+      "care_note": "Programs report their own details, often once a year. \"Open\" does not account for holidays or summer breaks. One building can appear on several rows. Say \"call first\".",
+      "personal_data": {
+        "level": "places",
+        "note": "Program names, addresses and public phone numbers. These are places with young children: list them to help families enroll, and do not add photos, schedules or staff names."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.headstart.gov/about-us/article/head-start-service-location-datasets",
+          "https://catalog.data.gov/dataset/office-of-head-start-ohs-head-start-center-locations-search-tool"
+        ]
+      }
+    },
+    {
       "id": "stl-recycling-dropoffs",
       "name": "Recycling drop-off sites, City of St. Louis",
       "summary": "Places where City of St. Louis residents can drop off recycling, such as bins at firehouses and on streets.",
@@ -129,6 +618,61 @@
           "https://maps8.stlouis-mo.gov/arcgis/rest/services/STREETS/Drop_Off_Recycling_Location/MapServer",
           "https://stlouis-mo.gov/government/departments/planning/mapping-graphics/terms.cfm"
         ]
+      }
+    },
+    {
+      "id": "usda-farmers-markets",
+      "name": "Farmers markets",
+      "summary": "Farmers markets across the United States that have two or more farm vendors, with location, season and accepted payments when the market gives them.",
+      "publisher": "USDA Agricultural Marketing Service",
+      "topics": [
+        "food"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://www.ams.usda.gov/local-food-directories/farmersmarkets",
+      "data": [
+        {
+          "label": "Markets near a point",
+          "url": "https://www.usdalocalfoodportal.com/api/farmersmarket/",
+          "format": "JSON, with your key",
+          "note": "Send a point and a distance of up to 100 miles.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "free_key",
+        "sign_up_url": "https://www.usdalocalfoodportal.com/fe/datasharing/"
+      },
+      "license": {
+        "name": "Terms to be confirmed",
+        "url": null,
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "USDA's directory page states no terms for the data. We have not read the terms shown with the key. Read them when you sign up."
+      },
+      "credit": {
+        "text": "Source: USDA Agricultural Marketing Service, National Farmers Market Directory",
+        "required": false
+      },
+      "trust_level": "community",
+      "updates": "not_stated",
+      "care_note": "Market managers write their own listings, and some are years old. Show the date of each listing. Do not say a market takes SNAP or is open today without telling people to call first.",
+      "personal_data": {
+        "level": "personal",
+        "note": "Listings can hold a manager's name, phone and email. Leave those out of what you store and show."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.ams.usda.gov/node/5021"
+        ],
+        "note": "The data address and the 100-mile limit come from earlier Access To work on 2026-12-09. The sign-up page was not read on this date."
       }
     },
     {

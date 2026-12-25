@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema.json",
+  "id": "hud-housing-counselors",
+  "name": "HUD-approved housing counselors",
+  "summary": "Agencies approved by HUD to advise people on renting, buying a home, missed payments and foreclosure, with contact details, services and languages.",
+  "publisher": "U.S. Department of Housing and Urban Development",
+  "topics": [
+    "housing",
+    "benefits"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
+  "home_page": "https://data.hud.gov/housing_counseling.html",
+  "data": [
+    {
+      "label": "Search by state, city or name",
+      "url": "https://data.hud.gov/Housing_Counselor/search?AgencyName=&City=&State=MO",
+      "format": "JSON",
+      "note": "Change MO to another state's two-letter code. HUD's page writes this address with http. Use https.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open",
+    "note": "HUD's page mentions no key. Asking too often returns a \"too many requests\" answer."
+  },
+  "license": {
+    "name": "Terms to be confirmed",
+    "url": "https://data.hud.gov/housing_counseling.html",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "HUD's page states no license or terms."
+  },
+  "credit": {
+    "text": "Source: HUD, Housing Counselor web service",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "not_stated",
+  "care_note": "Many agencies charge little or nothing, but not every service is free. Some scams pose as housing help, so link to HUD's list and never add an agency yourself.",
+  "personal_data": {
+    "level": "places",
+    "note": "Agency names, addresses, phones and emails. Do not save who looked for help with missed payments."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://data.hud.gov/housing_counseling.html",
+      "https://consumerfinance.gov/find-a-housing-counselor/"
+    ],
+    "note": "The second page was read as a search excerpt."
+  }
+}

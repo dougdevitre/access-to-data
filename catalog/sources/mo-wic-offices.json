@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema.json",
+  "id": "mo-wic-offices",
+  "name": "WIC offices and stores, Missouri",
+  "summary": "Places in Missouri where people can sign up for and receive WIC services, and stores that accept WIC. WIC helps with food for pregnant women, new mothers, babies and children under 5.",
+  "publisher": "Missouri Department of Health and Senior Services",
+  "topics": [
+    "food",
+    "benefits",
+    "health"
+  ],
+  "coverage": {
+    "level": "state",
+    "places": [
+      "Missouri"
+    ]
+  },
+  "home_page": "https://health.mo.gov/living/families/wic/families/",
+  "data": [
+    {
+      "label": "State map service: layer 0 offices, layer 1 stores",
+      "url": "https://gis.mo.gov/arcgis/rest/services/DHSS/WIC/MapServer",
+      "format": "ArcGIS map service (JSON, GeoJSON)",
+      "note": "Returns up to 2,000 records per request.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "State of Missouri data policy, coverage to be confirmed",
+    "url": "https://mo.gov/data-policy",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "The policy covers data offered through mo.gov. It asks apps to show a set disclaimer and lets the State end a use. We have not confirmed that it covers this map service. Until then, include the State's disclaimer."
+  },
+  "credit": {
+    "text": "Source: Missouri Department of Health and Senior Services, WIC",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "not_stated",
+  "care_note": "Hours change, and some sites open only on certain days or by appointment. Say \"call first\". Never tell someone that they do or do not qualify.",
+  "personal_data": {
+    "level": "places",
+    "note": "Office and store names, addresses and hours. Looking up WIC can reveal that someone is pregnant or has a young child, so do not save searches."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://gis.mo.gov/arcgis/rest/services/DHSS/WIC/MapServer",
+      "https://health.mo.gov/living/families/wic/families/",
+      "https://mo.gov/data-policy"
+    ],
+    "note": "The first two pages were read as search excerpts. A 2020 date appears on the store layer, so check how current it is."
+  }
+}

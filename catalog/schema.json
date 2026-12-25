@@ -62,7 +62,7 @@
       }
     },
     "trust_level": { "enum": ["official_record", "official_estimate", "research_model", "community"] },
-    "updates": { "enum": ["live", "daily", "weekly", "monthly", "yearly", "occasional", "one_time", "not_stated"] },
+    "updates": { "enum": ["live", "hourly", "daily", "weekly", "monthly", "quarterly", "yearly", "occasional", "one_time", "not_stated"] },
     "care_note": { "type": "string", "minLength": 20, "description": "The mistake a careful person could still make with this source." },
     "personal_data": {
       "type": "object", "additionalProperties": false, "required": ["level", "note"],
