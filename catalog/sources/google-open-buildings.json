@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema.json",
+  "id": "google-open-buildings",
+  "name": "Open Buildings (Google)",
+  "summary": "Outlines of 1.8 billion buildings in Africa, Latin America, the Caribbean, and South and Southeast Asia, found by computer in satellite images. Belize is covered.",
+  "publisher": "Google Research",
+  "topics": [
+    "buildings"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Belize",
+      "Latin America and the Caribbean",
+      "Africa",
+      "South and Southeast Asia"
+    ]
+  },
+  "home_page": "https://sites.research.google/open-buildings/",
+  "data": [
+    {
+      "label": "Download page",
+      "url": "https://researchsites.withgoogle.com/open-buildings/download",
+      "format": "Web page. Files are CSV",
+      "tested": null
+    },
+    {
+      "label": "Files by country",
+      "url": "https://data.humdata.org/organization/google-open-buildings",
+      "format": "Web page with downloads",
+      "note": "Only about 20 countries are listed here.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "CC BY 4.0 or ODbL, your choice",
+    "url": "https://sites.research.google/open-buildings/",
+    "basis": "publisher_page",
+    "commercial_use": "yes",
+    "note": "You choose which of the two licenses to follow. CC BY 4.0 asks for credit. ODbL also asks you to share a changed database under the same license."
+  },
+  "credit": {
+    "text": "Source: Google Research, Open Buildings, CC BY 4.0",
+    "required": true
+  },
+  "trust_level": "research_model",
+  "updates": "occasional",
+  "care_note": "Each outline has a score from 0.65 to 1. Google suggests a different cutoff for each area, so use its table. Rocks and trees can be mistaken for buildings. The newest version is from 2023.",
+  "personal_data": {
+    "level": "places",
+    "note": "Building shapes, with no names or addresses. Google left out some sensitive areas. Do not try to fill them in."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://sites.research.google/open-buildings/"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema.json",
+  "id": "copernicus-elevation",
+  "name": "Land height (Copernicus DEM)",
+  "summary": "Height of the land and what stands on it, in squares about 30 meters wide, for most of the world.",
+  "publisher": "European Union, Copernicus programme",
+  "topics": [
+    "land",
+    "flood"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://registry.opendata.aws/copernicus-dem/",
+  "data": [
+    {
+      "label": "AWS open data page, with file addresses",
+      "url": "https://registry.opendata.aws/copernicus-dem/",
+      "format": "Web page. Files are GeoTIFF",
+      "note": "You do not need an AWS account.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Copernicus DEM license, free for the public",
+    "url": "https://registry.opendata.aws/copernicus-dem/",
+    "basis": "official_listing",
+    "commercial_use": "conditions",
+    "note": "The AWS page says it is free for the general public under the Copernicus license. We have not read the license itself, so read it before you sell a product built on it."
+  },
+  "credit": {
+    "text": "Source: Copernicus Digital Elevation Model (DEM), GLO-30 Public",
+    "required": true
+  },
+  "trust_level": "official_record",
+  "updates": "one_time",
+  "care_note": "The heights include buildings and trees, so a forest looks like a hill. Do not use it alone to say if a home will flood. Tiles for a few countries are left out.",
+  "personal_data": {
+    "level": "none",
+    "note": "Land heights only."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://registry.opendata.aws/copernicus-dem/"
+    ],
+    "note": "Read as a stored copy."
+  }
+}

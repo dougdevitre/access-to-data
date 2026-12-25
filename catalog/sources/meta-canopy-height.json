@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema.json",
+  "id": "meta-canopy-height",
+  "name": "Tree height maps (Meta and World Resources Institute)",
+  "summary": "How tall trees are, about one meter at a time, estimated by computer from satellite images of the whole world.",
+  "publisher": "Meta and World Resources Institute",
+  "topics": [
+    "environment"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://registry.opendata.aws/dataforgood-fb-forests/",
+  "data": [
+    {
+      "label": "AWS open data page, with file addresses",
+      "url": "https://registry.opendata.aws/dataforgood-fb-forests/",
+      "format": "Web page. Files are GeoTIFF",
+      "note": "You do not need an AWS account.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+    "url": "https://registry.opendata.aws/dataforgood-fb-forests/",
+    "basis": "publisher_page",
+    "commercial_use": "yes"
+  },
+  "credit": {
+    "text": "Source: Meta and World Resources Institute, High Resolution Canopy Height Maps, CC BY 4.0. Imagery © 2016 Maxar",
+    "required": true
+  },
+  "trust_level": "research_model",
+  "updates": "not_stated",
+  "care_note": "The images are several years old, so trees may have been cut or planted since. Heights are estimates. Go and look before you plan to plant or cut.",
+  "personal_data": {
+    "level": "none",
+    "note": "Tree heights only."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://registry.opendata.aws/dataforgood-fb-forests/"
+    ],
+    "note": "Read as a stored copy. The page gives no image dates. an earlier Access To list puts them at about 2018 to 2020."
+  }
+}

@@ -1,8 +1,128 @@
 {
   "name": "Access to Data catalog",
   "note": "Each dataset keeps its publisher's own license. Read it before you use the data.",
-  "count": 36,
+  "count": 52,
   "sources": [
+    {
+      "id": "allen-coral-atlas",
+      "name": "Allen Coral Atlas",
+      "summary": "Maps of shallow coral reefs around the world, with the kind of reef and what covers the bottom: coral, seagrass, sand or rock.",
+      "publisher": "Allen Coral Atlas Partnership and Arizona State University",
+      "topics": [
+        "coast",
+        "environment"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://allencoralatlas.org",
+      "data": [
+        {
+          "label": "Atlas and downloads",
+          "url": "https://allencoralatlas.org/atlas",
+          "format": "Web map. Files are GeoJSON or GeoTIFF",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "free_login",
+        "sign_up_url": "https://allencoralatlas.org/atlas",
+        "note": "You may need a free account to download. We did not confirm this."
+      },
+      "license": {
+        "name": "CC BY 4.0 for the maps, non-commercial for the images",
+        "url": "https://allencoralatlas.org/faq/",
+        "basis": "publisher_page",
+        "commercial_use": "conditions",
+        "note": "The reef maps, depths and statistics are CC BY 4.0. The satellite picture behind them has a non-commercial license. The website has its own terms of use too, so read both."
+      },
+      "credit": {
+        "text": "Source: Allen Coral Atlas (2022). Imagery, maps and monitoring of the world's tropical coral reefs. doi.org/10.5281/zenodo.3833242",
+        "required": true
+      },
+      "trust_level": "research_model",
+      "updates": "occasional",
+      "care_note": "The maps are model estimates, checked against field work in some places. They do not show if a reef is healthy today. Do not use them to anchor, dive or steer a boat.",
+      "personal_data": {
+        "level": "none",
+        "note": "Reefs only. Do not add exact spots for rare species or fishing grounds."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://allencoralatlas.org/faq/",
+          "https://allencoralatlas.org/tou/"
+        ],
+        "note": "Both pages were read as search excerpts."
+      }
+    },
+    {
+      "id": "belize-census-2022",
+      "name": "Belize 2022 Population and Housing Census",
+      "summary": "Belize's official count of people and homes in 2022, in reports and tables by district and topic.",
+      "publisher": "Statistical Institute of Belize",
+      "topics": [
+        "population",
+        "housing"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "Belize"
+        ]
+      },
+      "home_page": "https://sib.org.bz",
+      "data": [
+        {
+          "label": "Key findings report",
+          "url": "https://sib.org.bz/wp-content/uploads/CensusKeyFindingsReport_2022.pdf",
+          "format": "PDF",
+          "tested": null
+        },
+        {
+          "label": "Census page",
+          "url": "https://sib.org.bz/census/",
+          "format": "Web page",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open",
+        "note": "Reports are open. The Institute also has a page for custom data requests."
+      },
+      "license": {
+        "name": "Copyright, Statistical Institute of Belize",
+        "url": "https://statistics.caricom.org/wp-content/uploads/2026/01/20251020_BelizeCensusMigrationReport.pdf",
+        "basis": "publisher_page",
+        "commercial_use": "no",
+        "note": "Its census reports let a person copy short sections for their own use, with credit. Anything more needs written permission from the Institute. A link to the reports is fine."
+      },
+      "credit": {
+        "text": "Source: Statistical Institute of Belize, 2022 Population and Housing Census",
+        "required": true
+      },
+      "trust_level": "official_record",
+      "updates": "one_time",
+      "care_note": "This is the count to check the population models against. Do not copy whole tables into an app without permission. Belize is small, so a detailed table can point to a few families.",
+      "personal_data": {
+        "level": "none",
+        "note": "Published tables only. Treat small numbers with care."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://statistics.caricom.org/wp-content/uploads/2026/01/20251020_BelizeCensusMigrationReport.pdf",
+          "https://sib.org.bz/wp-content/uploads/CensusKeyFindingsReport_2022.pdf",
+          "https://sib.org.bz/?p=6238"
+        ],
+        "note": "All three pages were read as search excerpts. The copyright wording is from one census report, on migration."
+      }
+    },
     {
       "id": "cdc-places",
       "name": "Local health estimates (CDC PLACES)",
@@ -342,6 +462,61 @@
           "https://data.cms.gov/sites/default/files/2024-10/7ef65521-65a4-41ed-b600-3a0011f8ec4b/API%20Guide%20Formatted%201_6.pdf"
         ],
         "note": "The monthly schedule comes from earlier Access To work. CMS lists the next update as January 27, 2027."
+      }
+    },
+    {
+      "id": "copernicus-elevation",
+      "name": "Land height (Copernicus DEM)",
+      "summary": "Height of the land and what stands on it, in squares about 30 meters wide, for most of the world.",
+      "publisher": "European Union, Copernicus programme",
+      "topics": [
+        "land",
+        "flood"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://registry.opendata.aws/copernicus-dem/",
+      "data": [
+        {
+          "label": "AWS open data page, with file addresses",
+          "url": "https://registry.opendata.aws/copernicus-dem/",
+          "format": "Web page. Files are GeoTIFF",
+          "note": "You do not need an AWS account.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Copernicus DEM license, free for the public",
+        "url": "https://registry.opendata.aws/copernicus-dem/",
+        "basis": "official_listing",
+        "commercial_use": "conditions",
+        "note": "The AWS page says it is free for the general public under the Copernicus license. We have not read the license itself, so read it before you sell a product built on it."
+      },
+      "credit": {
+        "text": "Source: Copernicus Digital Elevation Model (DEM), GLO-30 Public",
+        "required": true
+      },
+      "trust_level": "official_record",
+      "updates": "one_time",
+      "care_note": "The heights include buildings and trees, so a forest looks like a hill. Do not use it alone to say if a home will flood. Tiles for a few countries are left out.",
+      "personal_data": {
+        "level": "none",
+        "note": "Land heights only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://registry.opendata.aws/copernicus-dem/"
+        ],
+        "note": "Read as a stored copy."
       }
     },
     {
@@ -981,6 +1156,243 @@
       }
     },
     {
+      "id": "foursquare-open-places",
+      "name": "Open Source Places (Foursquare)",
+      "summary": "More than 100 million businesses and other places around the world, with names, kinds, addresses and map points.",
+      "publisher": "Foursquare",
+      "topics": [
+        "business"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://opensource.foursquare.com/os-places/",
+      "data": [
+        {
+          "label": "How to get the data",
+          "url": "https://docs.foursquare.com/data-products/docs/access-fsq-os-places",
+          "format": "Web page. Data are Iceberg tables",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "free_login",
+        "sign_up_url": "https://docs.foursquare.com/data-products/docs/access-fsq-os-places",
+        "note": "You need a free Places Portal account and an access token. Keep the token out of web page code."
+      },
+      "license": {
+        "name": "Apache License 2.0",
+        "url": "https://docs.foursquare.com/data-products/docs/places-os-data-schema",
+        "basis": "publisher_page",
+        "commercial_use": "yes",
+        "note": "Foursquare asks for credit. Read its attribution guide before you publish."
+      },
+      "credit": {
+        "text": "Source: Foursquare Open Source Places, © Foursquare Labs, Inc., Apache License 2.0",
+        "required": true
+      },
+      "trust_level": "compiled",
+      "updates": "monthly",
+      "care_note": "Many places on the list have closed, and some of those are not marked as closed. Leave out rows with a closed date, and say \"call first\". Small towns may have few entries.",
+      "personal_data": {
+        "level": "places",
+        "note": "Business names, addresses and phones. A small business can be someone's home, so think before you map it."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://docs.foursquare.com/data-products/docs/access-fsq-os-places",
+          "https://docs.foursquare.com/data-products/docs/places-os-data-schema",
+          "https://foursquare.com/resources/blog/data/evolving-fsq-open-source-places/"
+        ],
+        "note": "All three pages were read as search excerpts."
+      }
+    },
+    {
+      "id": "gebco-seabed",
+      "name": "Seabed and land heights (GEBCO)",
+      "summary": "Depth of the sea and height of the land for the whole world, in squares about 450 meters wide.",
+      "publisher": "General Bathymetric Chart of the Oceans (GEBCO)",
+      "topics": [
+        "coast",
+        "land"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://www.gebco.net",
+      "data": [
+        {
+          "label": "Newest grid",
+          "url": "https://www.gebco.net/data-products/gridded-bathymetry-data",
+          "format": "NetCDF, GeoTIFF or ASCII",
+          "note": "You can download one area instead of the whole world.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Public domain, with conditions",
+        "url": "https://www.gebco.net/data-products/gridded-bathymetry/terms-of-use",
+        "basis": "publisher_page",
+        "commercial_use": "conditions",
+        "note": "Free for any use, but you must credit GEBCO, must not suggest that it endorses you, and must not use it for navigation or safety at sea."
+      },
+      "credit": {
+        "text": "Source: GEBCO Compilation Group (2026), GEBCO 2026 Grid",
+        "required": true
+      },
+      "trust_level": "compiled",
+      "updates": "yearly",
+      "care_note": "Never use it to steer a boat, plan a dive or judge if water is safe. Much of the seabed has not been measured, so many depths are estimates. The squares are too big to show a reef channel.",
+      "personal_data": {
+        "level": "none",
+        "note": "Depths and heights only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.gebco.net/data-products/gridded-bathymetry/terms-of-use",
+          "https://www.gebco.net/data_and_products/gridded_bathymetry_data/"
+        ],
+        "note": "Both pages were read as search excerpts. The 2026 grid came out on April 23, 2026."
+      }
+    },
+    {
+      "id": "global-mangrove-watch",
+      "name": "Global Mangrove Watch",
+      "summary": "Where mangrove forests grow around the world. One map shows 2020 in fine detail, and a newer set covers each year from 1985 to 2025.",
+      "publisher": "Aberystwyth University, soloEO, Wetlands International, The Nature Conservancy and JAXA",
+      "topics": [
+        "coast",
+        "environment"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://www.globalmangrovewatch.org",
+      "data": [
+        {
+          "label": "2020 map, version 4.0",
+          "url": "https://zenodo.org/records/12756047",
+          "format": "GeoTIFF and vector files (zip)",
+          "tested": null
+        },
+        {
+          "label": "Yearly maps, version 4.1",
+          "url": "https://www.eorc.jaxa.jp/ALOS/en/dataset/gmw_e.htm",
+          "format": "Raster files",
+          "note": "This page did not load for us, so read its terms before you use version 4.1.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Creative Commons Attribution 4.0 (CC BY 4.0), for version 4.0",
+        "url": "https://zenodo.org/records/12756047",
+        "basis": "publisher_page",
+        "commercial_use": "yes",
+        "note": "We read the license for version 4.0 only."
+      },
+      "credit": {
+        "text": "Source: Global Mangrove Watch, version 4.0.19, doi.org/10.5281/zenodo.12756047, CC BY 4.0",
+        "required": true
+      },
+      "trust_level": "research_model",
+      "updates": "occasional",
+      "care_note": "Small or thin strips of mangrove can be missed. A change from one year to the next can be a map error, so look at several years. It is not a legal boundary or a permit map.",
+      "personal_data": {
+        "level": "none",
+        "note": "Mangroves only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://zenodo.org/records/12756047",
+          "https://ceos.org/gst/mangrove.html"
+        ],
+        "note": "The second page was read as a search excerpt."
+      }
+    },
+    {
+      "id": "google-open-buildings",
+      "name": "Open Buildings (Google)",
+      "summary": "Outlines of 1.8 billion buildings in Africa, Latin America, the Caribbean, and South and Southeast Asia, found by computer in satellite images. Belize is covered.",
+      "publisher": "Google Research",
+      "topics": [
+        "buildings"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Belize",
+          "Latin America and the Caribbean",
+          "Africa",
+          "South and Southeast Asia"
+        ]
+      },
+      "home_page": "https://sites.research.google/open-buildings/",
+      "data": [
+        {
+          "label": "Download page",
+          "url": "https://researchsites.withgoogle.com/open-buildings/download",
+          "format": "Web page. Files are CSV",
+          "tested": null
+        },
+        {
+          "label": "Files by country",
+          "url": "https://data.humdata.org/organization/google-open-buildings",
+          "format": "Web page with downloads",
+          "note": "Only about 20 countries are listed here.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "CC BY 4.0 or ODbL, your choice",
+        "url": "https://sites.research.google/open-buildings/",
+        "basis": "publisher_page",
+        "commercial_use": "yes",
+        "note": "You choose which of the two licenses to follow. CC BY 4.0 asks for credit. ODbL also asks you to share a changed database under the same license."
+      },
+      "credit": {
+        "text": "Source: Google Research, Open Buildings, CC BY 4.0",
+        "required": true
+      },
+      "trust_level": "research_model",
+      "updates": "occasional",
+      "care_note": "Each outline has a score from 0.65 to 1. Google suggests a different cutoff for each area, so use its table. Rocks and trees can be mistaken for buildings. The newest version is from 2023.",
+      "personal_data": {
+        "level": "places",
+        "note": "Building shapes, with no names or addresses. Google left out some sensitive areas. Do not try to fill them in."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://sites.research.google/open-buildings/"
+        ]
+      }
+    },
+    {
       "id": "hrsa-health-centers",
       "name": "Federally funded health centers",
       "summary": "Health center sites that see patients whether or not they can pay, including look-alike sites that follow the same rules.",
@@ -1226,6 +1638,276 @@
       }
     },
     {
+      "id": "jrc-human-settlement",
+      "name": "Global Human Settlement Layer",
+      "summary": "Grids that show where buildings and people are, from 1975 to 2030, in five-year steps.",
+      "publisher": "European Commission, Joint Research Centre",
+      "topics": [
+        "population",
+        "buildings"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://human-settlement.emergency.copernicus.eu/",
+      "data": [
+        {
+          "label": "Download page",
+          "url": "https://human-settlement.emergency.copernicus.eu/download.php",
+          "format": "GeoTIFF",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+        "url": "https://human-settlement.emergency.copernicus.eu/GHSLWeGenerateData.php",
+        "basis": "publisher_page",
+        "commercial_use": "yes"
+      },
+      "credit": {
+        "text": "Source: European Commission, Joint Research Centre, GHSL Data Package 2023, CC BY 4.0",
+        "required": true
+      },
+      "trust_level": "research_model",
+      "updates": "occasional",
+      "care_note": "These are model estimates. The numbers for 2025 and 2030 are projections, not counts. Compare them with a census before you use them for one town.",
+      "personal_data": {
+        "level": "none",
+        "note": "Grid estimates only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://human-settlement.emergency.copernicus.eu/GHSLWeGenerateData.php",
+          "https://human-settlement.emergency.copernicus.eu/dataToolsOverview.php"
+        ],
+        "note": "Both pages were read as search excerpts. The website sent us to a \"temporarily unavailable\" page on this date."
+      }
+    },
+    {
+      "id": "jrc-surface-water",
+      "name": "Global Surface Water",
+      "summary": "Where rivers, lakes and other open water have been, how often, and how they changed, from satellite images since 1984.",
+      "publisher": "European Commission, Joint Research Centre, with Google",
+      "topics": [
+        "environment",
+        "flood"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://global-surface-water.appspot.com",
+      "data": [
+        {
+          "label": "Download page",
+          "url": "https://global-surface-water.appspot.com/download",
+          "format": "GeoTIFF",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Copernicus open data, no limits on use",
+        "url": "https://data.jrc.ec.europa.eu/dataset/jrc-gswe-global-surface-water-explorer-v1",
+        "basis": "publisher_page",
+        "commercial_use": "yes",
+        "note": "If you show it on a published map, add the credit line below."
+      },
+      "credit": {
+        "text": "Source: EC JRC/Google",
+        "required": true
+      },
+      "trust_level": "research_model",
+      "updates": "occasional",
+      "care_note": "The newest version stops at 2021. A satellite can miss a short flood, a narrow creek or water under trees. This is not a flood risk map.",
+      "personal_data": {
+        "level": "none",
+        "note": "Water only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://data.jrc.ec.europa.eu/dataset/jrc-gswe-global-surface-water-explorer-v1",
+          "https://developers.google.com/earth-engine/datasets/catalog/JRC_GSW1_2_GlobalSurfaceWater",
+          "https://developers.google.cn/earth-engine/datasets/catalog/JRC_GSW1_4_Metadata?hl=bn"
+        ],
+        "note": "All three pages were read as search excerpts."
+      }
+    },
+    {
+      "id": "kontur-population",
+      "name": "Kontur Population",
+      "summary": "A worldwide population estimate in hexagons about 400 meters wide. It blends several other sources on this list.",
+      "publisher": "Kontur, through the Humanitarian Data Exchange",
+      "topics": [
+        "population"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://data.humdata.org/dataset/kontur-population-dataset",
+      "data": [
+        {
+          "label": "Dataset page",
+          "url": "https://data.humdata.org/dataset/kontur-population-dataset",
+          "format": "GeoPackage (zipped)",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Creative Commons Attribution International (CC BY)",
+        "url": "https://data.humdata.org/dataset/kontur-population-dataset",
+        "basis": "publisher_page",
+        "commercial_use": "yes"
+      },
+      "credit": {
+        "text": "Source: Kontur Population, CC BY",
+        "required": true
+      },
+      "trust_level": "research_model",
+      "updates": "occasional",
+      "care_note": "The newest file we saw is from November 2023. It mixes other models, so agreeing with them does not prove it right. Compare it with a census.",
+      "personal_data": {
+        "level": "none",
+        "note": "Grid estimates only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://data.humdata.org/dataset/kontur-population-dataset"
+        ],
+        "note": "Read as a stored copy with no date, so there may be a newer file. What it blends comes from an earlier Access To list."
+      }
+    },
+    {
+      "id": "meta-canopy-height",
+      "name": "Tree height maps (Meta and World Resources Institute)",
+      "summary": "How tall trees are, about one meter at a time, estimated by computer from satellite images of the whole world.",
+      "publisher": "Meta and World Resources Institute",
+      "topics": [
+        "environment"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://registry.opendata.aws/dataforgood-fb-forests/",
+      "data": [
+        {
+          "label": "AWS open data page, with file addresses",
+          "url": "https://registry.opendata.aws/dataforgood-fb-forests/",
+          "format": "Web page. Files are GeoTIFF",
+          "note": "You do not need an AWS account.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+        "url": "https://registry.opendata.aws/dataforgood-fb-forests/",
+        "basis": "publisher_page",
+        "commercial_use": "yes"
+      },
+      "credit": {
+        "text": "Source: Meta and World Resources Institute, High Resolution Canopy Height Maps, CC BY 4.0. Imagery © 2016 Maxar",
+        "required": true
+      },
+      "trust_level": "research_model",
+      "updates": "not_stated",
+      "care_note": "The images are several years old, so trees may have been cut or planted since. Heights are estimates. Go and look before you plan to plant or cut.",
+      "personal_data": {
+        "level": "none",
+        "note": "Tree heights only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://registry.opendata.aws/dataforgood-fb-forests/"
+        ],
+        "note": "Read as a stored copy. The page gives no image dates. an earlier Access To list puts them at about 2018 to 2020."
+      }
+    },
+    {
+      "id": "meta-population-density",
+      "name": "Population density maps (Meta)",
+      "summary": "Estimates of how many people live in each 30-meter square, for more than 160 countries and territories, with groups by age and sex.",
+      "publisher": "Meta, with CIESIN at Columbia University",
+      "topics": [
+        "population"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://ai.meta.com/ai-for-good/datasets/high-resolution-population-density-maps/",
+      "data": [
+        {
+          "label": "Belize files",
+          "url": "https://data.humdata.org/dataset/f7d96503-3e3b-457b-afdb-84aecccac0a9",
+          "format": "CSV and GeoTIFF (zip)",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed",
+        "url": "https://data.humdata.org/dataset/f7d96503-3e3b-457b-afdb-84aecccac0a9",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "The Belize page did not load for us. An older copy of the listing on a university site says Creative Commons Attribution."
+      },
+      "credit": {
+        "text": "Source: Meta and CIESIN, High Resolution Population Density Maps",
+        "required": false
+      },
+      "trust_level": "research_model",
+      "updates": "one_time",
+      "care_note": "The Belize files are from 2018 and 2019, before the 2022 census. Meta calls these maps very accurate, but they are still model estimates.",
+      "personal_data": {
+        "level": "none",
+        "note": "Grid estimates, with layers for children, women and older people. At 30 meters a square can be one house. Do not show those layers up close."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://ai.meta.com/ai-for-good/datasets/high-resolution-population-density-maps/",
+          "https://ai.meta.com/ai-for-good/docs/high-resolution-population-density-maps-demographic-estimates-documentation/",
+          "https://cloud.csiss.gmu.edu/uddi/no/dataset/belize-high-resolution-population-density-maps-demographic-estimates"
+        ],
+        "note": "All three pages were read as search excerpts."
+      }
+    },
+    {
       "id": "metro-stl-transit-feeds",
       "name": "Metro Transit schedules and live feeds, St. Louis",
       "summary": "Bus and MetroLink stops, routes and schedules for the St. Louis area, plus live trip updates, vehicle positions and service alerts.",
@@ -1295,6 +1977,60 @@
           "https://www.metrostlouis.org/developer-resources"
         ],
         "note": "The feed addresses are copied from this page. The feeds were not downloaded."
+      }
+    },
+    {
+      "id": "microsoft-building-footprints",
+      "name": "Building outlines, worldwide (Microsoft)",
+      "summary": "Outlines of buildings around the world, found by computer in satellite and aerial images from 2014 to 2024.",
+      "publisher": "Microsoft",
+      "topics": [
+        "buildings"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://github.com/microsoft/GlobalMLBuildingFootprints",
+      "data": [
+        {
+          "label": "Project page, with the newest file index",
+          "url": "https://github.com/microsoft/GlobalMLBuildingFootprints",
+          "format": "Web page. Files are GeoJSON lines, by country",
+          "note": "The index address changes with each release, so read it from this page.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "CDLA Permissive 2.0",
+        "url": "https://github.com/microsoft/GlobalMLBuildingFootprints",
+        "basis": "publisher_page",
+        "commercial_use": "yes",
+        "note": "Older guides name a different license (ODbL). The project page now names CDLA Permissive 2.0. You may not use Microsoft's name or logo to promote your work."
+      },
+      "credit": {
+        "text": "Source: Microsoft Global ML Building Footprints",
+        "required": false
+      },
+      "trust_level": "research_model",
+      "updates": "occasional",
+      "care_note": "Some outlines are wrong or missing, more so in crowded areas. An outline does not tell you if a building is a home, is empty or still stands. Never use it for a count of people or homes without a check on the ground.",
+      "personal_data": {
+        "level": "places",
+        "note": "Building shapes, with no names or addresses. Do not use them to pick out one family's home."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://github.com/microsoft/GlobalMLBuildingFootprints"
+        ],
+        "note": "Read as a stored copy from October 2026. The page listed the last update as August 13, 2026."
       }
     },
     {
@@ -1831,6 +2567,125 @@
       }
     },
     {
+      "id": "openstreetmap",
+      "name": "OpenStreetMap",
+      "summary": "A free map of the world made by volunteers: streets, paths, buildings, shops, parks, clinics and more.",
+      "publisher": "OpenStreetMap Foundation and contributors",
+      "topics": [
+        "transportation",
+        "buildings",
+        "business"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://www.openstreetmap.org",
+      "data": [
+        {
+          "label": "Whole-world file",
+          "url": "https://planet.openstreetmap.org",
+          "format": "PBF",
+          "note": "Very large. Most projects should use a smaller regional extract.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open",
+        "note": "The data are free, but OpenStreetMap's map picture service is not for heavy or commercial use. Read its tile usage policy first."
+      },
+      "license": {
+        "name": "Open Database License (ODbL)",
+        "url": "https://www.openstreetmap.org/copyright",
+        "basis": "publisher_page",
+        "commercial_use": "conditions",
+        "note": "You may use it for any purpose, including business. You must credit OpenStreetMap, say that the data is under this license, and share a changed database under the same license."
+      },
+      "credit": {
+        "text": "© OpenStreetMap contributors, linked to openstreetmap.org/copyright",
+        "required": true
+      },
+      "trust_level": "community",
+      "updates": "live",
+      "care_note": "Volunteers map some places in detail and others hardly at all, so a missing clinic or crossing may still exist. Hours and phone numbers can be old. Say \"call first\".",
+      "personal_data": {
+        "level": "places",
+        "note": "Places and buildings, some with phones or websites. The files also show the usernames of mappers: leave them out."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.openstreetmap.org/copyright",
+          "https://osmfoundation.org/wiki/Licence_and_Legal_FAQ"
+        ],
+        "note": "Both pages were read as search excerpts."
+      }
+    },
+    {
+      "id": "overture-places",
+      "name": "Places (Overture Maps)",
+      "summary": "About 88 million places around the world, joined from Meta, Microsoft, Foursquare and other sources into one file.",
+      "publisher": "Overture Maps Foundation",
+      "topics": [
+        "business"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://docs.overturemaps.org/guides/places",
+      "data": [
+        {
+          "label": "Guide, with the newest file addresses",
+          "url": "https://docs.overturemaps.org/guides/places",
+          "format": "Web page. Files are GeoParquet",
+          "note": "Each monthly release has a new address.",
+          "tested": null
+        },
+        {
+          "label": "Release catalog",
+          "url": "https://stac.overturemaps.org",
+          "format": "STAC (JSON)",
+          "note": "Use it to find the newest release.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "CDLA Permissive 2.0 and Apache License 2.0, by row",
+        "url": "https://docs.overturemaps.org/guides/places",
+        "basis": "publisher_page",
+        "commercial_use": "yes",
+        "note": "The license depends on where each row came from. If you join it with OpenStreetMap, the joined database may need to follow OpenStreetMap's license."
+      },
+      "credit": {
+        "text": "Source: Overture Maps Foundation. Add the credits for each source from docs.overturemaps.org/attribution",
+        "required": true
+      },
+      "trust_level": "compiled",
+      "updates": "monthly",
+      "care_note": "Each place has a score for how likely it is to exist. A high score does not mean the phone, hours or name are right. Scores from different sources do not compare well.",
+      "personal_data": {
+        "level": "places",
+        "note": "Business names and addresses. Overture says it includes only places without details that identify a person."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://docs.overturemaps.org/guides/places"
+        ],
+        "note": "Read as a stored copy. We did not read the attribution page."
+      }
+    },
+    {
       "id": "stl-recycling-dropoffs",
       "name": "Recycling drop-off sites, City of St. Louis",
       "summary": "Places where City of St. Louis residents can drop off recycling, such as bins at firehouses and on streets.",
@@ -2120,6 +2975,62 @@
           "https://api.waterdata.usgs.gov/docs"
         ],
         "note": "The second page was read as a search excerpt. Earlier Access To work found that USGS plans to retire its older Water Services in early 2027, so do not build on those."
+      }
+    },
+    {
+      "id": "worldpop",
+      "name": "WorldPop population grids",
+      "summary": "Estimates of how many people live in each small square, for each year from 2015 to 2030, by age and sex, in 242 countries and territories.",
+      "publisher": "WorldPop, University of Southampton",
+      "topics": [
+        "population"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://www.worldpop.org",
+      "data": [
+        {
+          "label": "Data hub",
+          "url": "https://hub.worldpop.org",
+          "format": "GeoTIFF, by country and year",
+          "note": "Belize has its own files.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+        "url": "https://hub.worldpop.org/geodata/summary?id=80031",
+        "basis": "publisher_page",
+        "commercial_use": "yes",
+        "note": "One line on the data pages also mentions sharing changes under ODbL, which does not match CC BY 4.0. WorldPop's release notes say CC BY 4.0. Ask release@worldpop.org if it matters to you."
+      },
+      "credit": {
+        "text": "Source: WorldPop, University of Southampton, CC BY 4.0",
+        "required": true
+      },
+      "trust_level": "research_model",
+      "updates": "occasional",
+      "care_note": "These are model estimates spread from census totals, and later years are projections. A square with three people in it is not a real household. Round your numbers and use bigger areas.",
+      "personal_data": {
+        "level": "none",
+        "note": "Grid estimates by age and sex. Never use them to point to where children or older people live alone."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://hub.worldpop.org/geodata/summary?id=80031",
+          "https://data.worldpop.org/repo/prj/Global_2015_2030/R2025A/doc/Global2_Release_Statement_R2025A_v1.pdf",
+          "https://eprints.soton.ac.uk/id/eprint/515288/"
+        ],
+        "note": "All three pages were read as search excerpts. The note about Belize files comes from an earlier Access To list."
       }
     }
   ]

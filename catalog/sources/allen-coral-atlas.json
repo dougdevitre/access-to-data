@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema.json",
+  "id": "allen-coral-atlas",
+  "name": "Allen Coral Atlas",
+  "summary": "Maps of shallow coral reefs around the world, with the kind of reef and what covers the bottom: coral, seagrass, sand or rock.",
+  "publisher": "Allen Coral Atlas Partnership and Arizona State University",
+  "topics": [
+    "coast",
+    "environment"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://allencoralatlas.org",
+  "data": [
+    {
+      "label": "Atlas and downloads",
+      "url": "https://allencoralatlas.org/atlas",
+      "format": "Web map. Files are GeoJSON or GeoTIFF",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "free_login",
+    "sign_up_url": "https://allencoralatlas.org/atlas",
+    "note": "You may need a free account to download. We did not confirm this."
+  },
+  "license": {
+    "name": "CC BY 4.0 for the maps, non-commercial for the images",
+    "url": "https://allencoralatlas.org/faq/",
+    "basis": "publisher_page",
+    "commercial_use": "conditions",
+    "note": "The reef maps, depths and statistics are CC BY 4.0. The satellite picture behind them has a non-commercial license. The website has its own terms of use too, so read both."
+  },
+  "credit": {
+    "text": "Source: Allen Coral Atlas (2022). Imagery, maps and monitoring of the world's tropical coral reefs. doi.org/10.5281/zenodo.3833242",
+    "required": true
+  },
+  "trust_level": "research_model",
+  "updates": "occasional",
+  "care_note": "The maps are model estimates, checked against field work in some places. They do not show if a reef is healthy today. Do not use them to anchor, dive or steer a boat.",
+  "personal_data": {
+    "level": "none",
+    "note": "Reefs only. Do not add exact spots for rare species or fishing grounds."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://allencoralatlas.org/faq/",
+      "https://allencoralatlas.org/tou/"
+    ],
+    "note": "Both pages were read as search excerpts."
+  }
+}

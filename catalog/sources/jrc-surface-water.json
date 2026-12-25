@@ -1,0 +1,57 @@
+{
+  "$schema": "../schema.json",
+  "id": "jrc-surface-water",
+  "name": "Global Surface Water",
+  "summary": "Where rivers, lakes and other open water have been, how often, and how they changed, from satellite images since 1984.",
+  "publisher": "European Commission, Joint Research Centre, with Google",
+  "topics": [
+    "environment",
+    "flood"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://global-surface-water.appspot.com",
+  "data": [
+    {
+      "label": "Download page",
+      "url": "https://global-surface-water.appspot.com/download",
+      "format": "GeoTIFF",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Copernicus open data, no limits on use",
+    "url": "https://data.jrc.ec.europa.eu/dataset/jrc-gswe-global-surface-water-explorer-v1",
+    "basis": "publisher_page",
+    "commercial_use": "yes",
+    "note": "If you show it on a published map, add the credit line below."
+  },
+  "credit": {
+    "text": "Source: EC JRC/Google",
+    "required": true
+  },
+  "trust_level": "research_model",
+  "updates": "occasional",
+  "care_note": "The newest version stops at 2021. A satellite can miss a short flood, a narrow creek or water under trees. This is not a flood risk map.",
+  "personal_data": {
+    "level": "none",
+    "note": "Water only."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://data.jrc.ec.europa.eu/dataset/jrc-gswe-global-surface-water-explorer-v1",
+      "https://developers.google.com/earth-engine/datasets/catalog/JRC_GSW1_2_GlobalSurfaceWater",
+      "https://developers.google.cn/earth-engine/datasets/catalog/JRC_GSW1_4_Metadata?hl=bn"
+    ],
+    "note": "All three pages were read as search excerpts."
+  }
+}

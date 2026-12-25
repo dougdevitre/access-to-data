@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema.json",
+  "id": "meta-population-density",
+  "name": "Population density maps (Meta)",
+  "summary": "Estimates of how many people live in each 30-meter square, for more than 160 countries and territories, with groups by age and sex.",
+  "publisher": "Meta, with CIESIN at Columbia University",
+  "topics": [
+    "population"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://ai.meta.com/ai-for-good/datasets/high-resolution-population-density-maps/",
+  "data": [
+    {
+      "label": "Belize files",
+      "url": "https://data.humdata.org/dataset/f7d96503-3e3b-457b-afdb-84aecccac0a9",
+      "format": "CSV and GeoTIFF (zip)",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Terms to be confirmed",
+    "url": "https://data.humdata.org/dataset/f7d96503-3e3b-457b-afdb-84aecccac0a9",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "The Belize page did not load for us. An older copy of the listing on a university site says Creative Commons Attribution."
+  },
+  "credit": {
+    "text": "Source: Meta and CIESIN, High Resolution Population Density Maps",
+    "required": false
+  },
+  "trust_level": "research_model",
+  "updates": "one_time",
+  "care_note": "The Belize files are from 2018 and 2019, before the 2022 census. Meta calls these maps very accurate, but they are still model estimates.",
+  "personal_data": {
+    "level": "none",
+    "note": "Grid estimates, with layers for children, women and older people. At 30 meters a square can be one house. Do not show those layers up close."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://ai.meta.com/ai-for-good/datasets/high-resolution-population-density-maps/",
+      "https://ai.meta.com/ai-for-good/docs/high-resolution-population-density-maps-demographic-estimates-documentation/",
+      "https://cloud.csiss.gmu.edu/uddi/no/dataset/belize-high-resolution-population-density-maps-demographic-estimates"
+    ],
+    "note": "All three pages were read as search excerpts."
+  }
+}

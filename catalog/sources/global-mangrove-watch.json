@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema.json",
+  "id": "global-mangrove-watch",
+  "name": "Global Mangrove Watch",
+  "summary": "Where mangrove forests grow around the world. One map shows 2020 in fine detail, and a newer set covers each year from 1985 to 2025.",
+  "publisher": "Aberystwyth University, soloEO, Wetlands International, The Nature Conservancy and JAXA",
+  "topics": [
+    "coast",
+    "environment"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://www.globalmangrovewatch.org",
+  "data": [
+    {
+      "label": "2020 map, version 4.0",
+      "url": "https://zenodo.org/records/12756047",
+      "format": "GeoTIFF and vector files (zip)",
+      "tested": null
+    },
+    {
+      "label": "Yearly maps, version 4.1",
+      "url": "https://www.eorc.jaxa.jp/ALOS/en/dataset/gmw_e.htm",
+      "format": "Raster files",
+      "note": "This page did not load for us, so read its terms before you use version 4.1.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Creative Commons Attribution 4.0 (CC BY 4.0), for version 4.0",
+    "url": "https://zenodo.org/records/12756047",
+    "basis": "publisher_page",
+    "commercial_use": "yes",
+    "note": "We read the license for version 4.0 only."
+  },
+  "credit": {
+    "text": "Source: Global Mangrove Watch, version 4.0.19, doi.org/10.5281/zenodo.12756047, CC BY 4.0",
+    "required": true
+  },
+  "trust_level": "research_model",
+  "updates": "occasional",
+  "care_note": "Small or thin strips of mangrove can be missed. A change from one year to the next can be a map error, so look at several years. It is not a legal boundary or a permit map.",
+  "personal_data": {
+    "level": "none",
+    "note": "Mangroves only."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://zenodo.org/records/12756047",
+      "https://ceos.org/gst/mangrove.html"
+    ],
+    "note": "The second page was read as a search excerpt."
+  }
+}

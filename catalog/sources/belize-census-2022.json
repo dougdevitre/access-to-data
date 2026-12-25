@@ -1,0 +1,64 @@
+{
+  "$schema": "../schema.json",
+  "id": "belize-census-2022",
+  "name": "Belize 2022 Population and Housing Census",
+  "summary": "Belize's official count of people and homes in 2022, in reports and tables by district and topic.",
+  "publisher": "Statistical Institute of Belize",
+  "topics": [
+    "population",
+    "housing"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "Belize"
+    ]
+  },
+  "home_page": "https://sib.org.bz",
+  "data": [
+    {
+      "label": "Key findings report",
+      "url": "https://sib.org.bz/wp-content/uploads/CensusKeyFindingsReport_2022.pdf",
+      "format": "PDF",
+      "tested": null
+    },
+    {
+      "label": "Census page",
+      "url": "https://sib.org.bz/census/",
+      "format": "Web page",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open",
+    "note": "Reports are open. The Institute also has a page for custom data requests."
+  },
+  "license": {
+    "name": "Copyright, Statistical Institute of Belize",
+    "url": "https://statistics.caricom.org/wp-content/uploads/2026/01/20251020_BelizeCensusMigrationReport.pdf",
+    "basis": "publisher_page",
+    "commercial_use": "no",
+    "note": "Its census reports let a person copy short sections for their own use, with credit. Anything more needs written permission from the Institute. A link to the reports is fine."
+  },
+  "credit": {
+    "text": "Source: Statistical Institute of Belize, 2022 Population and Housing Census",
+    "required": true
+  },
+  "trust_level": "official_record",
+  "updates": "one_time",
+  "care_note": "This is the count to check the population models against. Do not copy whole tables into an app without permission. Belize is small, so a detailed table can point to a few families.",
+  "personal_data": {
+    "level": "none",
+    "note": "Published tables only. Treat small numbers with care."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://statistics.caricom.org/wp-content/uploads/2026/01/20251020_BelizeCensusMigrationReport.pdf",
+      "https://sib.org.bz/wp-content/uploads/CensusKeyFindingsReport_2022.pdf",
+      "https://sib.org.bz/?p=6238"
+    ],
+    "note": "All three pages were read as search excerpts. The copyright wording is from one census report, on migration."
+  }
+}

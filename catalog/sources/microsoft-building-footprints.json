@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema.json",
+  "id": "microsoft-building-footprints",
+  "name": "Building outlines, worldwide (Microsoft)",
+  "summary": "Outlines of buildings around the world, found by computer in satellite and aerial images from 2014 to 2024.",
+  "publisher": "Microsoft",
+  "topics": [
+    "buildings"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://github.com/microsoft/GlobalMLBuildingFootprints",
+  "data": [
+    {
+      "label": "Project page, with the newest file index",
+      "url": "https://github.com/microsoft/GlobalMLBuildingFootprints",
+      "format": "Web page. Files are GeoJSON lines, by country",
+      "note": "The index address changes with each release, so read it from this page.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "CDLA Permissive 2.0",
+    "url": "https://github.com/microsoft/GlobalMLBuildingFootprints",
+    "basis": "publisher_page",
+    "commercial_use": "yes",
+    "note": "Older guides name a different license (ODbL). The project page now names CDLA Permissive 2.0. You may not use Microsoft's name or logo to promote your work."
+  },
+  "credit": {
+    "text": "Source: Microsoft Global ML Building Footprints",
+    "required": false
+  },
+  "trust_level": "research_model",
+  "updates": "occasional",
+  "care_note": "Some outlines are wrong or missing, more so in crowded areas. An outline does not tell you if a building is a home, is empty or still stands. Never use it for a count of people or homes without a check on the ground.",
+  "personal_data": {
+    "level": "places",
+    "note": "Building shapes, with no names or addresses. Do not use them to pick out one family's home."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://github.com/microsoft/GlobalMLBuildingFootprints"
+    ],
+    "note": "Read as a stored copy from October 2026. The page listed the last update as August 13, 2026."
+  }
+}

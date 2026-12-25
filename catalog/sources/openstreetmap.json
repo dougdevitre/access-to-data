@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema.json",
+  "id": "openstreetmap",
+  "name": "OpenStreetMap",
+  "summary": "A free map of the world made by volunteers: streets, paths, buildings, shops, parks, clinics and more.",
+  "publisher": "OpenStreetMap Foundation and contributors",
+  "topics": [
+    "transportation",
+    "buildings",
+    "business"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://www.openstreetmap.org",
+  "data": [
+    {
+      "label": "Whole-world file",
+      "url": "https://planet.openstreetmap.org",
+      "format": "PBF",
+      "note": "Very large. Most projects should use a smaller regional extract.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open",
+    "note": "The data are free, but OpenStreetMap's map picture service is not for heavy or commercial use. Read its tile usage policy first."
+  },
+  "license": {
+    "name": "Open Database License (ODbL)",
+    "url": "https://www.openstreetmap.org/copyright",
+    "basis": "publisher_page",
+    "commercial_use": "conditions",
+    "note": "You may use it for any purpose, including business. You must credit OpenStreetMap, say that the data is under this license, and share a changed database under the same license."
+  },
+  "credit": {
+    "text": "© OpenStreetMap contributors, linked to openstreetmap.org/copyright",
+    "required": true
+  },
+  "trust_level": "community",
+  "updates": "live",
+  "care_note": "Volunteers map some places in detail and others hardly at all, so a missing clinic or crossing may still exist. Hours and phone numbers can be old. Say \"call first\".",
+  "personal_data": {
+    "level": "places",
+    "note": "Places and buildings, some with phones or websites. The files also show the usernames of mappers: leave them out."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://www.openstreetmap.org/copyright",
+      "https://osmfoundation.org/wiki/Licence_and_Legal_FAQ"
+    ],
+    "note": "Both pages were read as search excerpts."
+  }
+}
