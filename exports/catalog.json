@@ -1,7 +1,7 @@
 {
   "name": "Access to Data catalog",
   "note": "Each dataset keeps its publisher's own license. Read it before you use the data.",
-  "count": 76,
+  "count": 96,
   "sources": [
     {
       "id": "allen-coral-atlas",
@@ -3854,6 +3854,896 @@
       }
     },
     {
+      "id": "stl-311-requests",
+      "name": "Service requests (311), City of St. Louis",
+      "summary": "Requests that people make to the Citizens' Service Bureau, such as potholes, missed trash and tall grass, with date, kind and neighborhood.",
+      "publisher": "City of St. Louis, Citizens' Service Bureau",
+      "topics": [
+        "civics"
+      ],
+      "coverage": {
+        "level": "city",
+        "places": [
+          "City of St. Louis, Missouri"
+        ]
+      },
+      "home_page": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=5",
+      "data": [
+        {
+          "label": "All requests, CSV",
+          "url": "https://www.stlouis-mo.gov/data/upload/data-files/csb.zip",
+          "format": "CSV (zip)",
+          "tested": null
+        },
+        {
+          "label": "Dataset page, with a live API",
+          "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=5",
+          "format": "Web page",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed with the City",
+        "url": "https://dynamic.stlouis-mo.gov/opendata/terms.cfm",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "This is in the City's open data list, but its page states no license. The City's open data terms say access is free and give no warranty. They do not say clearly if you may republish the data. Ask the City before you do."
+      },
+      "credit": {
+        "text": "Source: City of St. Louis, Citizens' Service Bureau",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "weekly",
+      "care_note": "More requests can mean more problems, or just more people who call. An area with few requests may need the most help. Do not rank neighborhoods by it.",
+      "personal_data": {
+        "level": "personal",
+        "note": "Rows hold addresses and notes in the caller's own words, which can include names or health details. Never publish the notes. Show only counts by area."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=5",
+          "https://dynamic.stlouis-mo.gov/opendata/terms.cfm"
+        ],
+        "note": "The dataset page was read as a stored copy from October 2026. An earlier Access To project read the data address in December 2026."
+      }
+    },
+    {
+      "id": "stl-bike-routes",
+      "name": "Bike lanes and paths, City of St. Louis",
+      "summary": "Bike lanes, shared lanes, bike boulevards and paths, with the kind of route and the street name.",
+      "publisher": "City of St. Louis, Traffic and bicycling program",
+      "topics": [
+        "transportation"
+      ],
+      "coverage": {
+        "level": "city",
+        "places": [
+          "City of St. Louis, Missouri"
+        ]
+      },
+      "home_page": "https://www.stlouis-mo.gov/government/departments/street/traffic/bicycling/bike-routes-and-maps.cfm",
+      "data": [
+        {
+          "label": "City map service",
+          "url": "https://maps8.stlouis-mo.gov/arcgis/rest/services/PDA/Biking_Infrastructure_Map/MapServer/2",
+          "format": "ArcGIS map service (JSON)",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed with the City",
+        "url": "https://stlouis-mo.gov/government/departments/planning/mapping-graphics/terms.cfm",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "The map service states no terms that we found. An older City page about its map pages asks for written permission before information is sold or redistributed. We do not know whether it covers this service. Ask the City before you republish the data."
+      },
+      "credit": {
+        "text": "Source: City of St. Louis, Traffic and bicycling program",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "not_stated",
+      "care_note": "Kinds of routes are very different. A shared lane has no space of its own for bikes. Do not call a route \"safe\", and show the kind of route next to the line.",
+      "personal_data": {
+        "level": "none",
+        "note": "Routes only. Do not save where a person rides."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.stlouis-mo.gov/government/departments/street/traffic/bicycling/bike-routes-and-maps.cfm",
+          "https://stlouis-mo.gov/government/departments/planning/mapping-graphics/terms.cfm"
+        ],
+        "note": "The City's web pages were read as search excerpts. An earlier Access To project read the data address in December 2026."
+      }
+    },
+    {
+      "id": "stl-city-trees",
+      "name": "City trees, City of St. Louis",
+      "summary": "Trees and planting spots along streets, in medians and in parks, looked after by the City. Forest Park has its own list.",
+      "publisher": "City of St. Louis, Forestry Division",
+      "topics": [
+        "environment"
+      ],
+      "coverage": {
+        "level": "city",
+        "places": [
+          "City of St. Louis, Missouri"
+        ]
+      },
+      "home_page": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=121",
+      "data": [
+        {
+          "label": "City map service",
+          "url": "https://maps9.stlouis-mo.gov/arcgis/rest/services/FORESTRY/FORESTRY_TREES/MapServer/0",
+          "format": "ArcGIS map service (JSON)",
+          "note": "Layer 4 holds Forest Park's trees.",
+          "tested": null
+        },
+        {
+          "label": "Dataset page",
+          "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=121",
+          "format": "Web page with downloads",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed with the City",
+        "url": "https://dynamic.stlouis-mo.gov/opendata/terms.cfm",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "This is in the City's open data list, but its page states no license. The City's open data terms say access is free and give no warranty. They do not say clearly if you may republish the data. Ask the City before you do."
+      },
+      "credit": {
+        "text": "Source: City of St. Louis, Forestry Division",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "not_stated",
+      "care_note": "Trees in private yards are not on the list. Some rows are empty spots, stumps or dead trees, so filter by condition before you count. Report a dangerous tree to the City at 314-622-4800.",
+      "personal_data": {
+        "level": "none",
+        "note": "Trees only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=121",
+          "https://dynamic.stlouis-mo.gov/opendata/terms.cfm"
+        ],
+        "note": "The dataset page was read as a stored copy from October 2026. An earlier Access To project read the data address in December 2026."
+      }
+    },
+    {
+      "id": "stl-firehouses",
+      "name": "Firehouses, City of St. Louis",
+      "summary": "The Fire Department's 30 firehouses, with engine number and location.",
+      "publisher": "City of St. Louis, Fire Department",
+      "topics": [
+        "safety"
+      ],
+      "coverage": {
+        "level": "city",
+        "places": [
+          "City of St. Louis, Missouri"
+        ]
+      },
+      "home_page": "https://www.stlouis-mo.gov/government/departments/public-safety/fire/firehouse-locations.cfm",
+      "data": [
+        {
+          "label": "City map service",
+          "url": "https://services6.arcgis.com/HZXbCkpCSqbGd0vK/ArcGIS/rest/services/PlanSTL_PLANET/FeatureServer/8",
+          "format": "ArcGIS feature service (JSON, GeoJSON)",
+          "tested": null
+        },
+        {
+          "label": "City list",
+          "url": "https://www.stlouis-mo.gov/government/departments/public-safety/fire/firehouse-locations.cfm",
+          "format": "Web page",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed with the City",
+        "url": "https://stlouis-mo.gov/government/departments/planning/mapping-graphics/terms.cfm",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "The map service states no terms that we found. An older City page about its map pages asks for written permission before information is sold or redistributed. We do not know whether it covers this service. Ask the City before you republish the data."
+      },
+      "credit": {
+        "text": "Source: City of St. Louis, Fire Department",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "not_stated",
+      "care_note": "In an emergency, call 911. Do not send someone to a firehouse, because the crew may be out on a call. The nearest firehouse is not always the one that comes.",
+      "personal_data": {
+        "level": "none",
+        "note": "Public buildings only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.stlouis-mo.gov/government/departments/public-safety/fire/firehouse-locations.cfm",
+          "https://stlouis-mo.gov/government/departments/planning/mapping-graphics/terms.cfm"
+        ],
+        "note": "The City's web pages were read as search excerpts. An earlier Access To project read the data address in December 2026."
+      }
+    },
+    {
+      "id": "stl-land-bank",
+      "name": "Land bank property (LRA), City of St. Louis",
+      "summary": "Lots and buildings held by the City's land bank, with a second list of the ones for sale.",
+      "publisher": "St. Louis Development Corporation, Land Reutilization Authority",
+      "topics": [
+        "land",
+        "housing",
+        "buildings"
+      ],
+      "coverage": {
+        "level": "city",
+        "places": [
+          "City of St. Louis, Missouri"
+        ]
+      },
+      "home_page": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=30",
+      "data": [
+        {
+          "label": "Full list",
+          "url": "https://static.stlouis-mo.gov/open-data/SLDC/REAL-ESTATE/LRA_INVENTORY.csv",
+          "format": "CSV",
+          "note": "Leaves out property that was sold or retired.",
+          "tested": null
+        },
+        {
+          "label": "For sale, map service",
+          "url": "https://maps9.stlouis-mo.gov/arcgis/rest/services/SLDC/Available_LRA_Real_Estate/MapServer/0",
+          "format": "ArcGIS map service (JSON)",
+          "tested": null
+        },
+        {
+          "label": "For sale, download page",
+          "url": "https://www.stlouis-mo.gov/data/datasets/distribution.cfm?id=146",
+          "format": "CSV",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed with the City",
+        "url": "https://dynamic.stlouis-mo.gov/opendata/terms.cfm",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "This is in the City's open data list, but its page states no license. The City's open data terms say access is free and give no warranty. They do not say clearly if you may republish the data. Ask the City before you do."
+      },
+      "credit": {
+        "text": "Source: St. Louis Development Corporation, Land Reutilization Authority",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "daily",
+      "care_note": "Being on the list does not mean a property is for sale or safe to enter. It is not a list of all vacant property, because most of that is privately owned. Send people to the land bank to ask about one address.",
+      "personal_data": {
+        "level": "places",
+        "note": "Public property and addresses. Someone may still be living in or next to a listed building."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=30",
+          "https://www.stlouis-mo.gov/data/datasets/distribution.cfm?id=145",
+          "https://www.stlouis-mo.gov/data/datasets/distribution.cfm?id=146",
+          "https://dynamic.stlouis-mo.gov/opendata/terms.cfm"
+        ],
+        "note": "The City's web pages were read as search excerpts. An earlier Access To project read the data address in December 2026."
+      }
+    },
+    {
+      "id": "stl-neighborhoods",
+      "name": "Neighborhoods and 2020 census counts, City of St. Louis",
+      "summary": "The shape of each City neighborhood and large park, with how many people and homes the 2020 census counted there.",
+      "publisher": "City of St. Louis, Planning and Urban Design",
+      "topics": [
+        "boundaries",
+        "population"
+      ],
+      "coverage": {
+        "level": "city",
+        "places": [
+          "City of St. Louis, Missouri"
+        ]
+      },
+      "home_page": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=136",
+      "data": [
+        {
+          "label": "City map service",
+          "url": "https://services6.arcgis.com/HZXbCkpCSqbGd0vK/arcgis/rest/services/2020_Census_Neighborhoods/FeatureServer/0",
+          "format": "ArcGIS feature service (JSON, GeoJSON)",
+          "tested": null
+        },
+        {
+          "label": "Boundaries only, shapefile",
+          "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=85",
+          "format": "Web page with downloads",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed with the City",
+        "url": "https://dynamic.stlouis-mo.gov/opendata/terms.cfm",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "This is in the City's open data list, but its page states no license. The City's open data terms say access is free and give no warranty. They do not say clearly if you may republish the data. Ask the City before you do."
+      },
+      "credit": {
+        "text": "Source: City of St. Louis, Planning and Urban Design",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "one_time",
+      "care_note": "These counts are from 2020. People may use a different name, or draw the line in a different place, than the City does. Do not turn the numbers into a score for a neighborhood.",
+      "personal_data": {
+        "level": "none",
+        "note": "Group counts only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=136",
+          "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=85",
+          "https://dynamic.stlouis-mo.gov/opendata/terms.cfm"
+        ],
+        "note": "The City's web pages were read as search excerpts. An earlier Access To project read the data address in December 2026."
+      }
+    },
+    {
+      "id": "stl-occupancy-permits",
+      "name": "Occupancy permits, City of St. Louis",
+      "summary": "Permits to live in or use a building, since September 1991, by address and date.",
+      "publisher": "City of St. Louis, Building Division",
+      "topics": [
+        "housing",
+        "buildings",
+        "business"
+      ],
+      "coverage": {
+        "level": "city",
+        "places": [
+          "City of St. Louis, Missouri"
+        ]
+      },
+      "home_page": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=6",
+      "data": [
+        {
+          "label": "All permits, CSV",
+          "url": "https://www.stlouis-mo.gov/data/upload/data-files/occupancy-permits.zip",
+          "format": "CSV (zip)",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed with the City",
+        "url": "https://dynamic.stlouis-mo.gov/opendata/terms.cfm",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "This is in the City's open data list, but its page states no license. The City's open data terms say access is free and give no warranty. They do not say clearly if you may republish the data. Ask the City before you do."
+      },
+      "credit": {
+        "text": "Source: City of St. Louis, Building Division",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "daily",
+      "care_note": "A permit shows that someone applied to move in. It does not show who lives there now, or that a home has no problems. Count permits by area and month, and leave out canceled ones.",
+      "personal_data": {
+        "level": "personal",
+        "note": "The file holds addresses and the names of owners and occupants, including renters. Keep only counts. Never publish or search by name."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=6",
+          "https://www.stlouis-mo.gov/data/datasets/distribution.cfm?id=133",
+          "https://dynamic.stlouis-mo.gov/opendata/terms.cfm"
+        ],
+        "note": "The City's web pages were read as search excerpts. An earlier Access To project read the data address in December 2026."
+      }
+    },
+    {
+      "id": "stl-parcels",
+      "name": "Property parcels, City of St. Louis",
+      "summary": "Every piece of property in the City, with its shape, address, use, assessed value and year built.",
+      "publisher": "City of St. Louis, Assessor's Office",
+      "topics": [
+        "land",
+        "buildings",
+        "housing"
+      ],
+      "coverage": {
+        "level": "city",
+        "places": [
+          "City of St. Louis, Missouri"
+        ]
+      },
+      "home_page": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=82",
+      "data": [
+        {
+          "label": "City map service",
+          "url": "https://maps8.stlouis-mo.gov/arcgis/rest/services/ASSESSOR/Assessor_Public_Parcels/MapServer/11",
+          "format": "ArcGIS map service (JSON)",
+          "note": "Ask the service for counts by area, so you never download names.",
+          "tested": null
+        },
+        {
+          "label": "Yearly files",
+          "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=82",
+          "format": "Web page with downloads",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed with the City",
+        "url": "https://dynamic.stlouis-mo.gov/opendata/terms.cfm",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "This is in the City's open data list, but its page states no license. The City's open data terms say access is free and give no warranty. They do not say clearly if you may republish the data. Ask the City before you do."
+      },
+      "credit": {
+        "text": "Source: City of St. Louis, Assessor's Office",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "not_stated",
+      "care_note": "The City warns that its map data changes all the time. The assessed value is for taxes. It is not a price, or a sign that someone can afford to pay more. The service's vacancy fields have no published meaning, so do not use them.",
+      "personal_data": {
+        "level": "personal",
+        "note": "The records can name owners and give home addresses. Do not copy or show owner names, and do not build a tool that looks people up by name."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.stlouis-mo.gov/data/datasets/distribution.cfm?id=189",
+          "https://www.stlouis-mo.gov/data/departments/department.cfm?id=48",
+          "https://dynamic.stlouis-mo.gov/opendata/terms.cfm"
+        ],
+        "note": "The City's web pages were read as search excerpts. The parcel dataset's own page was not opened. An earlier Access To project read the data address in December 2026."
+      }
+    },
+    {
+      "id": "stl-park-reservations",
+      "name": "Park fields, courts and pavilions to reserve, City of St. Louis",
+      "summary": "Ball fields, courts and picnic shelters that people can reserve through the Parks Division.",
+      "publisher": "City of St. Louis, Parks Division",
+      "topics": [
+        "health"
+      ],
+      "coverage": {
+        "level": "city",
+        "places": [
+          "City of St. Louis, Missouri"
+        ]
+      },
+      "home_page": "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/rentable-amenities.cfm",
+      "data": [
+        {
+          "label": "City map service",
+          "url": "https://maps9.stlouis-mo.gov/arcgis/rest/services/PARKS/Reservable_Park_Amenities/MapServer/0",
+          "format": "ArcGIS map service (JSON)",
+          "tested": null
+        },
+        {
+          "label": "City list",
+          "url": "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/rentable-amenities.cfm",
+          "format": "Web page",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed with the City",
+        "url": "https://stlouis-mo.gov/government/departments/planning/mapping-graphics/terms.cfm",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "The map service states no terms that we found. An older City page about its map pages asks for written permission before information is sold or redistributed. We do not know whether it covers this service. Ask the City before you republish the data."
+      },
+      "credit": {
+        "text": "Source: City of St. Louis, Parks Division",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "not_stated",
+      "care_note": "The map does not show what is free on a given day. Send people to the Parks Division at 314-289-5300. The map's \"accessible\" field is mostly blank, so do not use it to say a place works for someone with a disability.",
+      "personal_data": {
+        "level": "none",
+        "note": "Park places only. Do not publish who reserved a place, or when a children's team plays."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/rentable-amenities.cfm",
+          "https://stlouis-mo.gov/government/departments/planning/mapping-graphics/terms.cfm"
+        ],
+        "note": "The City's web pages were read as search excerpts. An earlier Access To project read the data address in December 2026."
+      }
+    },
+    {
+      "id": "stl-park-restrooms",
+      "name": "Park restrooms, City of St. Louis",
+      "summary": "Public restrooms in City parks, with how each one opens: during park hours, or only with a permit.",
+      "publisher": "City of St. Louis, Parks Division",
+      "topics": [
+        "health"
+      ],
+      "coverage": {
+        "level": "city",
+        "places": [
+          "City of St. Louis, Missouri"
+        ]
+      },
+      "home_page": "https://www.stlouis-mo.gov/government/departments/parks/parks/",
+      "data": [
+        {
+          "label": "City map service",
+          "url": "https://maps8.stlouis-mo.gov/arcgis/rest/services/PARKS/Restrooms/MapServer/0",
+          "format": "ArcGIS map service (JSON)",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed with the City",
+        "url": "https://stlouis-mo.gov/government/departments/planning/mapping-graphics/terms.cfm",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "The map service states no terms that we found. An older City page about its map pages asks for written permission before information is sold or redistributed. We do not know whether it covers this service. Ask the City before you republish the data."
+      },
+      "credit": {
+        "text": "Source: City of St. Louis, Parks Division",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "not_stated",
+      "care_note": "Some restrooms close for the winter or for repairs, and the map may not show it. Say \"may be closed\". We did not find which ones work for a person who uses a wheelchair, so say that you do not know.",
+      "personal_data": {
+        "level": "none",
+        "note": "Buildings only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.stlouis-mo.gov/services/topic.cfm?id=155&name=parks-and-gardens",
+          "https://stlouis-mo.gov/government/departments/planning/mapping-graphics/terms.cfm"
+        ],
+        "note": "One City page about parks was read as a search excerpt. It does not describe the restroom map. What the map holds comes from an earlier Access To project, which read it in December 2026."
+      }
+    },
+    {
+      "id": "stl-park-wifi",
+      "name": "Free Wi-Fi in parks, City of St. Louis",
+      "summary": "Parks where the City has set up free public Wi-Fi.",
+      "publisher": "City of St. Louis, Community Development Administration",
+      "topics": [
+        "internet"
+      ],
+      "coverage": {
+        "level": "city",
+        "places": [
+          "City of St. Louis, Missouri"
+        ]
+      },
+      "home_page": "https://www.stlouis-mo.gov/government/departments/community-development/news/cda-2020-2024-impact-report-digital-equity-partnerships.cfm",
+      "data": [
+        {
+          "label": "City map service",
+          "url": "https://maps8.stlouis-mo.gov/arcgis/rest/services/CDA/Community_Wifi/MapServer/0",
+          "format": "ArcGIS map service (JSON)",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed with the City",
+        "url": "https://stlouis-mo.gov/government/departments/planning/mapping-graphics/terms.cfm",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "The map service states no terms that we found. An older City page about its map pages asks for written permission before information is sold or redistributed. We do not know whether it covers this service. Ask the City before you republish the data."
+      },
+      "credit": {
+        "text": "Source: City of St. Louis, Community Development Administration",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "not_stated",
+      "care_note": "The map does not say if the Wi-Fi works today. Say \"check before you go\". Remind people not to use public Wi-Fi for banking or private messages, and to visit parks during open hours.",
+      "personal_data": {
+        "level": "none",
+        "note": "Parks only. Do not track who connects."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.stlouis-mo.gov/government/departments/community-development/news/cda-2020-2024-impact-report-digital-equity-partnerships.cfm",
+          "https://stlouis-mo.gov/government/departments/planning/mapping-graphics/terms.cfm"
+        ],
+        "note": "The City's web pages were read as search excerpts. An earlier Access To project read the data address in December 2026."
+      }
+    },
+    {
+      "id": "stl-police-crime-reports",
+      "name": "Police crime reports, City of St. Louis",
+      "summary": "Monthly files of incidents reported to the police since 2021, with the kind of offense, date and neighborhood.",
+      "publisher": "St. Louis Metropolitan Police Department",
+      "topics": [
+        "safety"
+      ],
+      "coverage": {
+        "level": "city",
+        "places": [
+          "City of St. Louis, Missouri"
+        ]
+      },
+      "home_page": "https://slmpd.org/stats/",
+      "data": [
+        {
+          "label": "Page with the monthly files",
+          "url": "https://slmpd.org/stats/",
+          "format": "Web page with CSV files",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed with the police department",
+        "url": "https://slmpd.org/wp-content/uploads/2024/03/NIBRSCrimeDataFAQ.pdf",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "The department's guide to the files states no terms of use. Ask before you republish the rows."
+      },
+      "credit": {
+        "text": "Source: St. Louis Metropolitan Police Department",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "monthly",
+      "care_note": "These are reports, not proof, and not all crime. Records change later, so replace old copies. Files from before 2021 count in a different way. More reports in one place can mean more visitors or more trust in calling. Never rank or label a neighborhood, and keep 911 first.",
+      "personal_data": {
+        "level": "personal",
+        "note": "Rows can point to where something happened, and that may be a victim's home. Show only counts for large areas. Leave out sexual offenses, family violence and anything about children."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://slmpd.org/wp-content/uploads/2024/03/NIBRSCrimeDataFAQ.pdf",
+          "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=69"
+        ],
+        "note": "The first page was read in full. The second was read as a search excerpt. An earlier Access To project read the files in December 2026."
+      }
+    },
+    {
+      "id": "stl-property-sales",
+      "name": "Property sales, City of St. Louis",
+      "summary": "Recorded sales of property, with date, price, kind of sale and neighborhood, one file for each year.",
+      "publisher": "City of St. Louis, Assessor's Office",
+      "topics": [
+        "housing",
+        "land"
+      ],
+      "coverage": {
+        "level": "city",
+        "places": [
+          "City of St. Louis, Missouri"
+        ]
+      },
+      "home_page": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=31",
+      "data": [
+        {
+          "label": "Sales in 2026",
+          "url": "https://static.stlouis-mo.gov/open-data/ASSESSOR/sales_history/public-sales-history-2026.csv",
+          "format": "CSV",
+          "note": "Change the year in the address for other years.",
+          "tested": null
+        },
+        {
+          "label": "Dataset page",
+          "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=31",
+          "format": "Web page",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed with the City",
+        "url": "https://dynamic.stlouis-mo.gov/opendata/terms.cfm",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "This is in the City's open data list, but its page states no license. The City's open data terms say access is free and give no warranty. They do not say clearly if you may republish the data. Ask the City before you do."
+      },
+      "credit": {
+        "text": "Source: City of St. Louis, Assessor's Office",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "not_stated",
+      "care_note": "Many rows are not normal sales. Some are gifts, family transfers or court sales, so filter by the kind of sale. Use a middle price for an area with enough sales. It is not an appraisal of anyone's home.",
+      "personal_data": {
+        "level": "places",
+        "note": "The files name no buyer or seller, but a parcel number leads to one home. Show area figures, not single sales."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=31",
+          "https://dynamic.stlouis-mo.gov/opendata/terms.cfm"
+        ],
+        "note": "The City's web pages were read as search excerpts. An earlier Access To project read the data address in December 2026."
+      }
+    },
+    {
+      "id": "stl-rail-crossings",
+      "name": "Railroad crossings at street level, City of St. Louis",
+      "summary": "Places where a street crosses train tracks at the same level, with the street and the rail line.",
+      "publisher": "City of St. Louis, Streets Department",
+      "topics": [
+        "transportation",
+        "safety"
+      ],
+      "coverage": {
+        "level": "city",
+        "places": [
+          "City of St. Louis, Missouri"
+        ]
+      },
+      "home_page": "https://www.stlouis-mo.gov/government/departments/street/quiet-zone-compliance/index.cfm",
+      "data": [
+        {
+          "label": "City map service",
+          "url": "https://maps9.stlouis-mo.gov/arcgis/rest/services/STREETS/Railroad_Crossings_at_Grade/MapServer/2",
+          "format": "ArcGIS map service (JSON)",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed with the City",
+        "url": "https://stlouis-mo.gov/government/departments/planning/mapping-graphics/terms.cfm",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "The map service states no terms that we found. An older City page about its map pages asks for written permission before information is sold or redistributed. We do not know whether it covers this service. Ask the City before you republish the data."
+      },
+      "credit": {
+        "text": "Source: City of St. Louis, Streets Department",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "not_stated",
+      "care_note": "The map does not say how many trains pass, how long a crossing is blocked, or how safe it is. Some crossings are on private land. If a car is stuck on the tracks, people should get out, move away and call 911.",
+      "personal_data": {
+        "level": "none",
+        "note": "Crossings only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.stlouis-mo.gov/government/departments/street/quiet-zone-compliance/index.cfm",
+          "https://stlouis-mo.gov/government/departments/planning/mapping-graphics/terms.cfm"
+        ],
+        "note": "The City's web pages were read as search excerpts. An earlier Access To project read the data address in December 2026."
+      }
+    },
+    {
+      "id": "stl-recreation",
+      "name": "Recreation centers and playgrounds, City of St. Louis",
+      "summary": "Places to play and exercise indoors, and playgrounds in City parks.",
+      "publisher": "City of St. Louis, Recreation and Parks Divisions",
+      "topics": [
+        "health",
+        "education"
+      ],
+      "coverage": {
+        "level": "city",
+        "places": [
+          "City of St. Louis, Missouri"
+        ]
+      },
+      "home_page": "https://www.stlouis-mo.gov/government/departments/parks/recreation/centers/index.cfm",
+      "data": [
+        {
+          "label": "Playgrounds and recreation centers, map service",
+          "url": "https://services6.arcgis.com/HZXbCkpCSqbGd0vK/ArcGIS/rest/services/PlanSTL_PLANET/FeatureServer",
+          "format": "ArcGIS feature service (JSON, GeoJSON)",
+          "note": "The service holds many layers. Find the two you need by name.",
+          "tested": null
+        },
+        {
+          "label": "City page, with hours and closures",
+          "url": "https://www.stlouis-mo.gov/government/departments/parks/recreation/centers/index.cfm",
+          "format": "Web page",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed with the City",
+        "url": "https://stlouis-mo.gov/government/departments/planning/mapping-graphics/terms.cfm",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "The map service states no terms that we found. An older City page about its map pages asks for written permission before information is sold or redistributed. We do not know whether it covers this service. Ask the City before you republish the data."
+      },
+      "credit": {
+        "text": "Source: City of St. Louis, Recreation and Parks Divisions",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "not_stated",
+      "care_note": "The map layers were last changed in 2024. In August 2026 two centers closed for repairs, so link to the City's page for hours and closures. A dot on the map does not mean a playground is in good repair.",
+      "personal_data": {
+        "level": "none",
+        "note": "Public places only. These are places with children: do not add photos, schedules or staff names."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.stlouis-mo.gov/government/departments/parks/recreation/centers/index.cfm",
+          "https://stlouis-mo.gov/government/departments/planning/mapping-graphics/terms.cfm"
+        ],
+        "note": "The City's web pages were read as search excerpts. An earlier Access To project read the data address in December 2026."
+      }
+    },
+    {
       "id": "stl-recycling-dropoffs",
       "name": "Recycling drop-off sites, City of St. Louis",
       "summary": "Places where City of St. Louis residents can drop off recycling, such as bins at firehouses and on streets.",
@@ -3907,6 +4797,318 @@
           "https://maps8.stlouis-mo.gov/arcgis/rest/services/STREETS/Drop_Off_Recycling_Location/MapServer",
           "https://stlouis-mo.gov/government/departments/planning/mapping-graphics/terms.cfm"
         ]
+      }
+    },
+    {
+      "id": "stl-snow-routes",
+      "name": "Snow routes, City of St. Louis",
+      "summary": "Main, secondary and hill streets that City crews plow during snowstorms.",
+      "publisher": "City of St. Louis, Street Division",
+      "topics": [
+        "transportation",
+        "weather"
+      ],
+      "coverage": {
+        "level": "city",
+        "places": [
+          "City of St. Louis, Missouri"
+        ]
+      },
+      "home_page": "https://www.stlouis-mo.gov/government/departments/street/street-division/snow-ice/snow-removal.cfm",
+      "data": [
+        {
+          "label": "City map service",
+          "url": "https://maps8.stlouis-mo.gov/arcgis/rest/services/STREETS/Snow_Routes/MapServer/0",
+          "format": "ArcGIS map service (JSON)",
+          "tested": null
+        },
+        {
+          "label": "Live map of snow crews",
+          "url": "https://www.stlouis-mo.gov/government/departments/street/street-division/snow-ice/snow-plow-map.cfm",
+          "format": "Web map",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed with the City",
+        "url": "https://stlouis-mo.gov/government/departments/planning/mapping-graphics/terms.cfm",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "The map service states no terms that we found. An older City page about its map pages asks for written permission before information is sold or redistributed. We do not know whether it covers this service. Ask the City before you republish the data."
+      },
+      "credit": {
+        "text": "Source: City of St. Louis, Street Division",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "occasional",
+      "care_note": "Being on a snow route does not mean a street is clear right now. Do not tell people a street is safe to drive. Link to the City's live map and to weather alerts.",
+      "personal_data": {
+        "level": "none",
+        "note": "Streets only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.stlouis-mo.gov/government/departments/street/street-division/snow-ice/snow-removal.cfm",
+          "https://www.stlouis-mo.gov/government/departments/street/street-division/snow-ice/snow-plow-map.cfm",
+          "https://stlouis-mo.gov/government/departments/planning/mapping-graphics/terms.cfm"
+        ],
+        "note": "The City's web pages were read as search excerpts. An earlier Access To project read the data address in December 2026."
+      }
+    },
+    {
+      "id": "stl-street-cleaning",
+      "name": "Street cleaning days, City of St. Louis",
+      "summary": "Areas of the City with the days and hours when each side of the street is swept.",
+      "publisher": "City of St. Louis, Street Division",
+      "topics": [
+        "transportation"
+      ],
+      "coverage": {
+        "level": "city",
+        "places": [
+          "City of St. Louis, Missouri"
+        ]
+      },
+      "home_page": "https://www.stlouis-mo.gov/government/departments/street/street-division/street-cleaning/street-cleaning-map.cfm",
+      "data": [
+        {
+          "label": "City map service",
+          "url": "https://maps8.stlouis-mo.gov/arcgis/rest/services/STREETS/Street_Sweeping/MapServer/0",
+          "format": "ArcGIS map service (JSON)",
+          "tested": null
+        },
+        {
+          "label": "Map page, with a printable list",
+          "url": "https://www.stlouis-mo.gov/government/departments/street/street-division/street-cleaning/street-cleaning-map.cfm",
+          "format": "Web page and PDF",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed with the City",
+        "url": "https://stlouis-mo.gov/government/departments/planning/mapping-graphics/terms.cfm",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "The map service states no terms that we found. An older City page about its map pages asks for written permission before information is sold or redistributed. We do not know whether it covers this service. Ask the City before you republish the data."
+      },
+      "credit": {
+        "text": "Source: City of St. Louis, Street Division",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "not_stated",
+      "care_note": "The sign on the street always wins. A wrong date can cost someone a ticket, so tell people to read the sign. Some streets in an area have their own day.",
+      "personal_data": {
+        "level": "none",
+        "note": "Areas and times only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.stlouis-mo.gov/government/departments/street/street-division/street-cleaning/street-cleaning-map.cfm",
+          "https://stlouis-mo.gov/government/departments/planning/mapping-graphics/terms.cfm"
+        ],
+        "note": "The City's web pages were read as search excerpts. An earlier Access To project read the data address in December 2026."
+      }
+    },
+    {
+      "id": "stl-vacant-buildings",
+      "name": "Vacant buildings, City of St. Louis",
+      "summary": "Buildings that City inspectors have listed as vacant.",
+      "publisher": "City of St. Louis, Building Division",
+      "topics": [
+        "buildings",
+        "housing",
+        "safety"
+      ],
+      "coverage": {
+        "level": "city",
+        "places": [
+          "City of St. Louis, Missouri"
+        ]
+      },
+      "home_page": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=108",
+      "data": [
+        {
+          "label": "Short list",
+          "url": "https://www.stlcitypermits.com/API/VacantBuilding/GetVacantBuildingOverview",
+          "format": "JSON",
+          "note": "The City says it can take several minutes and asks people not to repeat the request.",
+          "tested": null
+        },
+        {
+          "label": "Full list",
+          "url": "https://www.stlcitypermits.com/API/VacantBuilding/GetAllVacantBuildings",
+          "format": "JSON",
+          "note": "Can take up to 5 minutes.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed with the City",
+        "url": "https://dynamic.stlouis-mo.gov/opendata/terms.cfm",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "This is in the City's open data list, but its page states no license. The City's open data terms say access is free and give no warranty. They do not say clearly if you may republish the data. Ask the City before you do."
+      },
+      "credit": {
+        "text": "Source: City of St. Louis, Building Division",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "live",
+      "care_note": "The list can be out of date, and someone may be living in a listed building. Do not send people to look at one. Do not publish a map of single buildings, because it can draw thieves, fires and harm.",
+      "personal_data": {
+        "level": "personal",
+        "note": "Records can hold addresses, violations and bills, and may name owners. Show counts by area only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=108",
+          "https://www.stlouis-mo.gov/data/datasets/distribution.cfm?id=162",
+          "https://dynamic.stlouis-mo.gov/opendata/terms.cfm"
+        ],
+        "note": "The City's web pages were read as search excerpts. An earlier Access To project read the data address in December 2026."
+      }
+    },
+    {
+      "id": "stl-wards",
+      "name": "Ward boundaries, City of St. Louis",
+      "summary": "The City's 14 wards, in use since the April 2023 election. Each ward elects one alderperson.",
+      "publisher": "City of St. Louis, Planning and Urban Design",
+      "topics": [
+        "boundaries",
+        "civics"
+      ],
+      "coverage": {
+        "level": "city",
+        "places": [
+          "City of St. Louis, Missouri"
+        ]
+      },
+      "home_page": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=131",
+      "data": [
+        {
+          "label": "City map service",
+          "url": "https://maps8.stlouis-mo.gov/arcgis/rest/services/WARDS/Wards_2020/MapServer/0",
+          "format": "ArcGIS map service (JSON)",
+          "tested": null
+        },
+        {
+          "label": "Dataset page, with a shapefile",
+          "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=131",
+          "format": "Web page with downloads",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed with the City",
+        "url": "https://dynamic.stlouis-mo.gov/opendata/terms.cfm",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "This is in the City's open data list, but its page states no license. The City's open data terms say access is free and give no warranty. They do not say clearly if you may republish the data. Ask the City before you do."
+      },
+      "credit": {
+        "text": "Source: City of St. Louis, Planning and Urban Design",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "occasional",
+      "care_note": "Older data still uses the 28 wards from before 2023, so check which set a file means. Wards and neighborhoods do not line up. For voting, send people to the Board of Election Commissioners.",
+      "personal_data": {
+        "level": "none",
+        "note": "Boundaries only. Look up a person's address in their own browser and do not save it."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=131",
+          "https://dynamic.stlouis-mo.gov/opendata/terms.cfm"
+        ],
+        "note": "The City's web pages were read as search excerpts. An earlier Access To project read the data address in December 2026."
+      }
+    },
+    {
+      "id": "stl-water-service-lines",
+      "name": "Lead and other water service lines, City of St. Louis",
+      "summary": "What the pipe from the water main to each building is made of, or \"unknown\" when the City has not checked it yet.",
+      "publisher": "City of St. Louis, Water Division",
+      "topics": [
+        "health",
+        "housing"
+      ],
+      "coverage": {
+        "level": "city",
+        "places": [
+          "City of St. Louis, Missouri"
+        ]
+      },
+      "home_page": "https://www.stlouis-mo.gov/government/departments/public-utilities/water/identify-lead-service-line.cfm",
+      "data": [
+        {
+          "label": "City map service",
+          "url": "https://services6.arcgis.com/HZXbCkpCSqbGd0vK/arcgis/rest/services/STLWD_LSLI__Read_Only_View/FeatureServer/0",
+          "format": "ArcGIS feature service (JSON, GeoJSON)",
+          "tested": null
+        },
+        {
+          "label": "City tool for one address",
+          "url": "https://www.stlwater.com/resources/get-the-lead-out/",
+          "format": "Web page",
+          "note": "The best link for a person who wants to check their own home.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed with the City",
+        "url": "https://stlouis-mo.gov/government/departments/planning/mapping-graphics/terms.cfm",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "The map service states no terms that we found. An older City page about its map pages asks for written permission before information is sold or redistributed. We do not know whether it covers this service. Ask the City before you republish the data."
+      },
+      "credit": {
+        "text": "Source: City of St. Louis, Water Division",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "not_stated",
+      "care_note": "\"Unknown\" does not mean lead, and it does not mean safe. The City is still checking its records. Send people to the City's own tool for one address, and to a doctor for questions about a child's health.",
+      "personal_data": {
+        "level": "personal",
+        "note": "Each row is one home or building. Do not make your own address lookup or show single homes. Show counts by area."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.stlouis-mo.gov/government/departments/public-utilities/water/identify-lead-service-line.cfm",
+          "https://www.stlouis-mo.gov/government/departments/public-utilities/water/lead-service-line.cfm",
+          "https://www.stlwater.com/resources/get-the-lead-out/",
+          "https://stlouis-mo.gov/government/departments/planning/mapping-graphics/terms.cfm"
+        ],
+        "note": "The City's web pages were read as search excerpts. An earlier Access To project read the data address in December 2026."
       }
     },
     {

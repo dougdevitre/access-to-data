@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema.json",
+  "id": "stl-snow-routes",
+  "name": "Snow routes, City of St. Louis",
+  "summary": "Main, secondary and hill streets that City crews plow during snowstorms.",
+  "publisher": "City of St. Louis, Street Division",
+  "topics": [
+    "transportation",
+    "weather"
+  ],
+  "coverage": {
+    "level": "city",
+    "places": [
+      "City of St. Louis, Missouri"
+    ]
+  },
+  "home_page": "https://www.stlouis-mo.gov/government/departments/street/street-division/snow-ice/snow-removal.cfm",
+  "data": [
+    {
+      "label": "City map service",
+      "url": "https://maps8.stlouis-mo.gov/arcgis/rest/services/STREETS/Snow_Routes/MapServer/0",
+      "format": "ArcGIS map service (JSON)",
+      "tested": null
+    },
+    {
+      "label": "Live map of snow crews",
+      "url": "https://www.stlouis-mo.gov/government/departments/street/street-division/snow-ice/snow-plow-map.cfm",
+      "format": "Web map",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Terms to be confirmed with the City",
+    "url": "https://stlouis-mo.gov/government/departments/planning/mapping-graphics/terms.cfm",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "The map service states no terms that we found. An older City page about its map pages asks for written permission before information is sold or redistributed. We do not know whether it covers this service. Ask the City before you republish the data."
+  },
+  "credit": {
+    "text": "Source: City of St. Louis, Street Division",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "occasional",
+  "care_note": "Being on a snow route does not mean a street is clear right now. Do not tell people a street is safe to drive. Link to the City's live map and to weather alerts.",
+  "personal_data": {
+    "level": "none",
+    "note": "Streets only."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://www.stlouis-mo.gov/government/departments/street/street-division/snow-ice/snow-removal.cfm",
+      "https://www.stlouis-mo.gov/government/departments/street/street-division/snow-ice/snow-plow-map.cfm",
+      "https://stlouis-mo.gov/government/departments/planning/mapping-graphics/terms.cfm"
+    ],
+    "note": "The City's web pages were read as search excerpts. An earlier Access To project read the data address in December 2026."
+  }
+}

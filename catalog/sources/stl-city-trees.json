@@ -1,0 +1,62 @@
+{
+  "$schema": "../schema.json",
+  "id": "stl-city-trees",
+  "name": "City trees, City of St. Louis",
+  "summary": "Trees and planting spots along streets, in medians and in parks, looked after by the City. Forest Park has its own list.",
+  "publisher": "City of St. Louis, Forestry Division",
+  "topics": [
+    "environment"
+  ],
+  "coverage": {
+    "level": "city",
+    "places": [
+      "City of St. Louis, Missouri"
+    ]
+  },
+  "home_page": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=121",
+  "data": [
+    {
+      "label": "City map service",
+      "url": "https://maps9.stlouis-mo.gov/arcgis/rest/services/FORESTRY/FORESTRY_TREES/MapServer/0",
+      "format": "ArcGIS map service (JSON)",
+      "note": "Layer 4 holds Forest Park's trees.",
+      "tested": null
+    },
+    {
+      "label": "Dataset page",
+      "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=121",
+      "format": "Web page with downloads",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Terms to be confirmed with the City",
+    "url": "https://dynamic.stlouis-mo.gov/opendata/terms.cfm",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "This is in the City's open data list, but its page states no license. The City's open data terms say access is free and give no warranty. They do not say clearly if you may republish the data. Ask the City before you do."
+  },
+  "credit": {
+    "text": "Source: City of St. Louis, Forestry Division",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "not_stated",
+  "care_note": "Trees in private yards are not on the list. Some rows are empty spots, stumps or dead trees, so filter by condition before you count. Report a dangerous tree to the City at 314-622-4800.",
+  "personal_data": {
+    "level": "none",
+    "note": "Trees only."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=121",
+      "https://dynamic.stlouis-mo.gov/opendata/terms.cfm"
+    ],
+    "note": "The dataset page was read as a stored copy from October 2026. An earlier Access To project read the data address in December 2026."
+  }
+}

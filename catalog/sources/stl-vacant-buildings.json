@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema.json",
+  "id": "stl-vacant-buildings",
+  "name": "Vacant buildings, City of St. Louis",
+  "summary": "Buildings that City inspectors have listed as vacant.",
+  "publisher": "City of St. Louis, Building Division",
+  "topics": [
+    "buildings",
+    "housing",
+    "safety"
+  ],
+  "coverage": {
+    "level": "city",
+    "places": [
+      "City of St. Louis, Missouri"
+    ]
+  },
+  "home_page": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=108",
+  "data": [
+    {
+      "label": "Short list",
+      "url": "https://www.stlcitypermits.com/API/VacantBuilding/GetVacantBuildingOverview",
+      "format": "JSON",
+      "note": "The City says it can take several minutes and asks people not to repeat the request.",
+      "tested": null
+    },
+    {
+      "label": "Full list",
+      "url": "https://www.stlcitypermits.com/API/VacantBuilding/GetAllVacantBuildings",
+      "format": "JSON",
+      "note": "Can take up to 5 minutes.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Terms to be confirmed with the City",
+    "url": "https://dynamic.stlouis-mo.gov/opendata/terms.cfm",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "This is in the City's open data list, but its page states no license. The City's open data terms say access is free and give no warranty. They do not say clearly if you may republish the data. Ask the City before you do."
+  },
+  "credit": {
+    "text": "Source: City of St. Louis, Building Division",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "live",
+  "care_note": "The list can be out of date, and someone may be living in a listed building. Do not send people to look at one. Do not publish a map of single buildings, because it can draw thieves, fires and harm.",
+  "personal_data": {
+    "level": "personal",
+    "note": "Records can hold addresses, violations and bills, and may name owners. Show counts by area only."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=108",
+      "https://www.stlouis-mo.gov/data/datasets/distribution.cfm?id=162",
+      "https://dynamic.stlouis-mo.gov/opendata/terms.cfm"
+    ],
+    "note": "The City's web pages were read as search excerpts. An earlier Access To project read the data address in December 2026."
+  }
+}

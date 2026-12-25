@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema.json",
+  "id": "stl-property-sales",
+  "name": "Property sales, City of St. Louis",
+  "summary": "Recorded sales of property, with date, price, kind of sale and neighborhood, one file for each year.",
+  "publisher": "City of St. Louis, Assessor's Office",
+  "topics": [
+    "housing",
+    "land"
+  ],
+  "coverage": {
+    "level": "city",
+    "places": [
+      "City of St. Louis, Missouri"
+    ]
+  },
+  "home_page": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=31",
+  "data": [
+    {
+      "label": "Sales in 2026",
+      "url": "https://static.stlouis-mo.gov/open-data/ASSESSOR/sales_history/public-sales-history-2026.csv",
+      "format": "CSV",
+      "note": "Change the year in the address for other years.",
+      "tested": null
+    },
+    {
+      "label": "Dataset page",
+      "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=31",
+      "format": "Web page",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Terms to be confirmed with the City",
+    "url": "https://dynamic.stlouis-mo.gov/opendata/terms.cfm",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "This is in the City's open data list, but its page states no license. The City's open data terms say access is free and give no warranty. They do not say clearly if you may republish the data. Ask the City before you do."
+  },
+  "credit": {
+    "text": "Source: City of St. Louis, Assessor's Office",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "not_stated",
+  "care_note": "Many rows are not normal sales. Some are gifts, family transfers or court sales, so filter by the kind of sale. Use a middle price for an area with enough sales. It is not an appraisal of anyone's home.",
+  "personal_data": {
+    "level": "places",
+    "note": "The files name no buyer or seller, but a parcel number leads to one home. Show area figures, not single sales."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=31",
+      "https://dynamic.stlouis-mo.gov/opendata/terms.cfm"
+    ],
+    "note": "The City's web pages were read as search excerpts. An earlier Access To project read the data address in December 2026."
+  }
+}
