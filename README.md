@@ -9,15 +9,26 @@ A list of open data that people can use to build helpful things, with plain note
 
 Part of the [Access To](https://github.com/dougdevitre/access-to) civic tech projects by Doug Devitre, Community Development Catalyst.
 
-> **Early days.** The list is growing in small batches. Project ideas are on the way.
+> **Early days.** The list is growing in small batches. The project ideas are new, and nobody has built them from start to finish yet.
+
+## Project ideas
+
+Not sure what to build? The [project ideas](ideas/README.md) each name their sources, the steps and how to protect people. Good ones to start with:
+
+- [Food near a bus stop](ideas/food-near-a-bus-stop.md)
+- [Family help finder](ideas/family-help-finder.md)
+- [Find a housing counselor](ideas/housing-counselor-finder.md)
+- [Weather and air banner for caregivers](ideas/weather-and-air-banner.md)
+- [Who represents this address](ideas/who-represents-this-address.md)
 
 ## The catalog
 
 <!-- BEGIN GENERATED: catalog (npm run build) -->
-**96 sources**
+**97 sources**
 
 | Source | Publisher | Covers | Access | Commercial use | Last checked |
 |---|---|---|---|---|---|
+| [Address and map point lookup (Census Geocoder)](catalog/sources/census-geocoder.json) | U.S. Census Bureau | United States | No key | Not confirmed | 2026-12-25 |
 | [AirNow air quality](catalog/sources/epa-airnow.json) | U.S. Environmental Protection Agency, AirNow | United States | Free key | With conditions | 2026-12-25 |
 | [Allen Coral Atlas](catalog/sources/allen-coral-atlas.json) | Allen Coral Atlas Partnership and Arizona State University | Worldwide | Free login | With conditions | 2026-12-25 |
 | [American Community Survey, 5-year estimates](catalog/sources/census-acs5.json) | U.S. Census Bureau | United States | Free key | With conditions | 2026-12-25 |
@@ -162,6 +173,6 @@ These are search tools and collections, not single datasets. Each dataset inside
 
 The code and the text of this catalog are under the [MIT license](LICENSE). **That license does not cover the datasets.** Each one keeps its publisher's own license. What we write about a license is our reading of it, not legal advice.
 
-## Suggest a source
+## Suggest a source or an idea
 
-See [CONTRIBUTING.md](CONTRIBUTING.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md) for sources and the [ideas page](ideas/README.md#add-an-idea) for ideas.

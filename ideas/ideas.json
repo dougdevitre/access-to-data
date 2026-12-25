@@ -1,0 +1,338 @@
+{
+  "$schema": "./schema.json",
+  "ideas": [
+    {
+      "number": 1,
+      "id": "food-near-a-bus-stop",
+      "title": "Food near a bus stop",
+      "summary": "Stores that accept SNAP and farmers markets, listed by how close they are to a bus or MetroLink stop.",
+      "fits": [
+        {
+          "name": "Access to Food",
+          "url": "https://github.com/dougdevitre/access-to-food"
+        }
+      ],
+      "size": "small",
+      "detail": "full",
+      "sources": [
+        "usda-snap-retailers",
+        "usda-farmers-markets",
+        "metro-stl-transit-feeds"
+      ],
+      "main_caution": "Lists can be out of date. Say \"call first\" and point to 2-1-1."
+    },
+    {
+      "number": 2,
+      "id": "family-help-finder",
+      "title": "Family help finder",
+      "summary": "WIC offices, Head Start programs and health centers near a place, on one page.",
+      "fits": [
+        {
+          "name": "Access to Services",
+          "url": "https://github.com/dougdevitre/access-to-services"
+        },
+        {
+          "name": "Access to Health",
+          "url": "https://github.com/dougdevitre/access-to-health"
+        }
+      ],
+      "size": "small",
+      "detail": "full",
+      "sources": [
+        "mo-wic-offices",
+        "ohs-head-start-locations",
+        "hrsa-health-centers"
+      ],
+      "main_caution": "Never tell a family that they do or do not qualify."
+    },
+    {
+      "number": 3,
+      "id": "housing-counselor-finder",
+      "title": "Find a housing counselor",
+      "summary": "HUD-approved agencies that help with rent, buying a home and missed payments, by place and language.",
+      "fits": [
+        {
+          "name": "Access to Housing",
+          "url": "https://github.com/dougdevitre/access-to-housing"
+        }
+      ],
+      "size": "small",
+      "detail": "full",
+      "sources": [
+        "hud-housing-counselors",
+        "hud-assisted-housing"
+      ],
+      "main_caution": "Housing with federal help is not a list of open apartments."
+    },
+    {
+      "number": 4,
+      "id": "jobs-by-bus",
+      "title": "Jobs you can reach by bus",
+      "summary": "How many jobs sit near the stops a person can reach without a car.",
+      "fits": [
+        {
+          "name": "Access to Jobs",
+          "url": "https://github.com/dougdevitre/access-to-jobs"
+        }
+      ],
+      "size": "large",
+      "detail": "short",
+      "sources": [
+        "census-lodes",
+        "metro-stl-transit-feeds"
+      ],
+      "main_caution": "Job counts are estimates about two years old, not openings."
+    },
+    {
+      "number": 5,
+      "id": "weather-and-air-banner",
+      "title": "Weather and air banner for caregivers",
+      "summary": "A small banner that shows active weather alerts and today's air quality for one place.",
+      "fits": [
+        {
+          "name": "Access for Seniors",
+          "url": "https://github.com/dougdevitre/access-for-seniors"
+        }
+      ],
+      "size": "small",
+      "detail": "full",
+      "sources": [
+        "nws-weather-api",
+        "epa-airnow"
+      ],
+      "main_caution": "It is not an emergency service. A failed check must never look like \"all clear\"."
+    },
+    {
+      "number": 6,
+      "id": "compare-care-facts",
+      "title": "Compare nursing homes and hospitals by public facts",
+      "summary": "Official facts about a few places, side by side, with a link to each source.",
+      "fits": [
+        {
+          "name": "Access for Seniors",
+          "url": "https://github.com/dougdevitre/access-for-seniors"
+        },
+        {
+          "name": "Access to Health",
+          "url": "https://github.com/dougdevitre/access-to-health"
+        }
+      ],
+      "size": "medium",
+      "detail": "short",
+      "sources": [
+        "cms-nursing-homes",
+        "cms-hospitals"
+      ],
+      "main_caution": "Show the facts. Do not make a score of your own."
+    },
+    {
+      "number": 7,
+      "id": "flood-facts",
+      "title": "Flood facts for a place",
+      "summary": "FEMA's flood zone, the nearest river gauge and past claims for the area, explained in plain words.",
+      "fits": [
+        {
+          "name": "Access to Housing",
+          "url": "https://github.com/dougdevitre/access-to-housing"
+        },
+        {
+          "name": "Access to Safety",
+          "url": "https://github.com/dougdevitre/access-to-safety"
+        }
+      ],
+      "size": "medium",
+      "detail": "short",
+      "sources": [
+        "fema-flood-zones",
+        "fema-flood-insurance-claims",
+        "usgs-river-readings",
+        "noaa-river-forecasts"
+      ],
+      "main_caution": "It is not a flood determination or a warning service."
+    },
+    {
+      "number": 8,
+      "id": "who-represents-this-address",
+      "title": "Who represents this address",
+      "summary": "The ward and the state and federal districts for a place, with links to the official pages.",
+      "fits": [
+        {
+          "name": "Access to Civics",
+          "url": "https://github.com/dougdevitre/access-to-civics"
+        }
+      ],
+      "size": "small",
+      "detail": "full",
+      "sources": [
+        "census-geocoder",
+        "mo-legislative-districts",
+        "stl-wards"
+      ],
+      "main_caution": "Look the address up without saving it. Do not use it for polling places."
+    },
+    {
+      "number": 9,
+      "id": "free-internet-places",
+      "title": "Free internet places",
+      "summary": "Parks with free Wi-Fi and public libraries near a place.",
+      "fits": [
+        {
+          "name": "Access to Jobs",
+          "url": "https://github.com/dougdevitre/access-to-jobs"
+        },
+        {
+          "name": "Access to Education",
+          "url": "https://github.com/dougdevitre/access-to-education"
+        }
+      ],
+      "size": "small",
+      "detail": "short",
+      "sources": [
+        "stl-park-wifi",
+        "imls-public-libraries",
+        "fcc-broadband-map"
+      ],
+      "main_caution": "Library hours are not in the data, and the Wi-Fi may be down."
+    },
+    {
+      "number": 10,
+      "id": "lead-pipe-explainer",
+      "title": "Lead pipe explainer",
+      "summary": "What \"lead\", \"not lead\" and \"unknown\" mean for a water line, with counts by neighborhood.",
+      "fits": [
+        {
+          "name": "Access to Health",
+          "url": "https://github.com/dougdevitre/access-to-health"
+        }
+      ],
+      "size": "medium",
+      "detail": "short",
+      "sources": [
+        "stl-water-service-lines",
+        "stl-neighborhoods"
+      ],
+      "main_caution": "Show area counts only. Send people to the City's own tool for one address."
+    },
+    {
+      "number": 11,
+      "id": "vacant-lots-to-useful-places",
+      "title": "Vacant lots to useful places",
+      "summary": "Land bank lots that are for sale, with the zoning and the nearest stop, for groups that want to start a garden or a small project.",
+      "fits": [
+        {
+          "name": "Block Crew",
+          "url": "https://github.com/dougdevitre/access-to-crew"
+        },
+        {
+          "name": "Access to Business",
+          "url": "https://github.com/dougdevitre/access-to-business"
+        }
+      ],
+      "size": "large",
+      "detail": "short",
+      "sources": [
+        "stl-land-bank",
+        "stl-vacant-buildings",
+        "stl-parcels",
+        "stl-neighborhoods",
+        "metro-stl-transit-feeds"
+      ],
+      "main_caution": "Never show owner names, and never map single vacant buildings."
+    },
+    {
+      "number": 12,
+      "id": "where-to-plant-trees",
+      "title": "Where to plant trees",
+      "summary": "Tree cover and City trees by area, to help a group choose where to look first.",
+      "fits": [
+        {
+          "name": "Access to Health",
+          "url": "https://github.com/dougdevitre/access-to-health"
+        },
+        {
+          "name": "Block Crew",
+          "url": "https://github.com/dougdevitre/access-to-crew"
+        }
+      ],
+      "size": "medium",
+      "detail": "short",
+      "sources": [
+        "stl-city-trees",
+        "epa-enviroatlas",
+        "meta-canopy-height"
+      ],
+      "main_caution": "Tree height and cover are computer estimates from older pictures. Go and look."
+    },
+    {
+      "number": 13,
+      "id": "schools-and-child-care-by-area",
+      "title": "Schools and child care by area",
+      "summary": "How many schools and child care programs are in each area, with links to the official search tools.",
+      "fits": [
+        {
+          "name": "Access to Education",
+          "url": "https://github.com/dougdevitre/access-to-education"
+        }
+      ],
+      "size": "medium",
+      "detail": "short",
+      "sources": [
+        "nces-public-schools",
+        "nces-private-schools",
+        "mo-child-care-providers",
+        "census-zip-code-areas"
+      ],
+      "main_caution": "Some child care is in private homes. Show counts by area, never those homes."
+    },
+    {
+      "number": 14,
+      "id": "open-a-business-here",
+      "title": "Opening a business here",
+      "summary": "Kinds of businesses, jobs and recent permits around a place someone is thinking about.",
+      "fits": [
+        {
+          "name": "Access to Business",
+          "url": "https://github.com/dougdevitre/access-to-business"
+        }
+      ],
+      "size": "medium",
+      "detail": "short",
+      "sources": [
+        "stl-occupancy-permits",
+        "census-lodes",
+        "overture-places",
+        "stl-neighborhoods"
+      ],
+      "main_caution": "A permit does not prove that a business is open."
+    },
+    {
+      "number": 15,
+      "id": "mangrove-and-coast-change",
+      "title": "Mangrove and coast change",
+      "summary": "Before-and-after maps of mangroves and water along a coast, such as Belize.",
+      "fits": [],
+      "size": "large",
+      "detail": "short",
+      "sources": [
+        "global-mangrove-watch",
+        "jrc-surface-water",
+        "gebco-seabed"
+      ],
+      "main_caution": "Never use it to steer a boat or to settle a property line."
+    },
+    {
+      "number": 16,
+      "id": "every-number-has-a-source",
+      "title": "Every number has a source",
+      "summary": "A small piece of a web page that shows who published a number, its date and its license.",
+      "fits": [],
+      "size": "small",
+      "detail": "short",
+      "sources": [
+        "fdic-bank-branches",
+        "imls-public-libraries"
+      ],
+      "main_caution": "A source line does not make a number right. Read the care note too."
+    }
+  ]
+}

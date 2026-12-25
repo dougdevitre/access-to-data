@@ -1,16 +1,18 @@
 // Turns the catalog into the files people read: the README table, exports/catalog.json and exports/catalog.csv.
 import type { Source } from './catalog.ts';
 
-const ACCESS: Record<Source['access']['kind'], string> = {
+export const ACCESS: Record<Source['access']['kind'], string> = {
   open: 'No key', free_key: 'Free key', free_login: 'Free login', on_request: 'By request', paid: 'Paid',
 };
-const USE: Record<Source['license']['commercial_use'], string> = {
+export const USE: Record<Source['license']['commercial_use'], string> = {
   yes: 'Yes', conditions: 'With conditions', no: 'No', unconfirmed: 'Not confirmed',
 };
-export const BEGIN = '<!-- BEGIN GENERATED: catalog (npm run build) -->';
-export const END = '<!-- END GENERATED: catalog -->';
+const beginMark = (block: string): string => `<!-- BEGIN GENERATED: ${block} (npm run build) -->`;
+const endMark = (block: string): string => `<!-- END GENERATED: ${block} -->`;
+export const BEGIN = beginMark('catalog');
+export const END = endMark('catalog');
 
-const cell = (text: string): string => text.replace(/\|/g, '\\|').replace(/\s+/g, ' ').trim();
+export const cell = (text: string): string => text.replace(/\|/g, '\\|').replace(/\s+/g, ' ').trim();
 
 export function readmeTable(sources: Source[]): string {
   const rows = [...sources].sort((a, b) => a.name.localeCompare(b.name, 'en')).map((s) =>
@@ -22,12 +24,15 @@ export function readmeTable(sources: Source[]): string {
   ].join('\n');
 }
 
-export function withTable(readme: string, sources: Source[]): string {
-  const start = readme.indexOf(BEGIN);
-  const end = readme.indexOf(END);
-  if (start < 0 || end < start) throw new Error('README.md has lost its catalog markers');
-  return `${readme.slice(0, start + BEGIN.length)}\n${readmeTable(sources)}\n${readme.slice(end)}`;
+/** Replaces the text between a page's two markers and leaves the rest alone. */
+export function between(page: string, block: string, text: string, file: string): string {
+  const start = page.indexOf(beginMark(block));
+  const end = page.indexOf(endMark(block));
+  if (start < 0 || end < start) throw new Error(`${file} has lost its ${block} markers`);
+  return `${page.slice(0, start + beginMark(block).length)}\n${text}\n${page.slice(end)}`;
 }
+
+export const withTable = (readme: string, sources: Source[]): string => between(readme, 'catalog', readmeTable(sources), 'README.md');
 
 export function catalogJson(sources: Source[]): string {
   const entries = sources.map(({ $schema: _schema, ...rest }) => rest);

@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema.json",
+  "id": "census-geocoder",
+  "name": "Address and map point lookup (Census Geocoder)",
+  "summary": "Turns a street address into a map point, and names the areas around it, such as the county, census tract and state legislative districts.",
+  "publisher": "U.S. Census Bureau",
+  "topics": [
+    "boundaries",
+    "civics"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
+  "home_page": "https://www.census.gov/programs-surveys/geography/technical-documentation/complete-technical-documentation/census-geocoder.html",
+  "data": [
+    {
+      "label": "Look up one address, with its areas",
+      "url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress",
+      "format": "JSON or JSONP",
+      "note": "Send address, benchmark, vintage and format. Public_AR_Current and Current_Current are the current choices.",
+      "tested": null
+    },
+    {
+      "label": "Look up a map point",
+      "url": "https://geocoding.geo.census.gov/geocoder/geographies/coordinates",
+      "format": "JSON or JSONP",
+      "note": "Send x (longitude), y (latitude), benchmark, vintage and format.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open",
+    "note": "The API page mentions no key. A web page cannot call it directly (no CORS). Use a small server of your own, or its JSONP option."
+  },
+  "license": {
+    "name": "Terms to be confirmed",
+    "url": "https://census.gov/about/policies/citation.html",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "The geocoder's own pages state no terms. The Census Bureau's citation page asks for credit and says nothing about permission."
+  },
+  "credit": {
+    "text": "Source: U.S. Census Bureau, Census Geocoder",
+    "required": false
+  },
+  "trust_level": "official_estimate",
+  "updates": "not_stated",
+  "care_note": "The map point is estimated along the street, so an address near a line can land on the wrong side. A match does not prove that the building exists. Some real addresses are not found. Send people to an official lookup before they rely on the answer.",
+  "personal_data": {
+    "level": "personal",
+    "note": "The address you send can be someone's home, and it goes to the Census Bureau. The pages we read do not say how long it is kept. Tell people before they look, and do not save or log it."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://geocoding.geo.census.gov/geocoder/Geocoding_Services_API.html",
+      "https://www.census.gov/programs-surveys/geography/technical-documentation/complete-technical-documentation/census-geocoder.html",
+      "https://census.gov/about/policies/citation.html"
+    ],
+    "note": "The first two pages were read as stored copies from October 2026."
+  }
+}
