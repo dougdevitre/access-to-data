@@ -9,6 +9,7 @@
   "scripts": {
     "build": "node scripts/build.ts",
     "check": "node scripts/check.ts",
+    "links": "node scripts/links.ts",
     "typecheck": "tsc --noEmit",
     "test": "node --test test/*.test.ts",
     "ci": "npm run typecheck && npm test && npm run check"

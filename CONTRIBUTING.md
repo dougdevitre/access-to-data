@@ -35,4 +35,8 @@ The rules are in [catalog/schema.json](catalog/schema.json). The ones people mis
 - **Write a real care note.** Say how someone could be misled by this data, or how someone could be hurt.
 - **Use plain words.** Short sentences. Explain a short name the first time.
 
+## Check the links
+
+`npm run links` opens every link in the list and prints a report. It takes a few minutes and changes nothing. It also runs by itself once a month.
+
 A person reviews every change before it is added.

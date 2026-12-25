@@ -161,6 +161,22 @@ These are search tools and collections, not single datasets. Each dataset inside
 | `compiled` | Put together from many sources by a company or group |
 | `community` | Added by volunteers or reported by the places themselves |
 
+## Use the list in your code
+
+| File | What it is |
+|---|---|
+| [exports/catalog.json](exports/catalog.json) | Every entry, with every field |
+| [exports/catalog.csv](exports/catalog.csv) | The same list for a spreadsheet, with the first data address of each source |
+| [exports/data.json](exports/data.json) | The list in the shape of DCAT-US 3.0, the format data.gov uses |
+
+**About data.json:** the standard asks for a contact email on every dataset. We do not have the publishers' emails and will not make one up, so that field is missing. Everything else follows the official schema, and our tests check it.
+
+## How we keep it current
+
+- Once a month, a [link check](.github/workflows/links.yml) opens every link. It puts broken links, moved pages and entries over 90 days old in one issue.
+- It skips the City's vacant building service, because the City asks people not to repeat that request.
+- A link that answers does not prove that the data or the license is unchanged. A person still has to read the page.
+
 ## We link to data. We do not store it
 
 - **Current:** the publisher's copy is the newest one.

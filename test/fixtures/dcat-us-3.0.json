@@ -1,0 +1,3299 @@
+{
+ "name": "DCAT-US 3.0 JSON Schema, for tests only",
+ "source": "https://github.com/GSA/dcat-us",
+ "commit": "4996591483b52f4ccc0cb72c42e4ec3fe59a4b06",
+ "date": "2026-10-07",
+ "license": "CC0 1.0 (a work of the U.S. government)",
+ "changes": "The 26 files are joined into one, without their descriptions, titles, examples and notes. The rules are unchanged.",
+ "schemas": [
+  {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "$id": "https://resources.data.gov/dcat-us/3.0.0/definitions/accessrestriction",
+   "type": "object",
+   "properties": {
+    "@id": {
+     "type": "string",
+     "format": "iri"
+    },
+    "@type": {
+     "type": "string",
+     "default": "AccessRestriction"
+    },
+    "restrictionNote": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "restrictionStatus": {
+     "$ref": "/dcat-us/3.0.0/definitions/concept"
+    },
+    "specificRestriction": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/concept"
+      }
+     ]
+    }
+   },
+   "required": [
+    "restrictionStatus"
+   ]
+  },
+  {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "$id": "https://resources.data.gov/dcat-us/3.0.0/definitions/activity",
+   "type": "object",
+   "properties": {
+    "@id": {
+     "type": "string",
+     "format": "iri"
+    },
+    "@type": {
+     "type": "string",
+     "default": "Activity"
+    },
+    "category": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/concept"
+     }
+    },
+    "label": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "label"
+   ]
+  },
+  {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "$id": "https://resources.data.gov/dcat-us/3.0.0/definitions/address",
+   "type": "object",
+   "properties": {
+    "@id": {
+     "type": "string",
+     "format": "iri"
+    },
+    "@type": {
+     "type": "string",
+     "default": "Address"
+    },
+    "country-name": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "locality": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "postal-code": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "region": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "street-address": {
+     "type": [
+      "null",
+      "string"
+     ]
+    }
+   },
+   "required": []
+  },
+  {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "$id": "https://resources.data.gov/dcat-us/3.0.0/definitions/agent",
+   "type": "object",
+   "properties": {
+    "@id": {
+     "type": "string",
+     "format": "iri"
+    },
+    "@type": {
+     "type": "string",
+     "default": "Agent"
+    },
+    "category": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/concept"
+     }
+    },
+    "name": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "name"
+   ]
+  },
+  {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "$id": "https://resources.data.gov/dcat-us/3.0.0/definitions/attribution",
+   "type": "object",
+   "properties": {
+    "@id": {
+     "type": "string",
+     "format": "iri"
+    },
+    "@type": {
+     "type": "string",
+     "default": "Attribution"
+    },
+    "hadRole": {
+     "type": "string"
+    },
+    "agent": {
+     "$ref": "/dcat-us/3.0.0/definitions/agent"
+    }
+   },
+   "required": [
+    "hadRole",
+    "agent"
+   ]
+  },
+  {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "$id": "https://resources.data.gov/dcat-us/3.0.0/definitions/cuirestriction",
+   "type": "object",
+   "properties": {
+    "@id": {
+     "type": "string",
+     "format": "iri"
+    },
+    "@type": {
+     "type": "string",
+     "default": "CUIRestriction"
+    },
+    "cuiBannerMarking": {
+     "type": "string"
+    },
+    "designationIndicator": {
+     "type": "string"
+    },
+    "requiredIndicatorPerAuthority": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "type": "string"
+     }
+    }
+   },
+   "required": [
+    "cuiBannerMarking",
+    "designationIndicator"
+   ]
+  },
+  {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "$id": "https://resources.data.gov/dcat-us/3.0.0/definitions/catalog",
+   "type": "object",
+   "properties": {
+    "@id": {
+     "type": "string",
+     "format": "iri"
+    },
+    "@type": {
+     "type": "string",
+     "default": "Catalog"
+    },
+    "catalog": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "#"
+     }
+    },
+    "contactPoint": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/kind"
+     }
+    },
+    "dataset": {
+     "type": "array",
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/dataset"
+     }
+    },
+    "datasetSeries": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/datasetseries"
+     }
+    },
+    "keyword": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "record": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/catalogrecord"
+     }
+    },
+    "service": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/dataservice"
+     }
+    },
+    "theme": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/concept"
+     }
+    },
+    "themeTaxonomy": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/conceptscheme"
+     }
+    },
+    "accessRights": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "conformsTo": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/standard"
+      }
+     ]
+    },
+    "creator": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/agent"
+     }
+    },
+    "description": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "hasPart": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "#"
+     }
+    },
+    "identifier": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/identifier"
+      }
+     ]
+    },
+    "otherIdentifier": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/identifier"
+     }
+    },
+    "issued": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "anyOf": [
+        {
+         "type": "string",
+         "format": "date-time"
+        },
+        {
+         "type": "string",
+         "format": "date"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}$"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}-[0-9]{2}$"
+        }
+       ]
+      }
+     ]
+    },
+    "language": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "maxLength": 2
+      },
+      {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "maxLength": 2
+       }
+      }
+     ]
+    },
+    "license": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "modified": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "anyOf": [
+        {
+         "type": "string",
+         "format": "date-time"
+        },
+        {
+         "type": "string",
+         "format": "date"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}$"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}-[0-9]{2}$"
+        }
+       ]
+      }
+     ]
+    },
+    "publisher": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/agent"
+      }
+     ]
+    },
+    "rights": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "type": "string"
+     }
+    },
+    "rightsHolder": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/organization"
+     }
+    },
+    "spatial": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/location"
+     }
+    },
+    "subject": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/concept"
+     }
+    },
+    "temporal": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/periodoftime"
+     }
+    },
+    "title": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "category": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/concept"
+     }
+    },
+    "homepage": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/document"
+      }
+     ]
+    },
+    "qualifiedAttribution": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/attribution"
+     }
+    }
+   },
+   "required": [
+    "dataset"
+   ]
+  },
+  {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "$id": "https://resources.data.gov/dcat-us/3.0.0/definitions/catalogrecord",
+   "type": "object",
+   "properties": {
+    "@id": {
+     "type": "string",
+     "format": "iri"
+    },
+    "@type": {
+     "type": "string",
+     "default": "CatalogRecord"
+    },
+    "status": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/concept"
+      }
+     ]
+    },
+    "conformsTo": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/standard"
+      }
+     ]
+    },
+    "description": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "type": "string"
+     }
+    },
+    "issued": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "anyOf": [
+       {
+        "type": "string",
+        "format": "date-time"
+       },
+       {
+        "type": "string",
+        "format": "date"
+       },
+       {
+        "type": "string",
+        "pattern": "^[0-9]{4}$"
+       },
+       {
+        "type": "string",
+        "pattern": "^[0-9]{4}-[0-9]{2}$"
+       }
+      ]
+     }
+    },
+    "language": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "maxLength": 2
+      },
+      {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "maxLength": 2
+       }
+      }
+     ]
+    },
+    "modified": {
+     "anyOf": [
+      {
+       "type": "string",
+       "format": "date-time"
+      },
+      {
+       "type": "string",
+       "format": "date"
+      },
+      {
+       "type": "string",
+       "pattern": "^[0-9]{4}$"
+      },
+      {
+       "type": "string",
+       "pattern": "^[0-9]{4}-[0-9]{2}$"
+      }
+     ]
+    },
+    "source": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "title": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "primaryTopic": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "modified",
+    "primaryTopic"
+   ]
+  },
+  {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "$id": "https://resources.data.gov/dcat-us/3.0.0/definitions/checksum",
+   "type": "object",
+   "properties": {
+    "@id": {
+     "type": "string",
+     "format": "iri"
+    },
+    "@type": {
+     "type": "string",
+     "default": "Checksum"
+    },
+    "algorithm": {
+     "type": "string"
+    },
+    "checksumValue": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "algorithm",
+    "checksumValue"
+   ]
+  },
+  {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "$id": "https://resources.data.gov/dcat-us/3.0.0/definitions/concept",
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "object",
+     "properties": {
+      "@id": {
+       "type": "string",
+       "format": "iri"
+      },
+      "@type": {
+       "type": "string",
+       "default": "Concept"
+      },
+      "altLabel": {
+       "type": [
+        "null",
+        "string"
+       ]
+      },
+      "definition": {
+       "type": [
+        "null",
+        "string"
+       ]
+      },
+      "inScheme": {
+       "$ref": "/dcat-us/3.0.0/definitions/conceptscheme"
+      },
+      "notation": {
+       "anyOf": [
+        {
+         "type": "null"
+        },
+        {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       ]
+      },
+      "prefLabel": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "prefLabel"
+     ]
+    }
+   ]
+  },
+  {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "$id": "https://resources.data.gov/dcat-us/3.0.0/definitions/conceptscheme",
+   "type": "object",
+   "properties": {
+    "@id": {
+     "type": "string",
+     "format": "iri"
+    },
+    "@type": {
+     "type": "string",
+     "default": "ConceptScheme"
+    },
+    "version": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "created": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "anyOf": [
+        {
+         "type": "string",
+         "format": "date-time"
+        },
+        {
+         "type": "string",
+         "format": "date"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}$"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}-[0-9]{2}$"
+        }
+       ]
+      }
+     ]
+    },
+    "description": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "issued": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "anyOf": [
+        {
+         "type": "string",
+         "format": "date-time"
+        },
+        {
+         "type": "string",
+         "format": "date"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}$"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}-[0-9]{2}$"
+        }
+       ]
+      }
+     ]
+    },
+    "modified": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "anyOf": [
+        {
+         "type": "string",
+         "format": "date-time"
+        },
+        {
+         "type": "string",
+         "format": "date"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}$"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}-[0-9]{2}$"
+        }
+       ]
+      }
+     ]
+    },
+    "title": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "title"
+   ]
+  },
+  {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "$id": "https://resources.data.gov/dcat-us/3.0.0/definitions/dataservice",
+   "type": "object",
+   "properties": {
+    "@id": {
+     "type": "string",
+     "format": "iri"
+    },
+    "@type": {
+     "type": "string",
+     "default": "DataService"
+    },
+    "contactPoint": {
+     "type": "array",
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/kind"
+     }
+    },
+    "endpointDescription": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "type": "string"
+     }
+    },
+    "endpointURL": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "format": "iri"
+     }
+    },
+    "keyword": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "servesDataset": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/dataset"
+     }
+    },
+    "spatialResolutionInMeters": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "temporalResolution": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "theme": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/concept"
+     }
+    },
+    "accessRights": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "conformsTo": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/standard"
+     }
+    },
+    "created": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "anyOf": [
+        {
+         "type": "string",
+         "format": "date-time"
+        },
+        {
+         "type": "string",
+         "format": "date"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}$"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}-[0-9]{2}$"
+        }
+       ]
+      }
+     ]
+    },
+    "creator": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/agent"
+     }
+    },
+    "description": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "identifier": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/identifier"
+      }
+     ]
+    },
+    "otherIdentifier": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/identifier"
+     }
+    },
+    "language": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "maxLength": 2
+      },
+      {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "maxLength": 2
+       }
+      }
+     ]
+    },
+    "license": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "modified": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "anyOf": [
+        {
+         "type": "string",
+         "format": "date-time"
+        },
+        {
+         "type": "string",
+         "format": "date"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}$"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}-[0-9]{2}$"
+        }
+       ]
+      }
+     ]
+    },
+    "inventoried": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "anyOf": [
+        {
+         "type": "string",
+         "format": "date-time"
+        },
+        {
+         "type": "string",
+         "format": "date"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}$"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}-[0-9]{2}$"
+        }
+       ]
+      }
+     ]
+    },
+    "publisher": {
+     "$ref": "/dcat-us/3.0.0/definitions/agent"
+    },
+    "accessRestriction": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/accessrestriction"
+     }
+    },
+    "cuiRestriction": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/cuirestriction"
+      }
+     ]
+    },
+    "useRestriction": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/userestriction"
+     }
+    },
+    "rights": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "type": "string"
+     }
+    },
+    "rightsHolder": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/organization"
+     }
+    },
+    "spatial": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/location"
+     }
+    },
+    "temporal": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/periodoftime"
+     }
+    },
+    "title": {
+     "type": "string"
+    },
+    "category": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/concept"
+     }
+    },
+    "hasQualityMeasurement": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/qualitymeasurement"
+     }
+    },
+    "qualifiedAttribution": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/attribution"
+     }
+    },
+    "wasUsedBy": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/activity"
+     }
+    }
+   },
+   "required": [
+    "contactPoint",
+    "endpointURL",
+    "publisher",
+    "title"
+   ]
+  },
+  {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "$id": "https://resources.data.gov/dcat-us/3.0.0/definitions/dataset",
+   "type": "object",
+   "properties": {
+    "@id": {
+     "type": "string",
+     "format": "iri"
+    },
+    "@type": {
+     "type": "string",
+     "default": "Dataset"
+    },
+    "otherIdentifier": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/identifier"
+     }
+    },
+    "sample": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/distribution"
+     }
+    },
+    "status": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/concept"
+      }
+     ]
+    },
+    "supportedSchema": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/dataset"
+      }
+     ]
+    },
+    "versionNotes": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "contactPoint": {
+     "anyOf": [
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/kind"
+      },
+      {
+       "type": "array",
+       "items": {
+        "$ref": "/dcat-us/3.0.0/definitions/kind"
+       }
+      }
+     ]
+    },
+    "distribution": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/distribution"
+     }
+    },
+    "first": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/dataset"
+      }
+     ]
+    },
+    "hasCurrentVersion": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/dataset"
+      }
+     ]
+    },
+    "hasVersion": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/dataset"
+     }
+    },
+    "keyword": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "landingPage": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/document"
+      }
+     ]
+    },
+    "previousVersion": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/dataset"
+      }
+     ]
+    },
+    "qualifiedRelation": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/relationship"
+     }
+    },
+    "spatialResolutionInMeters": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "temporalResolution": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "theme": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/concept"
+     }
+    },
+    "version": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "describedBy": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/distribution"
+      }
+     ]
+    },
+    "liabilityStatement": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "metadataDistribution": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/distribution"
+     }
+    },
+    "purpose": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "accessRights": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "accrualPeriodicity": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "enum": [
+        "continual",
+        "daily",
+        "weekly",
+        "fortnightly",
+        "monthly",
+        "quarterly",
+        "biannually",
+        "annually",
+        "asNeeded",
+        "irregular",
+        "notPlanned",
+        "unknown"
+       ]
+      },
+      {
+       "type": "string",
+       "pattern": "^R/P.+$"
+      },
+      {
+       "type": "string",
+       "enum": [
+        "continuous",
+        "daily",
+        "weekly",
+        "biweekly",
+        "monthly",
+        "quarterly",
+        "semiannual",
+        "annual",
+        "irregular",
+        "triennial",
+        "biennial",
+        "threeTimesAYear",
+        "bimonthly",
+        "semimonthly",
+        "threeTimesAMonth",
+        "semiweekly",
+        "threeTimesAWeek"
+       ]
+      }
+     ]
+    },
+    "conformsTo": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/standard"
+     }
+    },
+    "contributor": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/agent"
+     }
+    },
+    "created": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "anyOf": [
+        {
+         "type": "string",
+         "format": "date-time"
+        },
+        {
+         "type": "string",
+         "format": "date"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}$"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}-[0-9]{2}$"
+        }
+       ]
+      }
+     ]
+    },
+    "creator": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/agent"
+      }
+     ]
+    },
+    "description": {
+     "type": "string"
+    },
+    "hasPart": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/dataset"
+     }
+    },
+    "identifier": {
+     "$ref": "/dcat-us/3.0.0/definitions/identifier"
+    },
+    "isReferencedBy": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "type": "string",
+      "format": "iri"
+     }
+    },
+    "issued": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "anyOf": [
+        {
+         "type": "string",
+         "format": "date-time"
+        },
+        {
+         "type": "string",
+         "format": "date"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}$"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}-[0-9]{2}$"
+        }
+       ]
+      }
+     ]
+    },
+    "inventoried": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "anyOf": [
+        {
+         "type": "string",
+         "format": "date-time"
+        },
+        {
+         "type": "string",
+         "format": "date"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}$"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}-[0-9]{2}$"
+        }
+       ]
+      }
+     ]
+    },
+    "language": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "maxLength": 2
+      },
+      {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "maxLength": 2
+       }
+      }
+     ]
+    },
+    "modified": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "anyOf": [
+        {
+         "type": "string",
+         "format": "date-time"
+        },
+        {
+         "type": "string",
+         "format": "date"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}$"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}-[0-9]{2}$"
+        }
+       ]
+      }
+     ]
+    },
+    "provenance": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "type": "string"
+     }
+    },
+    "publisher": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/organization"
+      }
+     ]
+    },
+    "relation": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "type": "string",
+      "format": "iri"
+     }
+    },
+    "replaces": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/dataset"
+     }
+    },
+    "license": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "accessRestriction": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/accessrestriction"
+     }
+    },
+    "cuiRestriction": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/cuirestriction"
+      }
+     ]
+    },
+    "useRestriction": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/userestriction"
+     }
+    },
+    "rights": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "type": "string"
+     }
+    },
+    "rightsHolder": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/organization"
+     }
+    },
+    "source": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/dataset"
+     }
+    },
+    "spatial": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/location"
+      },
+      {
+       "type": "array",
+       "items": {
+        "$ref": "/dcat-us/3.0.0/definitions/location"
+       }
+      }
+     ]
+    },
+    "subject": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/concept"
+     }
+    },
+    "temporal": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/periodoftime"
+     }
+    },
+    "title": {
+     "type": "string"
+    },
+    "category": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/concept"
+     }
+    },
+    "hasQualityMeasurement": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/qualitymeasurement"
+     }
+    },
+    "page": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/document"
+     }
+    },
+    "qualifiedAttribution": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/attribution"
+     }
+    },
+    "wasAttributedTo": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/agent"
+     }
+    },
+    "wasGeneratedBy": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/activity"
+     }
+    },
+    "wasUsedBy": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/activity"
+     }
+    },
+    "image": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "format": "iri"
+      }
+     ]
+    },
+    "scopeNote": {
+     "type": [
+      "null",
+      "string"
+     ]
+    }
+   },
+   "required": [
+    "description",
+    "title",
+    "contactPoint",
+    "identifier"
+   ]
+  },
+  {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "$id": "https://resources.data.gov/dcat-us/3.0.0/definitions/datasetseries",
+   "type": "object",
+   "properties": {
+    "@id": {
+     "type": "string",
+     "format": "iri"
+    },
+    "@type": {
+     "type": "string",
+     "default": "DatasetSeries"
+    },
+    "contactPoint": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/kind"
+     }
+    },
+    "first": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/dataset"
+      }
+     ]
+    },
+    "last": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/dataset"
+      }
+     ]
+    },
+    "seriesMember": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/dataset"
+     }
+    },
+    "accrualPeriodicity": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "enum": [
+        "continual",
+        "daily",
+        "weekly",
+        "fortnightly",
+        "monthly",
+        "quarterly",
+        "biannually",
+        "annually",
+        "asNeeded",
+        "irregular",
+        "notPlanned",
+        "unknown"
+       ]
+      },
+      {
+       "type": "string",
+       "pattern": "^R/P.+$"
+      },
+      {
+       "type": "string",
+       "enum": [
+        "continuous",
+        "daily",
+        "weekly",
+        "biweekly",
+        "monthly",
+        "quarterly",
+        "semiannual",
+        "annual",
+        "irregular",
+        "triennial",
+        "biennial",
+        "threeTimesAYear",
+        "bimonthly",
+        "semimonthly",
+        "threeTimesAMonth",
+        "semiweekly",
+        "threeTimesAWeek"
+       ]
+      }
+     ]
+    },
+    "description": {
+     "type": "string"
+    },
+    "issued": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "anyOf": [
+        {
+         "type": "string",
+         "format": "date-time"
+        },
+        {
+         "type": "string",
+         "format": "date"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}$"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}-[0-9]{2}$"
+        }
+       ]
+      }
+     ]
+    },
+    "modified": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "anyOf": [
+        {
+         "type": "string",
+         "format": "date-time"
+        },
+        {
+         "type": "string",
+         "format": "date"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}$"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}-[0-9]{2}$"
+        }
+       ]
+      }
+     ]
+    },
+    "publisher": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/agent"
+      }
+     ]
+    },
+    "spatial": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/location"
+     }
+    },
+    "temporal": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/periodoftime"
+     }
+    },
+    "title": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "description",
+    "title"
+   ]
+  },
+  {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "$id": "https://resources.data.gov/dcat-us/3.0.0/definitions/distribution",
+   "type": "object",
+   "properties": {
+    "@id": {
+     "type": "string",
+     "format": "iri"
+    },
+    "@type": {
+     "type": "string",
+     "default": "Distribution"
+    },
+    "representationTechnique": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/concept"
+      }
+     ]
+    },
+    "status": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/concept"
+      }
+     ]
+    },
+    "characterEncoding": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     ]
+    },
+    "accessService": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/dataservice"
+     }
+    },
+    "accessURL": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "format": "iri"
+      }
+     ]
+    },
+    "byteSize": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "compressFormat": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "downloadURL": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "format": "iri"
+      }
+     ]
+    },
+    "mediaType": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "packageFormat": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "spatialResolutionInMeters": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "temporalResolution": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "availability": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/concept"
+      }
+     ]
+    },
+    "accessRestriction": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/accessrestriction"
+     }
+    },
+    "cuiRestriction": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/cuirestriction"
+      }
+     ]
+    },
+    "describedBy": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/distribution"
+      }
+     ]
+    },
+    "useRestriction": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/userestriction"
+     }
+    },
+    "accessRights": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "conformsTo": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/standard"
+     }
+    },
+    "description": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "format": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "identifier": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/identifier"
+      }
+     ]
+    },
+    "otherIdentifier": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/identifier"
+     }
+    },
+    "issued": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "anyOf": [
+        {
+         "type": "string",
+         "format": "date-time"
+        },
+        {
+         "type": "string",
+         "format": "date"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}$"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}-[0-9]{2}$"
+        }
+       ]
+      }
+     ]
+    },
+    "inventoried": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "anyOf": [
+        {
+         "type": "string",
+         "format": "date-time"
+        },
+        {
+         "type": "string",
+         "format": "date"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}$"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}-[0-9]{2}$"
+        }
+       ]
+      }
+     ]
+    },
+    "language": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "maxLength": 2
+      },
+      {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "maxLength": 2
+       }
+      }
+     ]
+    },
+    "license": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      }
+     ]
+    },
+    "modified": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "anyOf": [
+        {
+         "type": "string",
+         "format": "date-time"
+        },
+        {
+         "type": "string",
+         "format": "date"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}$"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}-[0-9]{2}$"
+        }
+       ]
+      }
+     ]
+    },
+    "rights": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "type": "string"
+     }
+    },
+    "title": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "hasQualityMeasurement": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/qualitymeasurement"
+     }
+    },
+    "page": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/document"
+     }
+    },
+    "image": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "format": "iri"
+      }
+     ]
+    },
+    "checksum": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/checksum"
+      }
+     ]
+    }
+   },
+   "required": []
+  },
+  {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "$id": "https://resources.data.gov/dcat-us/3.0.0/definitions/document",
+   "type": "object",
+   "properties": {
+    "@id": {
+     "type": "string",
+     "format": "iri"
+    },
+    "@type": {
+     "type": "string",
+     "default": "Document"
+    },
+    "accessURL": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "format": "iri"
+      }
+     ]
+    },
+    "downloadURL": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string",
+       "format": "iri"
+      }
+     ]
+    },
+    "creator": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/kind"
+     }
+    },
+    "mediaType": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "abstract": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "bibliographicCitation": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "conformsTo": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/standard"
+     }
+    },
+    "corporateCreator": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/organization"
+     }
+    },
+    "description": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "identifier": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/identifier"
+      }
+     ]
+    },
+    "otherIdentifier": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/identifier"
+     }
+    },
+    "issued": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "anyOf": [
+        {
+         "type": "string",
+         "format": "date-time"
+        },
+        {
+         "type": "string",
+         "format": "date"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}$"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}-[0-9]{2}$"
+        }
+       ]
+      }
+     ]
+    },
+    "publisher": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/organization"
+     }
+    },
+    "title": {
+     "type": "string"
+    },
+    "category": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/concept"
+     }
+    }
+   },
+   "required": [
+    "title"
+   ]
+  },
+  {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "$id": "https://resources.data.gov/dcat-us/3.0.0/definitions/identifier",
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "object",
+     "properties": {
+      "@id": {
+       "type": "string",
+       "format": "iri"
+      },
+      "@type": {
+       "type": "string",
+       "default": "Identifier"
+      },
+      "schemaAgency": {
+       "type": [
+        "null",
+        "string"
+       ]
+      },
+      "creator": {
+       "anyOf": [
+        {
+         "type": "null"
+        },
+        {
+         "$ref": "/dcat-us/3.0.0/definitions/organization"
+        }
+       ]
+      },
+      "issued": {
+       "anyOf": [
+        {
+         "type": "null"
+        },
+        {
+         "anyOf": [
+          {
+           "type": "string",
+           "format": "date-time"
+          },
+          {
+           "type": "string",
+           "format": "date"
+          },
+          {
+           "type": "string",
+           "pattern": "^[0-9]{4}$"
+          },
+          {
+           "type": "string",
+           "pattern": "^[0-9]{4}-[0-9]{2}$"
+          }
+         ]
+        }
+       ]
+      },
+      "version": {
+       "type": [
+        "null",
+        "string"
+       ]
+      },
+      "notation": {
+       "type": [
+        "null",
+        "string"
+       ]
+      }
+     },
+     "required": []
+    }
+   ]
+  },
+  {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "$id": "https://resources.data.gov/dcat-us/3.0.0/definitions/kind",
+   "type": "object",
+   "properties": {
+    "@id": {
+     "type": "string",
+     "format": "iri"
+    },
+    "@type": {
+     "type": "string",
+     "default": "Kind"
+    },
+    "address": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/address"
+     }
+    },
+    "hasEmail": {
+     "pattern": "^mailto:[\\w\\_\\~\\!\\$\\&\\'\\(\\)\\*\\+\\,\\;\\=\\:.-]+@[\\w.-]+\\.[\\w.-]+?$",
+     "type": "string"
+    },
+    "family-name": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "fn": {
+     "type": "string"
+    },
+    "given-name": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "organization-name": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "tel": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "title": {
+     "type": [
+      "null",
+      "string"
+     ]
+    }
+   },
+   "required": [
+    "hasEmail",
+    "fn"
+   ]
+  },
+  {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "$id": "https://resources.data.gov/dcat-us/3.0.0/definitions/location",
+   "type": "object",
+   "properties": {
+    "@id": {
+     "type": "string",
+     "format": "iri"
+    },
+    "@type": {
+     "type": "string",
+     "default": "Location"
+    },
+    "bbox": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      },
+      {
+       "type": "object",
+       "properties": {
+        "coordinates": {
+         "type": "array"
+        },
+        "type": {
+         "type": "string",
+         "const": "Polygon"
+        }
+       },
+       "required": [
+        "type",
+        "coordinates"
+       ]
+      }
+     ]
+    },
+    "centroid": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      },
+      {
+       "type": "object",
+       "properties": {
+        "coordinates": {
+         "type": "array",
+         "items": {
+          "type": "number"
+         },
+         "minItems": 2,
+         "maxItems": 2
+        },
+        "type": {
+         "type": "string",
+         "const": "Point"
+        }
+       },
+       "required": [
+        "type",
+        "coordinates"
+       ]
+      }
+     ]
+    },
+    "identifier": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/identifier"
+      }
+     ]
+    },
+    "otherIdentifier": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/identifier"
+     }
+    },
+    "geometry": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "string"
+      },
+      {
+       "type": "object",
+       "required": [
+        "type",
+        "coordinates"
+       ]
+      }
+     ]
+    },
+    "inScheme": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/conceptscheme"
+      }
+     ]
+    },
+    "altLabel": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "prefLabel": {
+     "type": [
+      "null",
+      "string"
+     ]
+    }
+   },
+   "required": []
+  },
+  {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "$id": "https://resources.data.gov/dcat-us/3.0.0/definitions/metric",
+   "type": "object",
+   "properties": {
+    "@id": {
+     "type": "string",
+     "format": "iri"
+    },
+    "@type": {
+     "type": "string",
+     "default": "Metric"
+    },
+    "expectedDataType": {
+     "type": "string"
+    },
+    "inDimension": {
+     "type": "string"
+    },
+    "definition": {
+     "type": [
+      "null",
+      "string"
+     ]
+    }
+   },
+   "required": [
+    "expectedDataType",
+    "inDimension"
+   ]
+  },
+  {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "$id": "https://resources.data.gov/dcat-us/3.0.0/definitions/organization",
+   "type": "object",
+   "properties": {
+    "@id": {
+     "type": "string",
+     "format": "iri"
+    },
+    "@type": {
+     "type": "string",
+     "default": "Organization"
+    },
+    "name": {
+     "type": "string"
+    },
+    "subOrganizationOf": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "#"
+     }
+    },
+    "altLabel": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "notation": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "type": "string"
+     }
+    },
+    "prefLabel": {
+     "type": [
+      "null",
+      "string"
+     ]
+    }
+   },
+   "required": [
+    "name"
+   ]
+  },
+  {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "$id": "https://resources.data.gov/dcat-us/3.0.0/definitions/periodoftime",
+   "type": "object",
+   "properties": {
+    "@id": {
+     "type": "string",
+     "format": "iri"
+    },
+    "@type": {
+     "type": "string",
+     "default": "PeriodOfTime"
+    },
+    "endDate": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "anyOf": [
+        {
+         "type": "string",
+         "format": "date-time"
+        },
+        {
+         "type": "string",
+         "format": "date"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}$"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}-[0-9]{2}$"
+        }
+       ]
+      }
+     ]
+    },
+    "startDate": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "anyOf": [
+        {
+         "type": "string",
+         "format": "date-time"
+        },
+        {
+         "type": "string",
+         "format": "date"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}$"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}-[0-9]{2}$"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "anyOf": [
+    {
+     "required": [
+      "startDate"
+     ]
+    },
+    {
+     "required": [
+      "endDate"
+     ]
+    }
+   ]
+  },
+  {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "$id": "https://resources.data.gov/dcat-us/3.0.0/definitions/qualitymeasurement",
+   "type": "object",
+   "properties": {
+    "@id": {
+     "type": "string",
+     "format": "iri"
+    },
+    "@type": {
+     "type": "string",
+     "default": "QualityMeasurement"
+    },
+    "isMeasurementOf": {
+     "$ref": "/dcat-us/3.0.0/definitions/metric"
+    },
+    "value": {
+     "type": "string"
+    },
+    "unitMeasure": {
+     "type": [
+      "null",
+      "string"
+     ]
+    }
+   },
+   "required": [
+    "isMeasurementOf",
+    "value"
+   ]
+  },
+  {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "$id": "https://resources.data.gov/dcat-us/3.0.0/definitions/relationship",
+   "type": "object",
+   "properties": {
+    "@id": {
+     "type": "string",
+     "format": "iri"
+    },
+    "@type": {
+     "type": "string",
+     "default": "Relationship"
+    },
+    "hadRole": {
+     "type": "string"
+    },
+    "relation": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "hadRole",
+    "relation"
+   ]
+  },
+  {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "$id": "https://resources.data.gov/dcat-us/3.0.0/definitions/standard",
+   "type": "object",
+   "properties": {
+    "@id": {
+     "type": "string",
+     "format": "iri"
+    },
+    "@type": {
+     "type": "string",
+     "default": "Standard"
+    },
+    "created": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "anyOf": [
+        {
+         "type": "string",
+         "format": "date-time"
+        },
+        {
+         "type": "string",
+         "format": "date"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}$"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}-[0-9]{2}$"
+        }
+       ]
+      }
+     ]
+    },
+    "description": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "identifier": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/identifier"
+      }
+     ]
+    },
+    "otherIdentifier": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/identifier"
+     }
+    },
+    "issued": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "anyOf": [
+        {
+         "type": "string",
+         "format": "date-time"
+        },
+        {
+         "type": "string",
+         "format": "date"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}$"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}-[0-9]{2}$"
+        }
+       ]
+      }
+     ]
+    },
+    "modified": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "anyOf": [
+        {
+         "type": "string",
+         "format": "date-time"
+        },
+        {
+         "type": "string",
+         "format": "date"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}$"
+        },
+        {
+         "type": "string",
+         "pattern": "^[0-9]{4}-[0-9]{2}$"
+        }
+       ]
+      }
+     ]
+    },
+    "title": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "category": {
+     "type": [
+      "null",
+      "array"
+     ],
+     "items": {
+      "$ref": "/dcat-us/3.0.0/definitions/concept"
+     }
+    },
+    "inScheme": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/conceptscheme"
+      }
+     ]
+    }
+   },
+   "required": []
+  },
+  {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "$id": "https://resources.data.gov/dcat-us/3.0.0/definitions/userestriction",
+   "type": "object",
+   "properties": {
+    "@id": {
+     "type": "string",
+     "format": "iri"
+    },
+    "@type": {
+     "type": "string",
+     "default": "UseRestriction"
+    },
+    "restrictionNote": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "restrictionStatus": {
+     "$ref": "/dcat-us/3.0.0/definitions/concept"
+    },
+    "specificRestriction": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "/dcat-us/3.0.0/definitions/concept"
+      }
+     ]
+    }
+   },
+   "required": [
+    "restrictionStatus"
+   ]
+  }
+ ]
+}
