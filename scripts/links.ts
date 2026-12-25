@@ -49,10 +49,16 @@ export function joined(targets: Target[]): Target[] {
   return [...byUrl.values()];
 }
 
+/** Some sites answer 200 from a "we are down" page, which is neither a good answer nor a move. */
+const DOWN_PAGE = /(unavailab|maintenance|outage)/i;
+
 const host = (url: string): string => new URL(url).hostname.replace(/^www\./, '');
 
 export function judge(status: number, target: Target, finalUrl: string): Pick<Result, 'outcome' | 'detail'> {
   if (status >= 200 && status < 300) {
+    if (finalUrl && DOWN_PAGE.test(new URL(finalUrl).pathname) && !DOWN_PAGE.test(new URL(target.url).pathname)) {
+      return { outcome: 'broken', detail: 'sent us to a "not available right now" page' };
+    }
     return target.kind === 'page' && finalUrl && host(finalUrl) !== host(target.url)
       ? { outcome: 'moved', detail: `now opens ${finalUrl}` }
       : { outcome: 'ok', detail: `answered ${status}` };

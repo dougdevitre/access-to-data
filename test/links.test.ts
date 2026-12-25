@@ -52,6 +52,9 @@ describe('what an answer means', () => {
     assert.equal(judge(200, page, 'https://other.example.com/').outcome, 'moved');
     assert.equal(judge(200, page, 'https://www.example.org/b').outcome, 'ok');
   });
+  test('a site that sends us to a "not available" page is down, not moved', () => {
+    assert.match(judge(200, page, 'https://other.example.com/temporary-unavailability-services_en').detail, /not available right now/);
+  });
   test('a map service that answers 200 with an error inside is broken', () => {
     assert.equal(judgeService('{"layers":[]}').outcome, 'ok');
     assert.equal(judgeService('{"error":{"code":500}}').outcome, 'broken');
