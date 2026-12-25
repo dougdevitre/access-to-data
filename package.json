@@ -1,0 +1,22 @@
+{
+  "name": "access-to-data",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A catalog of open data sources, with plain notes on access, license and care.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "build": "node scripts/build.ts",
+    "check": "node scripts/check.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts",
+    "ci": "npm run typecheck && npm test && npm run check"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "typescript": "^7.1.2"
+  }
+}

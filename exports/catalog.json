@@ -1,0 +1,204 @@
+{
+  "name": "Access to Data catalog",
+  "note": "Each dataset keeps its publisher's own license. Read it before you use the data.",
+  "count": 3,
+  "sources": [
+    {
+      "id": "metro-stl-transit-feeds",
+      "name": "Metro Transit schedules and live feeds, St. Louis",
+      "summary": "Bus and MetroLink stops, routes and schedules for the St. Louis area, plus live trip updates, vehicle positions and service alerts.",
+      "publisher": "Metro Transit (Bi-State Development)",
+      "topics": [
+        "transit"
+      ],
+      "coverage": {
+        "level": "region",
+        "places": [
+          "St. Louis region, Missouri and Illinois"
+        ]
+      },
+      "home_page": "https://www.metrostlouis.org/developer-resources",
+      "data": [
+        {
+          "label": "Schedules, stops and routes",
+          "url": "https://www.metrostlouis.org/Transit/google_transit.zip",
+          "format": "GTFS (zipped CSV files)",
+          "tested": null
+        },
+        {
+          "label": "Live trip updates",
+          "url": "https://www.metrostlouis.org/RealTimeData/StlRealTimeTrips.pb",
+          "format": "GTFS Realtime (protocol buffer)",
+          "tested": null
+        },
+        {
+          "label": "Live vehicle positions",
+          "url": "https://www.metrostlouis.org/RealTimeData/StlRealTimeVehicles.pb",
+          "format": "GTFS Realtime (protocol buffer)",
+          "tested": null
+        },
+        {
+          "label": "Live service alerts",
+          "url": "https://www.metrostlouis.org/RealTimeData/StlRealTimeAlerts.pb",
+          "format": "GTFS Realtime (protocol buffer)",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open",
+        "note": "Downloading a feed means you accept the terms on the home page."
+      },
+      "license": {
+        "name": "Metro Transit developer terms of use",
+        "url": "https://www.metrostlouis.org/developer-resources",
+        "basis": "publisher_page",
+        "commercial_use": "conditions",
+        "note": "The terms allow use, copying and sharing, but Metro can change or end them at any time. They do not mention commercial use. Metro's logos and trademarks need its approval."
+      },
+      "credit": {
+        "text": "Schedule and live data: Metro Transit, St. Louis. Not affiliated with or endorsed by Metro.",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "not_stated",
+      "care_note": "A stop nearby does not mean a bus comes often. Check how many trips serve the stop before you call a place easy to reach.",
+      "personal_data": {
+        "level": "none",
+        "note": "Stops, routes, vehicles and times only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.metrostlouis.org/developer-resources"
+        ],
+        "note": "The feed addresses are copied from this page. The feeds were not downloaded."
+      }
+    },
+    {
+      "id": "stl-recycling-dropoffs",
+      "name": "Recycling drop-off sites, City of St. Louis",
+      "summary": "Places where City of St. Louis residents can drop off recycling, such as bins at firehouses and on streets.",
+      "publisher": "City of St. Louis, Street Department",
+      "topics": [
+        "recycling",
+        "environment"
+      ],
+      "coverage": {
+        "level": "city",
+        "places": [
+          "City of St. Louis, Missouri"
+        ]
+      },
+      "home_page": "https://www.stlouis-mo.gov/government/departments/street/refuse/recycle/dropoff.cfm",
+      "data": [
+        {
+          "label": "City map service",
+          "url": "https://maps8.stlouis-mo.gov/arcgis/rest/services/STREETS/Drop_Off_Recycling_Location/MapServer/0",
+          "format": "ArcGIS map service (JSON, GeoJSON)",
+          "note": "Returns up to 2,000 records per request.",
+          "tested": "2026-12-25"
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed with the City",
+        "url": "https://stlouis-mo.gov/government/departments/planning/mapping-graphics/terms.cfm",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "The map service states no terms. An older City page about its map pages asks for written permission before information is sold or redistributed. We do not know whether it covers this service. Ask the City before you republish the data."
+      },
+      "credit": {
+        "text": "Source: City of St. Louis, Street Department",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "not_stated",
+      "care_note": "The sites are for City residents only. Businesses, schools and nonprofits may not use them. Sites and hours change, so link to the City's page.",
+      "personal_data": {
+        "level": "none",
+        "note": "Public sites only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.stlouis-mo.gov/government/departments/street/refuse/recycle/dropoff.cfm",
+          "https://maps8.stlouis-mo.gov/arcgis/rest/services/STREETS/Drop_Off_Recycling_Location/MapServer",
+          "https://stlouis-mo.gov/government/departments/planning/mapping-graphics/terms.cfm"
+        ]
+      }
+    },
+    {
+      "id": "usda-snap-retailers",
+      "name": "Stores that accept SNAP",
+      "summary": "Stores and markets across the United States that are authorized to accept SNAP benefits, with name, address, kind of store and map point.",
+      "publisher": "USDA Food and Nutrition Administration",
+      "topics": [
+        "food",
+        "benefits"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://www.fna.usda.gov/snap/retailer-locator",
+      "data": [
+        {
+          "label": "Map service with every current store",
+          "url": "https://services1.arcgis.com/RLQu0rK7h4kbsBq5/arcgis/rest/services/snap_retailer_location_data/FeatureServer",
+          "format": "ArcGIS feature service (JSON)",
+          "note": "Returns up to 1,000 stores per request, so ask for one state or county at a time and page through the rest.",
+          "tested": "2026-12-25"
+        },
+        {
+          "label": "Download page (CSV and other formats)",
+          "url": "https://usda-snap-retailers-usda-fns.hub.arcgis.com/datasets/8b260f9a10b0459aa441ad8588c2251c/explore",
+          "format": "Web page with downloads",
+          "tested": null
+        },
+        {
+          "label": "Stores authorized in the past 20 years",
+          "url": "https://www.fna.usda.gov/snap/retailer-locator/data",
+          "format": "Zipped CSV, through December 31, 2025",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Creative Commons Attribution 4.0, as listed on data.gov",
+        "url": "https://catalog.data.gov/dataset/snap-retail-locator",
+        "basis": "official_listing",
+        "commercial_use": "yes",
+        "note": "The publisher's own page states no license. The data.gov listing names CC BY 4.0, but it describes an older version of the locator and was last changed in 2014."
+      },
+      "credit": {
+        "text": "Source: USDA Food and Nutrition Administration, SNAP Retailer Locator",
+        "required": true
+      },
+      "trust_level": "official_record",
+      "updates": "not_stated",
+      "care_note": "A store on the list is authorized to accept SNAP. That does not mean it is open today or sells fresh food. Tell people to call first.",
+      "personal_data": {
+        "level": "places",
+        "note": "Business names and addresses. A few small sellers may use a home address."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.fna.usda.gov/snap/retailer-locator",
+          "https://services1.arcgis.com/RLQu0rK7h4kbsBq5/arcgis/rest/services/snap_retailer_location_data/FeatureServer",
+          "https://catalog.data.gov/dataset/snap-retail-locator"
+        ],
+        "note": "The agency was called the Food and Nutrition Service until June 1, 2026. Older links on fns.usda.gov now point to fna.usda.gov."
+      }
+    }
+  ]
+}
