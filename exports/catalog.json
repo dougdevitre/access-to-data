@@ -1,8 +1,71 @@
 {
   "name": "Access to Data catalog",
   "note": "Each dataset keeps its publisher's own license. Read it before you use the data.",
-  "count": 24,
+  "count": 36,
   "sources": [
+    {
+      "id": "cdc-places",
+      "name": "Local health estimates (CDC PLACES)",
+      "summary": "Estimates of about 40 health measures for adults, such as diabetes, checkups and sleep, down to census tracts.",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "topics": [
+        "health"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://www.cdc.gov/places/",
+      "data": [
+        {
+          "label": "Census tracts, JSON",
+          "url": "https://data.cdc.gov/resource/cwsq-ngmh.json",
+          "format": "JSON",
+          "note": "One row for each measure and tract.",
+          "tested": null
+        },
+        {
+          "label": "Census tracts, CSV",
+          "url": "https://data.cdc.gov/api/v3/views/cwsq-ngmh/export.csv?accessType=DOWNLOAD",
+          "format": "CSV",
+          "note": "A very large file. Filter by county instead if you can.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Open Database License, as listed on data.gov",
+        "url": "https://catalog.data.gov/dataset/places-local-data-for-better-health-census-tract-data-2024-release",
+        "basis": "official_listing",
+        "commercial_use": "conditions",
+        "note": "This license asks for credit, and asks you to share a changed database under the same license. Government data is often in the public domain, so ask CDC (places@cdc.gov) if the difference matters to you."
+      },
+      "credit": {
+        "text": "Source: Centers for Disease Control and Prevention, PLACES",
+        "required": true
+      },
+      "trust_level": "research_model",
+      "updates": "yearly",
+      "care_note": "These are model estimates, not counts of patients, and not about any one person. Show the range with each number. CDC says not to use them to judge whether a local program worked. Do not rank neighborhoods by illness.",
+      "personal_data": {
+        "level": "none",
+        "note": "Area estimates only. Never use them to guess a person's health."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://catalog.data.gov/dataset/places-local-data-for-better-health-census-tract-data-2024-release",
+          "https://www.cdc.gov/places/faqs/using-data/index.html",
+          "https://www.cdc.gov/places/about"
+        ],
+        "note": "The first page is a stored copy. The other two were read as search excerpts. The listing is titled for the 2024 release, but it says the data changed on September 22, 2026. The JSON address follows the pattern an earlier Access To project used for a sister dataset. We have not opened it."
+      }
+    },
     {
       "id": "census-acs5",
       "name": "American Community Survey, 5-year estimates",
@@ -282,6 +345,70 @@
       }
     },
     {
+      "id": "doe-charging-stations",
+      "name": "Electric car charging and other fuel stations",
+      "summary": "Public stations for electric cars and other alternative fuels, with plug types, hours and who can use them.",
+      "publisher": "U.S. Department of Energy, Alternative Fuels Data Center",
+      "topics": [
+        "transportation",
+        "environment"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://afdc.energy.gov/stations",
+      "data": [
+        {
+          "label": "Data API",
+          "url": "https://developer.nlr.gov/api/alt-fuel-stations/v1.json",
+          "format": "JSON, with your key",
+          "note": "Use fuel_type=ELEC for electric charging.",
+          "tested": null
+        },
+        {
+          "label": "Download page",
+          "url": "https://afdc.energy.gov/data_download",
+          "format": "Web page with downloads",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "free_key",
+        "sign_up_url": "https://developer.nlr.gov/signup/",
+        "note": "The lab changed its name from NREL to NLR, so older guides show developer.nrel.gov. We did not open the sign-up page."
+      },
+      "license": {
+        "name": "Alternative Fuels Data Center data terms",
+        "url": "https://afdc.energy.gov/data_download",
+        "basis": "publisher_page",
+        "commercial_use": "conditions",
+        "note": "You may use the data for any purpose. By using it you agree to cover the Energy Department and the lab against claims that come from your use, so a business may want legal advice. Do not use their names to promote your product."
+      },
+      "credit": {
+        "text": "Source: U.S. Department of Energy, Alternative Fuels Data Center",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "daily",
+      "care_note": "A listed station may be broken, busy or behind a gate. Say \"check before you go\", and never count on one station for a long trip.",
+      "personal_data": {
+        "level": "places",
+        "note": "Station names, addresses and phones. Do not save where a person drives."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://afdc.energy.gov/data_download",
+          "https://catalog.data.gov/dataset/alternative-fueling-stations1"
+        ],
+        "note": "The first page is a stored copy. The second was read as a search excerpt. It says the data are updated daily."
+      }
+    },
+    {
       "id": "epa-airnow",
       "name": "AirNow air quality",
       "summary": "Current Air Quality Index readings and forecasts for reporting areas across the United States, gathered from federal, state, local and tribal agencies.",
@@ -335,6 +462,295 @@
           "https://docs.airnowapi.org/account/request/"
         ],
         "note": "The data address and the hourly schedule come from earlier Access To work, not from a page read on this date."
+      }
+    },
+    {
+      "id": "epa-brownfields",
+      "name": "Brownfields program properties",
+      "summary": "Properties that a community assessed or cleaned up with help from EPA's Brownfields program.",
+      "publisher": "U.S. Environmental Protection Agency",
+      "topics": [
+        "environment",
+        "land"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://www.epa.gov/cleanups/cleanups-my-community",
+      "data": [
+        {
+          "label": "Map service",
+          "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Cleanups_in_my_Community_Sites/FeatureServer/0",
+          "format": "ArcGIS feature service (JSON)",
+          "note": "This layer holds several cleanup programs. Use its grant markers to pick out Brownfields properties.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Public domain, EPA data license",
+        "url": "https://edg.epa.gov/EPA_Data_License.html",
+        "basis": "publisher_page",
+        "commercial_use": "yes",
+        "note": "EPA says data it produces are in the public domain unless a dataset says otherwise."
+      },
+      "credit": {
+        "text": "Source: U.S. Environmental Protection Agency, Brownfields program (ACRES)",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "not_stated",
+      "care_note": "Being listed means a property got help. It does not say what was found, whether cleanup is finished, or whether the land is safe today. Do not label a place \"contaminated\". Link to EPA's page for one property.",
+      "personal_data": {
+        "level": "places",
+        "note": "Property names and addresses. Some may be privately owned."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://edg.epa.gov/EPA_Data_License.html",
+          "https://catalog.data.gov/dataset/acres-brownfields-properties"
+        ],
+        "note": "The first page is a stored copy. The second was read as a search excerpt. What the layer leaves out comes from earlier Access To work."
+      }
+    },
+    {
+      "id": "epa-enviroatlas",
+      "name": "EnviroAtlas: trees, parks and green space",
+      "summary": "Small-area measures of tree cover, park access and other green space for St. Louis and other city areas, with some layers for the whole country.",
+      "publisher": "U.S. Environmental Protection Agency",
+      "topics": [
+        "environment",
+        "health"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://www.epa.gov/enviroatlas",
+      "data": [
+        {
+          "label": "City-area measures, map service",
+          "url": "https://enviroatlas.epa.gov/arcgis/rest/services/Communities/Community_BGmetrics/MapServer",
+          "format": "ArcGIS map service (JSON)",
+          "tested": null
+        },
+        {
+          "label": "Download page",
+          "url": "https://www.epa.gov/enviroatlas/forms/enviroatlas-data-download",
+          "format": "Web page with downloads",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Public domain, EPA data license",
+        "url": "https://edg.epa.gov/EPA_Data_License.html",
+        "basis": "publisher_page",
+        "commercial_use": "yes",
+        "note": "EPA says data it produces are in the public domain unless a dataset says otherwise. Some EnviroAtlas layers come from other groups, so check each layer. EnviroAtlas's own terms page does not mention reuse."
+      },
+      "credit": {
+        "text": "Source: U.S. Environmental Protection Agency, EnviroAtlas",
+        "required": false
+      },
+      "trust_level": "research_model",
+      "updates": "occasional",
+      "care_note": "Many layers are models, and the St. Louis set came out in 2019, so trees may have grown or been lost since. EPA says it does not replace a look at the ground. Treat -99999 as \"no data\", not as a number.",
+      "personal_data": {
+        "level": "none",
+        "note": "Area measures only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://edg.epa.gov/EPA_Data_License.html",
+          "https://www.epa.gov/node/180195",
+          "https://www.epa.gov/node/246471",
+          "https://www.epa.gov/enviroatlas/enviroatlas-web-services"
+        ],
+        "note": "The first page is a stored copy. The last two were read as search excerpts. The no-data value comes from earlier Access To work."
+      }
+    },
+    {
+      "id": "epa-toxics-release-inventory",
+      "name": "Toxics Release Inventory",
+      "summary": "Factories and other sites that must report to EPA each year on the listed chemicals they make, use or release.",
+      "publisher": "U.S. Environmental Protection Agency",
+      "topics": [
+        "environment",
+        "business"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://www.epa.gov/toxics-release-inventory-tri-program",
+      "data": [
+        {
+          "label": "Basic file, Missouri, 2023",
+          "url": "https://data.epa.gov/efservice/downloads/tri/mv_tri_basic_download/2023_MO/csv",
+          "format": "CSV",
+          "note": "Change the year and the state letters in the address.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Public domain, EPA data license",
+        "url": "https://edg.epa.gov/EPA_Data_License.html",
+        "basis": "publisher_page",
+        "commercial_use": "yes",
+        "note": "EPA says data it produces are in the public domain unless a dataset says otherwise."
+      },
+      "credit": {
+        "text": "Source: U.S. Environmental Protection Agency, Toxics Release Inventory",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "yearly",
+      "care_note": "Filing a report is a legal duty, not proof of harm or wrongdoing. Pounds released are not the same as risk to a person. Small sites do not have to report. Do not rank neighborhoods by it, or say it explains someone's illness.",
+      "personal_data": {
+        "level": "personal",
+        "note": "The files name a public contact for each site. Do not copy names, phones or emails into your project."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://edg.epa.gov/EPA_Data_License.html",
+          "https://www.epa.gov/enviro/envirofacts-model"
+        ],
+        "note": "The first page is a stored copy. The second was read as a search excerpt. The file address and the note about contacts come from earlier Access To work."
+      }
+    },
+    {
+      "id": "fcc-broadband-map",
+      "name": "Internet service reported by providers (National Broadband Map)",
+      "summary": "Where internet companies tell the FCC they can offer service, by kind of connection and speed.",
+      "publisher": "Federal Communications Commission (FCC)",
+      "topics": [
+        "internet"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://broadbandmap.fcc.gov",
+      "data": [
+        {
+          "label": "Public data API",
+          "url": "https://broadbandmap.fcc.gov/api/public/map",
+          "format": "JSON and zipped CSV, with your login",
+          "note": "Send your username and token as request headers. Never put them in web page code.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "free_login",
+        "sign_up_url": "https://broadbandmap.fcc.gov",
+        "note": "The API needs a free FCC account and a token."
+      },
+      "license": {
+        "name": "Terms to be confirmed",
+        "url": "https://www.fcc.gov/general/api-terms-service",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "The FCC's general API terms did not load for us, and we do not know if they cover this map. The full list of address points behind the map, called the Location Fabric, is separate: you must sign a license to get it."
+      },
+      "credit": {
+        "text": "Source: Federal Communications Commission, National Broadband Map",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "occasional",
+      "care_note": "This is what companies report. It does not show who has service, what it costs, or the speed a home really gets. Tell people they can look up their address on the FCC's map and challenge it.",
+      "personal_data": {
+        "level": "places",
+        "note": "Location numbers and census blocks, with no names. Do not match them to a person, and do not save an address someone looks up."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.fcc.gov/general/api-terms-service",
+          "https://help.bdc.fcc.gov/hc/en-us/articles/7412732399003-Fabric-FAQs"
+        ],
+        "note": "Both pages were read as search excerpts. How to sign in comes from earlier Access To work."
+      }
+    },
+    {
+      "id": "fdic-bank-branches",
+      "name": "Bank branches",
+      "summary": "Offices of banks insured by the FDIC, with address, kind of office and map point.",
+      "publisher": "Federal Deposit Insurance Corporation (FDIC)",
+      "topics": [
+        "business"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://banks.data.fdic.gov/bankfind-suite",
+      "data": [
+        {
+          "label": "Data API, locations",
+          "url": "https://api.fdic.gov/banks/locations",
+          "format": "JSON or CSV",
+          "note": "Filter by state or county. The field guide is linked from the API documentation page.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open",
+        "note": "No key is needed today. The FDIC says it is working on keys, so check again."
+      },
+      "license": {
+        "name": "Public domain, as listed on data.gov",
+        "url": "https://catalog.data.gov/harvest_record/c604380a-d891-4f35-bd36-694d40ab1877/raw",
+        "basis": "official_listing",
+        "commercial_use": "yes",
+        "note": "The API documentation page itself states no terms."
+      },
+      "credit": {
+        "text": "Source: Federal Deposit Insurance Corporation, BankFind Suite",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "weekly",
+      "care_note": "Credit unions are not in this list. A branch on the list may have short hours or serve by drive-through only, and nothing here says what an account costs.",
+      "personal_data": {
+        "level": "places",
+        "note": "Bank office names and addresses."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://api.fdic.gov/banks/docs/",
+          "https://catalog.data.gov/harvest_record/c604380a-d891-4f35-bd36-694d40ab1877/raw",
+          "https://www-s.fdic.gov/resources/tools/bank-data-guide/guide.pdf"
+        ],
+        "note": "The first page is a stored copy. The other two were read as search excerpts."
       }
     },
     {
@@ -501,6 +917,67 @@
           "https://hazards.fema.gov/femaportal/resources/flood_map_svc.htm"
         ],
         "note": "Preliminary and pending maps are separate services and cannot be used for insurance decisions."
+      }
+    },
+    {
+      "id": "fhwa-bridges",
+      "name": "Bridges and their condition",
+      "summary": "More than 624,000 bridges on public roads, with location, type and a condition of good, fair or poor.",
+      "publisher": "Federal Highway Administration",
+      "topics": [
+        "transportation"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://www.fhwa.dot.gov/bridge/nbi.cfm",
+      "data": [
+        {
+          "label": "Map service",
+          "url": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Bridge_Inventory/FeatureServer/0",
+          "format": "ArcGIS feature service (JSON)",
+          "tested": null
+        },
+        {
+          "label": "Yearly files",
+          "url": "https://www.fhwa.dot.gov/bridge/nbi/nbi_data.cfm",
+          "format": "Web page with downloads",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Public domain, as listed on data.gov",
+        "url": "https://catalog-old.data.gov/dataset/national-bridge-inventory-abd5a",
+        "basis": "official_listing",
+        "commercial_use": "yes",
+        "note": "One data.gov listing names the public domain. Another gives no license."
+      },
+      "credit": {
+        "text": "Source: Federal Highway Administration, National Bridge Inventory",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "yearly",
+      "care_note": "\"Poor\" means a main part needs repair. By itself it does not mean the bridge is unsafe, so do not say that it is. The data can be a year or more old. For closures, link to the state or city road office.",
+      "personal_data": {
+        "level": "none",
+        "note": "Bridges only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://catalog.data.gov/dataset/national-bridge-inventory",
+          "https://catalog-old.data.gov/dataset/national-bridge-inventory-abd5a",
+          "https://www.fhwa.dot.gov/bridge/nbi/nbi_data.cfm"
+        ],
+        "note": "All three pages were read as search excerpts. The meaning of \"poor\" comes from earlier Access To work."
       }
     },
     {
@@ -695,6 +1172,60 @@
       }
     },
     {
+      "id": "imls-public-libraries",
+      "name": "Public libraries",
+      "summary": "Public library buildings, bookmobiles and books-by-mail services, one row for each, with name, address and map point.",
+      "publisher": "Institute of Museum and Library Services (IMLS)",
+      "topics": [
+        "education"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://www.imls.gov/research-evaluation/surveys/public-libraries-survey-pls",
+      "data": [
+        {
+          "label": "Fiscal year 2024 files",
+          "url": "https://www.imls.gov/sites/default/files/2026-06/pls_fy2024_csv.zip",
+          "format": "CSV (zip)",
+          "note": "Use the outlet file for single buildings. The address changes with each yearly release.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Public domain, credit required",
+        "url": "https://www.imls.gov/sites/default/files/2026-06/PublicLibrariesSurvey_FiscalYear2024_DataDocumentationandUsersGuide.pdf",
+        "basis": "publisher_page",
+        "commercial_use": "yes",
+        "note": "The user's guide says the information may be used without special permission, and that you must cite the source."
+      },
+      "credit": {
+        "text": "Source: Institute of Museum and Library Services, Public Libraries Survey, Fiscal Year 2024",
+        "required": true
+      },
+      "trust_level": "official_record",
+      "updates": "yearly",
+      "care_note": "The list is a year or two old, and joining the survey is voluntary, so a branch may have moved, closed or be missing. It does not give today's opening hours. Link to the library's own site.",
+      "personal_data": {
+        "level": "places",
+        "note": "Library names, addresses and phones."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.imls.gov/sites/default/files/2026-06/PublicLibrariesSurvey_FiscalYear2024_DataDocumentationandUsersGuide.pdf"
+        ],
+        "note": "We read about the first 40 percent of the guide, as a stored copy. The download address and home page come from earlier Access To work."
+      }
+    },
+    {
       "id": "metro-stl-transit-feeds",
       "name": "Metro Transit schedules and live feeds, St. Louis",
       "summary": "Bus and MetroLink stops, routes and schedules for the St. Louis area, plus live trip updates, vehicle positions and service alerts.",
@@ -764,6 +1295,68 @@
           "https://www.metrostlouis.org/developer-resources"
         ],
         "note": "The feed addresses are copied from this page. The feeds were not downloaded."
+      }
+    },
+    {
+      "id": "mo-child-care-providers",
+      "name": "Licensed child care, Missouri",
+      "summary": "Missouri's lists of licensed and license-exempt child care providers, and of providers that take the state subsidy.",
+      "publisher": "Missouri Department of Elementary and Secondary Education, Office of Childhood",
+      "topics": [
+        "education",
+        "benefits"
+      ],
+      "coverage": {
+        "level": "state",
+        "places": [
+          "Missouri"
+        ]
+      },
+      "home_page": "https://dese.mo.gov/childhood/child-care/find-care",
+      "data": [
+        {
+          "label": "Page with the current lists",
+          "url": "https://dese.mo.gov/childhood/child-care/find-care",
+          "format": "Web page with downloads",
+          "note": "Read the link from this page each time, because the file's address changes with each release.",
+          "tested": null
+        },
+        {
+          "label": "Search page for families",
+          "url": "https://healthapps.dhss.mo.gov/childcaresearch/",
+          "format": "Web page",
+          "note": "The best link for a family looking for care.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed",
+        "url": "https://dese.mo.gov/childhood/child-care/find-care",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "The page states no terms."
+      },
+      "credit": {
+        "text": "Source: Missouri Department of Elementary and Secondary Education, Office of Childhood",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "not_stated",
+      "care_note": "A list cannot tell a family if a place has space, or if it is right for their child. For most projects, link to the State's Show Me Child Care Provider Search instead of copying the list. Never rate providers.",
+      "personal_data": {
+        "level": "personal",
+        "note": "Some providers work in their own homes, so the list can hold home addresses, names and phones. Do not map or copy family child care homes, and do not save who searched."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://dese.mo.gov/childhood/child-care/find-care"
+        ],
+        "note": "The page gives no dates or update schedule. The note about homes comes from earlier Access To work and the State's search page."
       }
     },
     {
@@ -1060,6 +1653,62 @@
       }
     },
     {
+      "id": "nps-historic-places",
+      "name": "National Register of Historic Places",
+      "summary": "Buildings, districts, sites and objects on the federal list of historic places, as map points and outlines.",
+      "publisher": "National Park Service",
+      "topics": [
+        "history",
+        "buildings"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://www.nps.gov/subjects/nationalregister/index.htm",
+      "data": [
+        {
+          "label": "Map service",
+          "url": "https://mapservices.nps.gov/arcgis/rest/services/cultural_resources/nrhp_locations/MapServer",
+          "format": "ArcGIS map service (JSON)",
+          "note": "Points and outlines are separate layers. Read both.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed",
+        "url": "https://mapservices.nps.gov/arcgis/rest/services/cultural_resources/nrhp_locations/MapServer/info/iteminfo?f=pjson",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "The service's page has a disclaimer but states no license. It says the data are not legal documents, and suggests getting them straight from a Park Service server."
+      },
+      "credit": {
+        "text": "Source: National Park Service, National Register of Historic Places",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "occasional",
+      "care_note": "The Park Service has said its map data are not complete or up to date, so a missing place may still be listed. A listing does not mean a place is open to visitors: many are private homes.",
+      "personal_data": {
+        "level": "places",
+        "note": "Place names and map points. The Park Service leaves out sensitive sites on purpose. Do not try to work out where they are."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://mapservices.nps.gov/arcgis/rest/services/cultural_resources/nrhp_locations/MapServer/info/iteminfo?f=pjson",
+          "https://home.nps.gov/orgs/1094/upload/NR_FAQ.pdf"
+        ],
+        "note": "The first page is a stored copy. The second was read as a search excerpt, and its statement about completeness dates from 2020."
+      }
+    },
+    {
       "id": "nws-weather-api",
       "name": "National Weather Service alerts and forecasts",
       "summary": "Active weather alerts, 7-day and hourly forecasts, and station readings for any place in the United States.",
@@ -1290,6 +1939,60 @@
           "https://www.ams.usda.gov/node/5021"
         ],
         "note": "The data address and the 100-mile limit come from earlier Access To work on 2026-12-09. The sign-up page was not read on this date."
+      }
+    },
+    {
+      "id": "usda-food-access-atlas",
+      "name": "Distance to a supermarket (Food Access Research Atlas)",
+      "summary": "For each census tract, how many people live far from a supermarket, supercenter or large grocery store, with income and car access.",
+      "publisher": "USDA Economic Research Service",
+      "topics": [
+        "food",
+        "population"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://www.ers.usda.gov/data-products/food-access-research-atlas/",
+      "data": [
+        {
+          "label": "Map service, 2019",
+          "url": "https://gisportal.ers.usda.gov/server/rest/services/FARA/FARA_2019/MapServer",
+          "format": "ArcGIS map service (JSON)",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Creative Commons Zero (CC0), as listed on data.gov",
+        "url": "https://catalog.data.gov/dataset/food-access-research-atlas",
+        "basis": "official_listing",
+        "commercial_use": "yes"
+      },
+      "credit": {
+        "text": "Source: USDA Economic Research Service, Food Access Research Atlas, 2019",
+        "required": false
+      },
+      "trust_level": "official_estimate",
+      "updates": "occasional",
+      "care_note": "The stores are from 2019, and the areas are 2010 census tracts, which do not match 2020 tracts. Small shops, markets and pantries are not counted. Do not use it to find food today, or as a label for a neighborhood.",
+      "personal_data": {
+        "level": "none",
+        "note": "Area figures only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://catalog.data.gov/dataset/food-access-research-atlas",
+          "https://www.ers.usda.gov/data-products/food-access-research-atlas/documentation/large-retailer-access-map-data-sources-and-technical-methods"
+        ],
+        "note": "Both pages were read as search excerpts. The map service address and the 2010 tracts come from earlier Access To work. USDA has added a second map, of stores that accept SNAP, which we have not read."
       }
     },
     {

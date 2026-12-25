@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema.json",
+  "id": "fcc-broadband-map",
+  "name": "Internet service reported by providers (National Broadband Map)",
+  "summary": "Where internet companies tell the FCC they can offer service, by kind of connection and speed.",
+  "publisher": "Federal Communications Commission (FCC)",
+  "topics": [
+    "internet"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
+  "home_page": "https://broadbandmap.fcc.gov",
+  "data": [
+    {
+      "label": "Public data API",
+      "url": "https://broadbandmap.fcc.gov/api/public/map",
+      "format": "JSON and zipped CSV, with your login",
+      "note": "Send your username and token as request headers. Never put them in web page code.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "free_login",
+    "sign_up_url": "https://broadbandmap.fcc.gov",
+    "note": "The API needs a free FCC account and a token."
+  },
+  "license": {
+    "name": "Terms to be confirmed",
+    "url": "https://www.fcc.gov/general/api-terms-service",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "The FCC's general API terms did not load for us, and we do not know if they cover this map. The full list of address points behind the map, called the Location Fabric, is separate: you must sign a license to get it."
+  },
+  "credit": {
+    "text": "Source: Federal Communications Commission, National Broadband Map",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "occasional",
+  "care_note": "This is what companies report. It does not show who has service, what it costs, or the speed a home really gets. Tell people they can look up their address on the FCC's map and challenge it.",
+  "personal_data": {
+    "level": "places",
+    "note": "Location numbers and census blocks, with no names. Do not match them to a person, and do not save an address someone looks up."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://www.fcc.gov/general/api-terms-service",
+      "https://help.bdc.fcc.gov/hc/en-us/articles/7412732399003-Fabric-FAQs"
+    ],
+    "note": "Both pages were read as search excerpts. How to sign in comes from earlier Access To work."
+  }
+}

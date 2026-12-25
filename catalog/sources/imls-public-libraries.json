@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema.json",
+  "id": "imls-public-libraries",
+  "name": "Public libraries",
+  "summary": "Public library buildings, bookmobiles and books-by-mail services, one row for each, with name, address and map point.",
+  "publisher": "Institute of Museum and Library Services (IMLS)",
+  "topics": [
+    "education"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
+  "home_page": "https://www.imls.gov/research-evaluation/surveys/public-libraries-survey-pls",
+  "data": [
+    {
+      "label": "Fiscal year 2024 files",
+      "url": "https://www.imls.gov/sites/default/files/2026-06/pls_fy2024_csv.zip",
+      "format": "CSV (zip)",
+      "note": "Use the outlet file for single buildings. The address changes with each yearly release.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Public domain, credit required",
+    "url": "https://www.imls.gov/sites/default/files/2026-06/PublicLibrariesSurvey_FiscalYear2024_DataDocumentationandUsersGuide.pdf",
+    "basis": "publisher_page",
+    "commercial_use": "yes",
+    "note": "The user's guide says the information may be used without special permission, and that you must cite the source."
+  },
+  "credit": {
+    "text": "Source: Institute of Museum and Library Services, Public Libraries Survey, Fiscal Year 2024",
+    "required": true
+  },
+  "trust_level": "official_record",
+  "updates": "yearly",
+  "care_note": "The list is a year or two old, and joining the survey is voluntary, so a branch may have moved, closed or be missing. It does not give today's opening hours. Link to the library's own site.",
+  "personal_data": {
+    "level": "places",
+    "note": "Library names, addresses and phones."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://www.imls.gov/sites/default/files/2026-06/PublicLibrariesSurvey_FiscalYear2024_DataDocumentationandUsersGuide.pdf"
+    ],
+    "note": "We read about the first 40 percent of the guide, as a stored copy. The download address and home page come from earlier Access To work."
+  }
+}

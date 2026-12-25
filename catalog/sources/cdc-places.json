@@ -1,0 +1,64 @@
+{
+  "$schema": "../schema.json",
+  "id": "cdc-places",
+  "name": "Local health estimates (CDC PLACES)",
+  "summary": "Estimates of about 40 health measures for adults, such as diabetes, checkups and sleep, down to census tracts.",
+  "publisher": "Centers for Disease Control and Prevention (CDC)",
+  "topics": [
+    "health"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
+  "home_page": "https://www.cdc.gov/places/",
+  "data": [
+    {
+      "label": "Census tracts, JSON",
+      "url": "https://data.cdc.gov/resource/cwsq-ngmh.json",
+      "format": "JSON",
+      "note": "One row for each measure and tract.",
+      "tested": null
+    },
+    {
+      "label": "Census tracts, CSV",
+      "url": "https://data.cdc.gov/api/v3/views/cwsq-ngmh/export.csv?accessType=DOWNLOAD",
+      "format": "CSV",
+      "note": "A very large file. Filter by county instead if you can.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Open Database License, as listed on data.gov",
+    "url": "https://catalog.data.gov/dataset/places-local-data-for-better-health-census-tract-data-2024-release",
+    "basis": "official_listing",
+    "commercial_use": "conditions",
+    "note": "This license asks for credit, and asks you to share a changed database under the same license. Government data is often in the public domain, so ask CDC (places@cdc.gov) if the difference matters to you."
+  },
+  "credit": {
+    "text": "Source: Centers for Disease Control and Prevention, PLACES",
+    "required": true
+  },
+  "trust_level": "research_model",
+  "updates": "yearly",
+  "care_note": "These are model estimates, not counts of patients, and not about any one person. Show the range with each number. CDC says not to use them to judge whether a local program worked. Do not rank neighborhoods by illness.",
+  "personal_data": {
+    "level": "none",
+    "note": "Area estimates only. Never use them to guess a person's health."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://catalog.data.gov/dataset/places-local-data-for-better-health-census-tract-data-2024-release",
+      "https://www.cdc.gov/places/faqs/using-data/index.html",
+      "https://www.cdc.gov/places/about"
+    ],
+    "note": "The first page is a stored copy. The other two were read as search excerpts. The listing is titled for the 2024 release, but it says the data changed on September 22, 2026. The JSON address follows the pattern an earlier Access To project used for a sister dataset. We have not opened it."
+  }
+}

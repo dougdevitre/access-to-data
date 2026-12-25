@@ -1,0 +1,57 @@
+{
+  "$schema": "../schema.json",
+  "id": "nps-historic-places",
+  "name": "National Register of Historic Places",
+  "summary": "Buildings, districts, sites and objects on the federal list of historic places, as map points and outlines.",
+  "publisher": "National Park Service",
+  "topics": [
+    "history",
+    "buildings"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
+  "home_page": "https://www.nps.gov/subjects/nationalregister/index.htm",
+  "data": [
+    {
+      "label": "Map service",
+      "url": "https://mapservices.nps.gov/arcgis/rest/services/cultural_resources/nrhp_locations/MapServer",
+      "format": "ArcGIS map service (JSON)",
+      "note": "Points and outlines are separate layers. Read both.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Terms to be confirmed",
+    "url": "https://mapservices.nps.gov/arcgis/rest/services/cultural_resources/nrhp_locations/MapServer/info/iteminfo?f=pjson",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "The service's page has a disclaimer but states no license. It says the data are not legal documents, and suggests getting them straight from a Park Service server."
+  },
+  "credit": {
+    "text": "Source: National Park Service, National Register of Historic Places",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "occasional",
+  "care_note": "The Park Service has said its map data are not complete or up to date, so a missing place may still be listed. A listing does not mean a place is open to visitors: many are private homes.",
+  "personal_data": {
+    "level": "places",
+    "note": "Place names and map points. The Park Service leaves out sensitive sites on purpose. Do not try to work out where they are."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://mapservices.nps.gov/arcgis/rest/services/cultural_resources/nrhp_locations/MapServer/info/iteminfo?f=pjson",
+      "https://home.nps.gov/orgs/1094/upload/NR_FAQ.pdf"
+    ],
+    "note": "The first page is a stored copy. The second was read as a search excerpt, and its statement about completeness dates from 2020."
+  }
+}

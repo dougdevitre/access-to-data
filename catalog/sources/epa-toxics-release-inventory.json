@@ -1,0 +1,57 @@
+{
+  "$schema": "../schema.json",
+  "id": "epa-toxics-release-inventory",
+  "name": "Toxics Release Inventory",
+  "summary": "Factories and other sites that must report to EPA each year on the listed chemicals they make, use or release.",
+  "publisher": "U.S. Environmental Protection Agency",
+  "topics": [
+    "environment",
+    "business"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
+  "home_page": "https://www.epa.gov/toxics-release-inventory-tri-program",
+  "data": [
+    {
+      "label": "Basic file, Missouri, 2023",
+      "url": "https://data.epa.gov/efservice/downloads/tri/mv_tri_basic_download/2023_MO/csv",
+      "format": "CSV",
+      "note": "Change the year and the state letters in the address.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Public domain, EPA data license",
+    "url": "https://edg.epa.gov/EPA_Data_License.html",
+    "basis": "publisher_page",
+    "commercial_use": "yes",
+    "note": "EPA says data it produces are in the public domain unless a dataset says otherwise."
+  },
+  "credit": {
+    "text": "Source: U.S. Environmental Protection Agency, Toxics Release Inventory",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "yearly",
+  "care_note": "Filing a report is a legal duty, not proof of harm or wrongdoing. Pounds released are not the same as risk to a person. Small sites do not have to report. Do not rank neighborhoods by it, or say it explains someone's illness.",
+  "personal_data": {
+    "level": "personal",
+    "note": "The files name a public contact for each site. Do not copy names, phones or emails into your project."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://edg.epa.gov/EPA_Data_License.html",
+      "https://www.epa.gov/enviro/envirofacts-model"
+    ],
+    "note": "The first page is a stored copy. The second was read as a search excerpt. The file address and the note about contacts come from earlier Access To work."
+  }
+}

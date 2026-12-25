@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema.json",
+  "id": "fdic-bank-branches",
+  "name": "Bank branches",
+  "summary": "Offices of banks insured by the FDIC, with address, kind of office and map point.",
+  "publisher": "Federal Deposit Insurance Corporation (FDIC)",
+  "topics": [
+    "business"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
+  "home_page": "https://banks.data.fdic.gov/bankfind-suite",
+  "data": [
+    {
+      "label": "Data API, locations",
+      "url": "https://api.fdic.gov/banks/locations",
+      "format": "JSON or CSV",
+      "note": "Filter by state or county. The field guide is linked from the API documentation page.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open",
+    "note": "No key is needed today. The FDIC says it is working on keys, so check again."
+  },
+  "license": {
+    "name": "Public domain, as listed on data.gov",
+    "url": "https://catalog.data.gov/harvest_record/c604380a-d891-4f35-bd36-694d40ab1877/raw",
+    "basis": "official_listing",
+    "commercial_use": "yes",
+    "note": "The API documentation page itself states no terms."
+  },
+  "credit": {
+    "text": "Source: Federal Deposit Insurance Corporation, BankFind Suite",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "weekly",
+  "care_note": "Credit unions are not in this list. A branch on the list may have short hours or serve by drive-through only, and nothing here says what an account costs.",
+  "personal_data": {
+    "level": "places",
+    "note": "Bank office names and addresses."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://api.fdic.gov/banks/docs/",
+      "https://catalog.data.gov/harvest_record/c604380a-d891-4f35-bd36-694d40ab1877/raw",
+      "https://www-s.fdic.gov/resources/tools/bank-data-guide/guide.pdf"
+    ],
+    "note": "The first page is a stored copy. The other two were read as search excerpts."
+  }
+}

@@ -14,13 +14,19 @@ Part of the [Access To](https://github.com/dougdevitre/access-to) civic tech pro
 ## The catalog
 
 <!-- BEGIN GENERATED: catalog (npm run build) -->
-**24 sources**
+**36 sources**
 
 | Source | Publisher | Covers | Access | Commercial use | Last checked |
 |---|---|---|---|---|---|
 | [AirNow air quality](catalog/sources/epa-airnow.json) | U.S. Environmental Protection Agency, AirNow | United States | Free key | With conditions | 2026-12-25 |
 | [American Community Survey, 5-year estimates](catalog/sources/census-acs5.json) | U.S. Census Bureau | United States | Free key | With conditions | 2026-12-25 |
+| [Bank branches](catalog/sources/fdic-bank-branches.json) | Federal Deposit Insurance Corporation (FDIC) | United States | No key | Yes | 2026-12-25 |
+| [Bridges and their condition](catalog/sources/fhwa-bridges.json) | Federal Highway Administration | United States | No key | Yes | 2026-12-25 |
+| [Brownfields program properties](catalog/sources/epa-brownfields.json) | U.S. Environmental Protection Agency | United States | No key | Yes | 2026-12-25 |
 | [Disaster declarations](catalog/sources/fema-disaster-declarations.json) | Federal Emergency Management Agency (FEMA) | United States | No key | With conditions | 2026-12-25 |
+| [Distance to a supermarket (Food Access Research Atlas)](catalog/sources/usda-food-access-atlas.json) | USDA Economic Research Service | United States | No key | Yes | 2026-12-25 |
+| [Electric car charging and other fuel stations](catalog/sources/doe-charging-stations.json) | U.S. Department of Energy, Alternative Fuels Data Center | United States | Free key | With conditions | 2026-12-25 |
+| [EnviroAtlas: trees, parks and green space](catalog/sources/epa-enviroatlas.json) | U.S. Environmental Protection Agency | United States | No key | Yes | 2026-12-25 |
 | [Farmers markets](catalog/sources/usda-farmers-markets.json) | USDA Agricultural Marketing Service | United States | Free key | Not confirmed | 2026-12-25 |
 | [Federally funded health centers](catalog/sources/hrsa-health-centers.json) | Health Resources and Services Administration (HRSA) | United States | No key | Yes | 2026-12-25 |
 | [FEMA flood zones (National Flood Hazard Layer)](catalog/sources/fema-flood-zones.json) | Federal Emergency Management Agency (FEMA) | United States | No key | Not confirmed | 2026-12-25 |
@@ -28,18 +34,24 @@ Part of the [Access To](https://github.com/dougdevitre/access-to) civic tech pro
 | [Head Start locations](catalog/sources/ohs-head-start-locations.json) | Office of Head Start, U.S. Department of Health and Human Services | United States | No key | With conditions | 2026-12-25 |
 | [Hospitals](catalog/sources/cms-hospitals.json) | Centers for Medicare & Medicaid Services | United States | No key | Yes | 2026-12-25 |
 | [HUD-approved housing counselors](catalog/sources/hud-housing-counselors.json) | U.S. Department of Housing and Urban Development | United States | No key | Not confirmed | 2026-12-25 |
+| [Internet service reported by providers (National Broadband Map)](catalog/sources/fcc-broadband-map.json) | Federal Communications Commission (FCC) | United States | Free login | Not confirmed | 2026-12-25 |
 | [Jobs by where people work and live (LODES)](catalog/sources/census-lodes.json) | U.S. Census Bureau, LEHD program | United States | No key | Not confirmed | 2026-12-25 |
+| [Licensed child care, Missouri](catalog/sources/mo-child-care-providers.json) | Missouri Department of Elementary and Secondary Education, Office of Childhood | Missouri | No key | Not confirmed | 2026-12-25 |
+| [Local health estimates (CDC PLACES)](catalog/sources/cdc-places.json) | Centers for Disease Control and Prevention (CDC) | United States | No key | With conditions | 2026-12-25 |
 | [Metro Transit schedules and live feeds, St. Louis](catalog/sources/metro-stl-transit-feeds.json) | Metro Transit (Bi-State Development) | St. Louis region, Missouri and Illinois | No key | With conditions | 2026-12-25 |
 | [Missouri House and Senate districts](catalog/sources/mo-legislative-districts.json) | Missouri Office of Administration, Redistricting Office | Missouri | No key | Not confirmed | 2026-12-25 |
+| [National Register of Historic Places](catalog/sources/nps-historic-places.json) | National Park Service | United States | No key | Not confirmed | 2026-12-25 |
 | [National Weather Service alerts and forecasts](catalog/sources/nws-weather-api.json) | National Weather Service (NOAA) | United States | No key | Yes | 2026-12-25 |
 | [Nursing homes](catalog/sources/cms-nursing-homes.json) | Centers for Medicare & Medicaid Services | United States | No key | Yes | 2026-12-25 |
 | [Private schools](catalog/sources/nces-private-schools.json) | National Center for Education Statistics | United States | No key | Yes | 2026-12-25 |
+| [Public libraries](catalog/sources/imls-public-libraries.json) | Institute of Museum and Library Services (IMLS) | United States | No key | Yes | 2026-12-25 |
 | [Public schools](catalog/sources/nces-public-schools.json) | National Center for Education Statistics | United States | No key | Yes | 2026-12-25 |
 | [Recycling drop-off sites, City of St. Louis](catalog/sources/stl-recycling-dropoffs.json) | City of St. Louis, Street Department | City of St. Louis, Missouri | No key | Not confirmed | 2026-12-25 |
 | [Rental housing with HUD support](catalog/sources/hud-assisted-housing.json) | U.S. Department of Housing and Urban Development | United States | No key | Not confirmed | 2026-12-25 |
 | [River and stream readings (USGS)](catalog/sources/usgs-river-readings.json) | U.S. Geological Survey | United States | No key | Yes | 2026-12-25 |
 | [River forecasts and flood stages (NOAA)](catalog/sources/noaa-river-forecasts.json) | NOAA National Water Prediction Service | United States | No key | Not confirmed | 2026-12-25 |
 | [Stores that accept SNAP](catalog/sources/usda-snap-retailers.json) | USDA Food and Nutrition Administration | United States | No key | Yes | 2026-12-25 |
+| [Toxics Release Inventory](catalog/sources/epa-toxics-release-inventory.json) | U.S. Environmental Protection Agency | United States | No key | Yes | 2026-12-25 |
 | [WIC offices and stores, Missouri](catalog/sources/mo-wic-offices.json) | Missouri Department of Health and Senior Services | Missouri | No key | Not confirmed | 2026-12-25 |
 | [ZIP Code areas for maps (ZCTAs)](catalog/sources/census-zip-code-areas.json) | U.S. Census Bureau | United States | No key | Not confirmed | 2026-12-25 |
 <!-- END GENERATED: catalog -->

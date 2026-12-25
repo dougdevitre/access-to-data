@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema.json",
+  "id": "mo-child-care-providers",
+  "name": "Licensed child care, Missouri",
+  "summary": "Missouri's lists of licensed and license-exempt child care providers, and of providers that take the state subsidy.",
+  "publisher": "Missouri Department of Elementary and Secondary Education, Office of Childhood",
+  "topics": [
+    "education",
+    "benefits"
+  ],
+  "coverage": {
+    "level": "state",
+    "places": [
+      "Missouri"
+    ]
+  },
+  "home_page": "https://dese.mo.gov/childhood/child-care/find-care",
+  "data": [
+    {
+      "label": "Page with the current lists",
+      "url": "https://dese.mo.gov/childhood/child-care/find-care",
+      "format": "Web page with downloads",
+      "note": "Read the link from this page each time, because the file's address changes with each release.",
+      "tested": null
+    },
+    {
+      "label": "Search page for families",
+      "url": "https://healthapps.dhss.mo.gov/childcaresearch/",
+      "format": "Web page",
+      "note": "The best link for a family looking for care.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Terms to be confirmed",
+    "url": "https://dese.mo.gov/childhood/child-care/find-care",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "The page states no terms."
+  },
+  "credit": {
+    "text": "Source: Missouri Department of Elementary and Secondary Education, Office of Childhood",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "not_stated",
+  "care_note": "A list cannot tell a family if a place has space, or if it is right for their child. For most projects, link to the State's Show Me Child Care Provider Search instead of copying the list. Never rate providers.",
+  "personal_data": {
+    "level": "personal",
+    "note": "Some providers work in their own homes, so the list can hold home addresses, names and phones. Do not map or copy family child care homes, and do not save who searched."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://dese.mo.gov/childhood/child-care/find-care"
+    ],
+    "note": "The page gives no dates or update schedule. The note about homes comes from earlier Access To work and the State's search page."
+  }
+}
