@@ -1,0 +1,57 @@
+{
+  "$schema": "../schema.json",
+  "id": "worldpop",
+  "name": "WorldPop population grids",
+  "summary": "Estimates of how many people live in each small square, for each year from 2015 to 2030, by age and sex, in 242 countries and territories.",
+  "publisher": "WorldPop, University of Southampton",
+  "topics": [
+    "population"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://www.worldpop.org",
+  "data": [
+    {
+      "label": "Data hub",
+      "url": "https://hub.worldpop.org",
+      "format": "GeoTIFF, by country and year",
+      "note": "Belize has its own files.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+    "url": "https://hub.worldpop.org/geodata/summary?id=80031",
+    "basis": "publisher_page",
+    "commercial_use": "yes",
+    "note": "One line on the data pages also mentions sharing changes under ODbL, which does not match CC BY 4.0. WorldPop's release notes say CC BY 4.0. Ask release@worldpop.org if it matters to you."
+  },
+  "credit": {
+    "text": "Source: WorldPop, University of Southampton, CC BY 4.0",
+    "required": true
+  },
+  "trust_level": "research_model",
+  "updates": "occasional",
+  "care_note": "These are model estimates spread from census totals, and later years are projections. A square with three people in it is not a real household. Round your numbers and use bigger areas.",
+  "personal_data": {
+    "level": "none",
+    "note": "Grid estimates by age and sex. Never use them to point to where children or older people live alone."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://hub.worldpop.org/geodata/summary?id=80031",
+      "https://data.worldpop.org/repo/prj/Global_2015_2030/R2025A/doc/Global2_Release_Statement_R2025A_v1.pdf",
+      "https://eprints.soton.ac.uk/id/eprint/515288/"
+    ],
+    "note": "All three pages were read as search excerpts. The note about Belize files comes from an earlier Access To list."
+  }
+}

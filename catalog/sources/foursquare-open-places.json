@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema.json",
+  "id": "foursquare-open-places",
+  "name": "Open Source Places (Foursquare)",
+  "summary": "More than 100 million businesses and other places around the world, with names, kinds, addresses and map points.",
+  "publisher": "Foursquare",
+  "topics": [
+    "business"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://opensource.foursquare.com/os-places/",
+  "data": [
+    {
+      "label": "How to get the data",
+      "url": "https://docs.foursquare.com/data-products/docs/access-fsq-os-places",
+      "format": "Web page. Data are Iceberg tables",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "free_login",
+    "sign_up_url": "https://docs.foursquare.com/data-products/docs/access-fsq-os-places",
+    "note": "You need a free Places Portal account and an access token. Keep the token out of web page code."
+  },
+  "license": {
+    "name": "Apache License 2.0",
+    "url": "https://docs.foursquare.com/data-products/docs/places-os-data-schema",
+    "basis": "publisher_page",
+    "commercial_use": "yes",
+    "note": "Foursquare asks for credit. Read its attribution guide before you publish."
+  },
+  "credit": {
+    "text": "Source: Foursquare Open Source Places, © Foursquare Labs, Inc., Apache License 2.0",
+    "required": true
+  },
+  "trust_level": "compiled",
+  "updates": "monthly",
+  "care_note": "Many places on the list have closed, and some of those are not marked as closed. Leave out rows with a closed date, and say \"call first\". Small towns may have few entries.",
+  "personal_data": {
+    "level": "places",
+    "note": "Business names, addresses and phones. A small business can be someone's home, so think before you map it."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://docs.foursquare.com/data-products/docs/access-fsq-os-places",
+      "https://docs.foursquare.com/data-products/docs/places-os-data-schema",
+      "https://foursquare.com/resources/blog/data/evolving-fsq-open-source-places/"
+    ],
+    "note": "All three pages were read as search excerpts."
+  }
+}

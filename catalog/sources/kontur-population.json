@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema.json",
+  "id": "kontur-population",
+  "name": "Kontur Population",
+  "summary": "A worldwide population estimate in hexagons about 400 meters wide. It blends several other sources on this list.",
+  "publisher": "Kontur, through the Humanitarian Data Exchange",
+  "topics": [
+    "population"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://data.humdata.org/dataset/kontur-population-dataset",
+  "data": [
+    {
+      "label": "Dataset page",
+      "url": "https://data.humdata.org/dataset/kontur-population-dataset",
+      "format": "GeoPackage (zipped)",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Creative Commons Attribution International (CC BY)",
+    "url": "https://data.humdata.org/dataset/kontur-population-dataset",
+    "basis": "publisher_page",
+    "commercial_use": "yes"
+  },
+  "credit": {
+    "text": "Source: Kontur Population, CC BY",
+    "required": true
+  },
+  "trust_level": "research_model",
+  "updates": "occasional",
+  "care_note": "The newest file we saw is from November 2023. It mixes other models, so agreeing with them does not prove it right. Compare it with a census.",
+  "personal_data": {
+    "level": "none",
+    "note": "Grid estimates only."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://data.humdata.org/dataset/kontur-population-dataset"
+    ],
+    "note": "Read as a stored copy with no date, so there may be a newer file. What it blends comes from an earlier Access To list."
+  }
+}

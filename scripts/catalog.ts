@@ -29,7 +29,7 @@ export interface Source {
     note?: string;
   };
   credit: { text: string; required: boolean };
-  trust_level: 'official_record' | 'official_estimate' | 'research_model' | 'community';
+  trust_level: 'official_record' | 'official_estimate' | 'research_model' | 'compiled' | 'community';
   updates: string;
   care_note: string;
   personal_data: { level: 'none' | 'places' | 'personal'; note: string };

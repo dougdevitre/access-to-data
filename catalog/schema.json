@@ -61,7 +61,7 @@
         "required": { "type": "boolean", "description": "True when the terms ask for credit. We suggest it either way." }
       }
     },
-    "trust_level": { "enum": ["official_record", "official_estimate", "research_model", "community"] },
+    "trust_level": { "enum": ["official_record", "official_estimate", "research_model", "compiled", "community"] },
     "updates": { "enum": ["live", "hourly", "daily", "weekly", "monthly", "quarterly", "yearly", "occasional", "one_time", "not_stated"] },
     "care_note": { "type": "string", "minLength": 20, "description": "The mistake a careful person could still make with this source." },
     "personal_data": {

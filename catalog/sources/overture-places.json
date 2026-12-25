@@ -1,0 +1,62 @@
+{
+  "$schema": "../schema.json",
+  "id": "overture-places",
+  "name": "Places (Overture Maps)",
+  "summary": "About 88 million places around the world, joined from Meta, Microsoft, Foursquare and other sources into one file.",
+  "publisher": "Overture Maps Foundation",
+  "topics": [
+    "business"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://docs.overturemaps.org/guides/places",
+  "data": [
+    {
+      "label": "Guide, with the newest file addresses",
+      "url": "https://docs.overturemaps.org/guides/places",
+      "format": "Web page. Files are GeoParquet",
+      "note": "Each monthly release has a new address.",
+      "tested": null
+    },
+    {
+      "label": "Release catalog",
+      "url": "https://stac.overturemaps.org",
+      "format": "STAC (JSON)",
+      "note": "Use it to find the newest release.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "CDLA Permissive 2.0 and Apache License 2.0, by row",
+    "url": "https://docs.overturemaps.org/guides/places",
+    "basis": "publisher_page",
+    "commercial_use": "yes",
+    "note": "The license depends on where each row came from. If you join it with OpenStreetMap, the joined database may need to follow OpenStreetMap's license."
+  },
+  "credit": {
+    "text": "Source: Overture Maps Foundation. Add the credits for each source from docs.overturemaps.org/attribution",
+    "required": true
+  },
+  "trust_level": "compiled",
+  "updates": "monthly",
+  "care_note": "Each place has a score for how likely it is to exist. A high score does not mean the phone, hours or name are right. Scores from different sources do not compare well.",
+  "personal_data": {
+    "level": "places",
+    "note": "Business names and addresses. Overture says it includes only places without details that identify a person."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://docs.overturemaps.org/guides/places"
+    ],
+    "note": "Read as a stored copy. We did not read the attribution page."
+  }
+}
