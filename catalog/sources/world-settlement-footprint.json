@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema.json",
+  "id": "world-settlement-footprint",
+  "name": "World Settlement Footprint 2019",
+  "summary": "A yes-or-no map of where buildings and towns were in 2019, in 10-meter squares.",
+  "publisher": "German Aerospace Center (DLR)",
+  "topics": [
+    "buildings",
+    "population"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://geoservice.dlr.de/web/maps/eoc:wsf2019",
+  "data": [
+    {
+      "label": "Download page",
+      "url": "https://download.geoservice.dlr.de/WSF2019/",
+      "format": "GeoTIFF",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+    "url": "https://geoservice.dlr.de/web/maps/eoc:wsf2019",
+    "basis": "publisher_page",
+    "commercial_use": "yes"
+  },
+  "credit": {
+    "text": "Source: WSF 2019, © DLR 2021, CC BY 4.0",
+    "required": true
+  },
+  "trust_level": "research_model",
+  "updates": "one_time",
+  "care_note": "It shows built-up land, not how many people live there. Small or spread-out homes can be missed, so a blank area may still have families in it.",
+  "personal_data": {
+    "level": "none",
+    "note": "Built-up areas only."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://geoservice.dlr.de/web/maps/eoc:wsf2019",
+      "https://geoservice.dlr.de/data-assets/twg5xsnquw84.html"
+    ],
+    "note": "Read as search excerpts."
+  }
+}

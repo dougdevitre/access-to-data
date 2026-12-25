@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema.json",
+  "id": "copernicus-emergency-maps",
+  "name": "Emergency maps (Copernicus)",
+  "summary": "Maps of floods, fires, earthquakes and storms, made within hours or days when officials ask for them.",
+  "publisher": "European Union, Copernicus Emergency Management Service",
+  "topics": [
+    "safety",
+    "flood"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://mapping.emergency.copernicus.eu",
+  "data": [
+    {
+      "label": "List of emergencies",
+      "url": "https://mapping.emergency.copernicus.eu",
+      "format": "Web page. Files are PDF, vector and GeoTIFF",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open",
+    "note": "Anyone can view and download most maps. Only approved officials can ask for a new one."
+  },
+  "license": {
+    "name": "Copernicus emergency mapping terms",
+    "url": "https://mapping.emergency.copernicus.eu/terms-and-conditions/",
+    "basis": "publisher_page",
+    "commercial_use": "conditions",
+    "note": "The terms give free access for a list of uses. We read only the start of that list, so read it yourself before business use."
+  },
+  "credit": {
+    "text": "Copernicus Emergency Management Service (© [year] European Union), [activation number]",
+    "required": true
+  },
+  "trust_level": "official_estimate",
+  "updates": "occasional",
+  "care_note": "A map shows one moment and can miss damage. No map does not mean no disaster. This is not an alert service, so follow local officials and keep 911 first.",
+  "personal_data": {
+    "level": "none",
+    "note": "Areas and damage levels. Do not single out one home."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://mapping.emergency.copernicus.eu/terms-and-conditions/",
+      "https://mapping.emergency.copernicus.eu/about/faqs/",
+      "https://emergency.copernicus.eu/mapping/node/16503"
+    ],
+    "note": "Read as search excerpts."
+  }
+}

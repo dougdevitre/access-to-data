@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema.json",
+  "id": "nasa-hls",
+  "name": "Harmonized Landsat and Sentinel-2 images",
+  "summary": "Landsat and Sentinel-2 pictures matched so they can be used together, in 30-meter squares, about every two days since 2013.",
+  "publisher": "NASA",
+  "topics": [
+    "imagery",
+    "environment"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://hls.gsfc.nasa.gov",
+  "data": [
+    {
+      "label": "Project page",
+      "url": "https://hls.gsfc.nasa.gov",
+      "format": "Web page. Files are cloud-ready GeoTIFF",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "free_login",
+    "sign_up_url": "https://urs.earthdata.nasa.gov",
+    "note": "You need a free Earthdata login."
+  },
+  "license": {
+    "name": "Creative Commons Zero (CC0), NASA data policy",
+    "url": "https://www.earthdata.nasa.gov/learn/use-data/data-use-policy",
+    "basis": "publisher_page",
+    "commercial_use": "yes",
+    "note": "NASA says data from its missions have no limits on use unless a file is marked with its own license. It asks you to cite the data."
+  },
+  "credit": {
+    "text": "Source: NASA, Harmonized Landsat and Sentinel-2 (HLS)",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "daily",
+  "care_note": "Good for watching fields, forests and water change over weeks. Clouds leave gaps, and 30 meters is too coarse for one house or one yard.",
+  "personal_data": {
+    "level": "none",
+    "note": "Too coarse to show a person or a car."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://www.earthdata.nasa.gov/learn/use-data/data-use-policy",
+      "https://www.earthdata.nasa.gov/earth-observation-data/data-use-policy"
+    ],
+    "note": "Read as search excerpts. They cover NASA data in general. Details of this dataset come from an earlier Access To list."
+  }
+}

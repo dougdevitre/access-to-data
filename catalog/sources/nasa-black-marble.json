@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema.json",
+  "id": "nasa-black-marble",
+  "name": "Night lights (NASA Black Marble)",
+  "summary": "How bright the lights are at night around the world, by day, month and year since 2012, in squares about 500 meters wide.",
+  "publisher": "NASA",
+  "topics": [
+    "imagery",
+    "population"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://www.earthdata.nasa.gov/data/projects/black-marble",
+  "data": [
+    {
+      "label": "Project page",
+      "url": "https://www.earthdata.nasa.gov/data/projects/black-marble",
+      "format": "Web page. Files are HDF5",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "free_login",
+    "sign_up_url": "https://urs.earthdata.nasa.gov",
+    "note": "You need a free Earthdata login."
+  },
+  "license": {
+    "name": "Creative Commons Zero (CC0), NASA data policy",
+    "url": "https://www.earthdata.nasa.gov/learn/use-data/data-use-policy",
+    "basis": "publisher_page",
+    "commercial_use": "yes",
+    "note": "NASA says data from its missions have no limits on use unless a file is marked with its own license. It asks you to cite the data."
+  },
+  "credit": {
+    "text": "Source: NASA, Black Marble",
+    "required": false
+  },
+  "trust_level": "official_record",
+  "updates": "daily",
+  "care_note": "Clouds, moonlight, fishing boats and gas flares change the numbers. Less light does not prove that people are poor, have left or have no power. Ask people there.",
+  "personal_data": {
+    "level": "none",
+    "note": "Too coarse to show a person or a car."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://www.earthdata.nasa.gov/learn/use-data/data-use-policy",
+      "https://www.earthdata.nasa.gov/earth-observation-data/data-use-policy"
+    ],
+    "note": "Read as search excerpts. They cover NASA data in general. Details of this dataset come from an earlier Access To list."
+  }
+}

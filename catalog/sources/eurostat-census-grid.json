@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema.json",
+  "id": "eurostat-census-grid",
+  "name": "Europe census grid 2021 (Eurostat)",
+  "summary": "How many people were counted in each square kilometer of the European Union and a few nearby countries in the 2021 census.",
+  "publisher": "Eurostat",
+  "topics": [
+    "population"
+  ],
+  "coverage": {
+    "level": "region",
+    "places": [
+      "European Union and a few nearby countries"
+    ]
+  },
+  "home_page": "https://ec.europa.eu/eurostat/web/gisco/geodata/population-distribution/population-grids",
+  "data": [
+    {
+      "label": "Download page",
+      "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/population-distribution/population-grids",
+      "format": "CSV, GeoPackage and raster (zip)",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Terms to be confirmed",
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/population-distribution",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "The download holds its own \"conditions of use\" file, which we have not read. An earlier Access To list says reuse is free with credit."
+  },
+  "credit": {
+    "text": "Source: Eurostat, Census grid 2021",
+    "required": true
+  },
+  "trust_level": "official_record",
+  "updates": "one_time",
+  "care_note": "These are counts, not a model, but numbers in nearly empty squares may be changed or hidden to protect people. Use groups of squares.",
+  "personal_data": {
+    "level": "none",
+    "note": "Group counts by square. In a square with few people, do not guess who they are."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://ec.europa.eu/eurostat/en/web/gisco/geodata/population-distribution/population-grids",
+      "https://ec.europa.eu/eurostat/web/gisco/geodata/population-distribution"
+    ],
+    "note": "Read as search excerpts."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema.json",
+  "id": "prithvi-earth-model",
+  "name": "Prithvi satellite image model (IBM and NASA)",
+  "summary": "A ready-made computer model trained on millions of satellite pictures. Developers can adapt it to map floods, crops or burned land. It is a tool, not a dataset.",
+  "publisher": "IBM, NASA and Jülich Supercomputing Centre",
+  "topics": [
+    "imagery",
+    "environment"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://huggingface.co/ibm-nasa-geospatial",
+  "data": [
+    {
+      "label": "Models on Hugging Face",
+      "url": "https://huggingface.co/ibm-nasa-geospatial",
+      "format": "Model files (PyTorch)",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Apache License 2.0",
+    "url": "https://huggingface.co/ibm-nasa-geospatial/Prithvi-EO-2.0-600M-TL/raw/main/README.md",
+    "basis": "publisher_page",
+    "commercial_use": "yes"
+  },
+  "credit": {
+    "text": "Source: Prithvi-EO-2.0, IBM and NASA, Apache License 2.0",
+    "required": true
+  },
+  "trust_level": "research_model",
+  "updates": "occasional",
+  "care_note": "It must be trained again for each task and tested in the place you care about. Have a person check its maps before anyone acts on them.",
+  "personal_data": {
+    "level": "none",
+    "note": "Model files only."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://huggingface.co/ibm-nasa-geospatial/Prithvi-EO-2.0-600M-TL/raw/main/README.md",
+      "https://arxiv.org/html/2412.02732v3"
+    ],
+    "note": "Read as search excerpts."
+  }
+}

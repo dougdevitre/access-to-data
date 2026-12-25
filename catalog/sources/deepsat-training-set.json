@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema.json",
+  "id": "deepsat-training-set",
+  "name": "DeepSat SAT-4 and SAT-6 training images",
+  "summary": "More than 900,000 tiny airplane pictures of U.S. land, sorted into groups such as trees, grassland and barren land.",
+  "publisher": "Louisiana State University and NASA Ames researchers",
+  "topics": [
+    "imagery",
+    "land"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
+  "home_page": "https://csc.lsu.edu/~saikat/deepsat/",
+  "data": [
+    {
+      "label": "Dataset page",
+      "url": "https://csc.lsu.edu/~saikat/deepsat/",
+      "format": "MATLAB files",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Terms to be confirmed",
+    "url": "https://csc.lsu.edu/~saikat/deepsat/",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "We saw no license in the parts we read. The pictures come from a U.S. government program (NAIP). An earlier Access To list says public domain."
+  },
+  "credit": {
+    "text": "Source: Basu and others (2015), DeepSat SAT-4 and SAT-6",
+    "required": false
+  },
+  "trust_level": "compiled",
+  "updates": "one_time",
+  "care_note": "Each picture is only 28 dots wide, and has no place attached. It is good for learning, not for making a map.",
+  "personal_data": {
+    "level": "none",
+    "note": "Tiny pictures of land, with no addresses."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://csc.lsu.edu/~saikat/deepsat/",
+      "https://arxiv.org/pdf/1509.03602"
+    ],
+    "note": "Read as search excerpts."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema.json",
+  "id": "esri-land-cover",
+  "name": "Yearly land cover (Esri and Impact Observatory)",
+  "summary": "What covers the land each year since 2017, such as trees, crops, water or buildings, in 10-meter squares.",
+  "publisher": "Impact Observatory, Microsoft and Esri",
+  "topics": [
+    "land",
+    "environment"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://livingatlas.arcgis.com/landcover/",
+  "data": [
+    {
+      "label": "AWS open data page, with file addresses",
+      "url": "https://registry.opendata.aws/io-lulc",
+      "format": "Web page. Files are cloud-ready GeoTIFF",
+      "note": "You do not need an AWS account.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+    "url": "https://registry.opendata.aws/io-lulc",
+    "basis": "publisher_page",
+    "commercial_use": "yes"
+  },
+  "credit": {
+    "text": "Source: Impact Observatory, Microsoft and Esri, 10m Annual Land Use Land Cover, CC BY 4.0",
+    "required": true
+  },
+  "trust_level": "research_model",
+  "updates": "yearly",
+  "care_note": "The makers say it is right a little over 75 percent of the time, so as many as one square in four can be wrong. A change between two years may be an error. Never use it to judge one person's land.",
+  "personal_data": {
+    "level": "none",
+    "note": "Land cover only."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://registry.opendata.aws/io-lulc"
+    ],
+    "note": "The page listed years up to 2024."
+  }
+}

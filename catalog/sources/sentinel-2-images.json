@@ -1,0 +1,57 @@
+{
+  "$schema": "../schema.json",
+  "id": "sentinel-2-images",
+  "name": "Sentinel-2 satellite images",
+  "summary": "Color and near-infrared pictures of the whole land surface, taken every few days since 2015, in squares 10 to 60 meters wide.",
+  "publisher": "European Union, Copernicus programme (AWS copy)",
+  "topics": [
+    "imagery",
+    "environment"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://registry.opendata.aws/sentinel-2-l2a-cogs/",
+  "data": [
+    {
+      "label": "AWS open data page, with file addresses",
+      "url": "https://registry.opendata.aws/sentinel-2-l2a-cogs/",
+      "format": "Web page. Files are cloud-ready GeoTIFF",
+      "note": "You do not need an AWS account to list the files.",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Copernicus Sentinel data license",
+    "url": "https://ads.atmosphere.copernicus.eu/licences/ec-sentinel",
+    "basis": "publisher_page",
+    "commercial_use": "yes",
+    "note": "Free, full and open access. If you change the pictures, say that your work contains modified Copernicus Sentinel data, with the year."
+  },
+  "credit": {
+    "text": "Contains modified Copernicus Sentinel data [Year]",
+    "required": true
+  },
+  "trust_level": "official_record",
+  "updates": "daily",
+  "care_note": "Clouds hide the ground, so check the cloud mask first. A 10-meter square cannot show one car or a small roof.",
+  "personal_data": {
+    "level": "none",
+    "note": "Too coarse to show a person or a car."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://ads.atmosphere.copernicus.eu/licences/ec-sentinel",
+      "https://dataspace.copernicus.eu/node/10"
+    ],
+    "note": "Read as search excerpts. The AWS details come from an earlier Access To list."
+  }
+}

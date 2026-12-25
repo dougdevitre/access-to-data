@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema.json",
+  "id": "global-building-atlas",
+  "name": "Global Building Atlas",
+  "summary": "Outlines and heights of buildings around the world, estimated by computer.",
+  "publisher": "Technical University of Munich",
+  "topics": [
+    "buildings"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://github.com/zhu-xlab/GlobalBuildingAtlas",
+  "data": [
+    {
+      "label": "Project page",
+      "url": "https://github.com/zhu-xlab/GlobalBuildingAtlas",
+      "format": "Web page. Files are GeoJSON and GeoTIFF",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "CC BY-NC 4.0 for most files, ODbL for one set",
+    "url": "https://github.com/zhu-xlab/GlobalBuildingAtlas",
+    "basis": "publisher_page",
+    "commercial_use": "no",
+    "note": "Heights, 3D models and most outlines are for non-commercial use only. One set of outlines is under ODbL, which allows business use with credit and sharing. The code is also non-commercial."
+  },
+  "credit": {
+    "text": "Source: GlobalBuildingAtlas, Technical University of Munich",
+    "required": true
+  },
+  "trust_level": "research_model",
+  "updates": "one_time",
+  "care_note": "Heights can be wrong and buildings can be missing. Mixing the two licenses in one file can cause legal trouble, so keep the sets apart.",
+  "personal_data": {
+    "level": "places",
+    "note": "Building shapes, with no names or addresses. Do not use them to pick out one family's home."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://github.com/zhu-xlab/GlobalBuildingAtlas"
+    ],
+    "note": "Read as a stored copy from December 2026."
+  }
+}

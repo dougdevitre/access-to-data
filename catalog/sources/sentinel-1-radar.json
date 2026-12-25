@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema.json",
+  "id": "sentinel-1-radar",
+  "name": "Sentinel-1 radar images (corrected copy)",
+  "summary": "Radar pictures that see through clouds and at night, since 2014. Useful for floods in the rainy season.",
+  "publisher": "European Union, Copernicus programme (Microsoft Planetary Computer copy)",
+  "topics": [
+    "imagery",
+    "flood"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc",
+  "data": [
+    {
+      "label": "Dataset page",
+      "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc",
+      "format": "Web page. Files are cloud-ready GeoTIFF",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "free_login",
+    "sign_up_url": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc",
+    "note": "You need an account to get access tokens. Keep them out of web page code."
+  },
+  "license": {
+    "name": "Terms to be confirmed",
+    "url": "https://ads.atmosphere.copernicus.eu/licences/ec-sentinel",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "The original radar data are free and open under the Copernicus Sentinel license. We did not read the terms for this corrected copy."
+  },
+  "credit": {
+    "text": "Contains modified Copernicus Sentinel data [Year]",
+    "required": true
+  },
+  "trust_level": "official_record",
+  "updates": "daily",
+  "care_note": "Radar is hard to read. Wet fields, calm water and smooth roads can all look like floods. Do not tell people an area is flooded or safe from radar alone.",
+  "personal_data": {
+    "level": "none",
+    "note": "Too coarse to show a person or a car."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://ads.atmosphere.copernicus.eu/licences/ec-sentinel",
+      "https://dataspace.copernicus.eu/node/10"
+    ],
+    "note": "Read as search excerpts. The dataset page was not opened. What it holds and how to sign in come from an earlier Access To list."
+  }
+}

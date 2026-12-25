@@ -1,0 +1,57 @@
+{
+  "$schema": "../schema.json",
+  "id": "dynamic-world",
+  "name": "Dynamic World land cover (Google and WRI)",
+  "summary": "Land cover from each new Sentinel-2 picture since 2015, with how sure the computer is about each 10-meter square.",
+  "publisher": "Google and World Resources Institute",
+  "topics": [
+    "land",
+    "environment"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://dynamicworld.app",
+  "data": [
+    {
+      "label": "Earth Engine page",
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1",
+      "format": "Earth Engine collection",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "free_login",
+    "sign_up_url": "https://earthengine.google.com",
+    "note": "You need a Google Earth Engine account for large downloads."
+  },
+  "license": {
+    "name": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+    "url": "https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1",
+    "basis": "publisher_page",
+    "commercial_use": "conditions",
+    "note": "The data may be used for business with credit. But Google Earth Engine, the main way to get it, needs a paid license for business use."
+  },
+  "credit": {
+    "text": "This dataset is produced for the Dynamic World Project by Google in partnership with National Geographic Society and the World Resources Institute. Contains modified Copernicus Sentinel data [2015 to present]",
+    "required": true
+  },
+  "trust_level": "research_model",
+  "updates": "daily",
+  "care_note": "Each picture is judged alone, so a wet or bare field can look like something else for a week. Combine many dates, and leave out squares where the score is low.",
+  "personal_data": {
+    "level": "none",
+    "note": "Land cover only."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1"
+    ],
+    "note": "Read as search excerpts. The Earth Engine license rule comes from an earlier Access To list."
+  }
+}

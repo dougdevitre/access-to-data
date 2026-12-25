@@ -1,7 +1,7 @@
 {
   "name": "Access to Data catalog",
   "note": "Each dataset keeps its publisher's own license. Read it before you use the data.",
-  "count": 52,
+  "count": 76,
   "sources": [
     {
       "id": "allen-coral-atlas",
@@ -520,6 +520,118 @@
       }
     },
     {
+      "id": "copernicus-emergency-maps",
+      "name": "Emergency maps (Copernicus)",
+      "summary": "Maps of floods, fires, earthquakes and storms, made within hours or days when officials ask for them.",
+      "publisher": "European Union, Copernicus Emergency Management Service",
+      "topics": [
+        "safety",
+        "flood"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://mapping.emergency.copernicus.eu",
+      "data": [
+        {
+          "label": "List of emergencies",
+          "url": "https://mapping.emergency.copernicus.eu",
+          "format": "Web page. Files are PDF, vector and GeoTIFF",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open",
+        "note": "Anyone can view and download most maps. Only approved officials can ask for a new one."
+      },
+      "license": {
+        "name": "Copernicus emergency mapping terms",
+        "url": "https://mapping.emergency.copernicus.eu/terms-and-conditions/",
+        "basis": "publisher_page",
+        "commercial_use": "conditions",
+        "note": "The terms give free access for a list of uses. We read only the start of that list, so read it yourself before business use."
+      },
+      "credit": {
+        "text": "Copernicus Emergency Management Service (© [year] European Union), [activation number]",
+        "required": true
+      },
+      "trust_level": "official_estimate",
+      "updates": "occasional",
+      "care_note": "A map shows one moment and can miss damage. No map does not mean no disaster. This is not an alert service, so follow local officials and keep 911 first.",
+      "personal_data": {
+        "level": "none",
+        "note": "Areas and damage levels. Do not single out one home."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://mapping.emergency.copernicus.eu/terms-and-conditions/",
+          "https://mapping.emergency.copernicus.eu/about/faqs/",
+          "https://emergency.copernicus.eu/mapping/node/16503"
+        ],
+        "note": "Read as search excerpts."
+      }
+    },
+    {
+      "id": "deepsat-training-set",
+      "name": "DeepSat SAT-4 and SAT-6 training images",
+      "summary": "More than 900,000 tiny airplane pictures of U.S. land, sorted into groups such as trees, grassland and barren land.",
+      "publisher": "Louisiana State University and NASA Ames researchers",
+      "topics": [
+        "imagery",
+        "land"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "United States"
+        ]
+      },
+      "home_page": "https://csc.lsu.edu/~saikat/deepsat/",
+      "data": [
+        {
+          "label": "Dataset page",
+          "url": "https://csc.lsu.edu/~saikat/deepsat/",
+          "format": "MATLAB files",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed",
+        "url": "https://csc.lsu.edu/~saikat/deepsat/",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "We saw no license in the parts we read. The pictures come from a U.S. government program (NAIP). An earlier Access To list says public domain."
+      },
+      "credit": {
+        "text": "Source: Basu and others (2015), DeepSat SAT-4 and SAT-6",
+        "required": false
+      },
+      "trust_level": "compiled",
+      "updates": "one_time",
+      "care_note": "Each picture is only 28 dots wide, and has no place attached. It is good for learning, not for making a map.",
+      "personal_data": {
+        "level": "none",
+        "note": "Tiny pictures of land, with no addresses."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://csc.lsu.edu/~saikat/deepsat/",
+          "https://arxiv.org/pdf/1509.03602"
+        ],
+        "note": "Read as search excerpts."
+      }
+    },
+    {
       "id": "doe-charging-stations",
       "name": "Electric car charging and other fuel stations",
       "summary": "Public stations for electric cars and other alternative fuels, with plug types, hours and who can use them.",
@@ -581,6 +693,118 @@
           "https://catalog.data.gov/dataset/alternative-fueling-stations1"
         ],
         "note": "The first page is a stored copy. The second was read as a search excerpt. It says the data are updated daily."
+      }
+    },
+    {
+      "id": "dstl-image-labels",
+      "name": "DSTL satellite image labels (Kaggle)",
+      "summary": "A small set of detailed satellite pictures with labels for buildings, roads, crops, water and vehicles, made for a 2016 to 2017 contest.",
+      "publisher": "UK Defence Science and Technology Laboratory, on Kaggle",
+      "topics": [
+        "imagery"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://www.kaggle.com/c/dstl-satellite-imagery-feature-detection",
+      "data": [
+        {
+          "label": "Contest page",
+          "url": "https://www.kaggle.com/c/dstl-satellite-imagery-feature-detection",
+          "format": "Web page. Files are GeoTIFF and CSV",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "free_login",
+        "sign_up_url": "https://www.kaggle.com/c/dstl-satellite-imagery-feature-detection",
+        "note": "You need a Kaggle account and must accept the contest rules."
+      },
+      "license": {
+        "name": "Terms to be confirmed",
+        "url": "https://www.kaggle.com/c/dstl-satellite-imagery-feature-detection",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "We could not find a license, and neither could a developer who asked on a public forum. The pictures belong to a satellite company. Read the contest rules first."
+      },
+      "credit": {
+        "text": "Source: Defence Science and Technology Laboratory (Dstl) and DigitalGlobe, through Kaggle",
+        "required": false
+      },
+      "trust_level": "compiled",
+      "updates": "one_time",
+      "care_note": "A tool trained on one small area often fails somewhere else. Only use it to learn, and only if the rules let you.",
+      "personal_data": {
+        "level": "none",
+        "note": "Pictures of land and vehicles from above. Do not try to identify anyone."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://community.drivendata.org/t/official-pre-trained-models-external-data-thread/4003",
+          "https://gov.uk/government/news/dstls-kaggle-competition-has-been-a-great-success"
+        ],
+        "note": "Read as search excerpts. The contest page was not opened."
+      }
+    },
+    {
+      "id": "dynamic-world",
+      "name": "Dynamic World land cover (Google and WRI)",
+      "summary": "Land cover from each new Sentinel-2 picture since 2015, with how sure the computer is about each 10-meter square.",
+      "publisher": "Google and World Resources Institute",
+      "topics": [
+        "land",
+        "environment"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://dynamicworld.app",
+      "data": [
+        {
+          "label": "Earth Engine page",
+          "url": "https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1",
+          "format": "Earth Engine collection",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "free_login",
+        "sign_up_url": "https://earthengine.google.com",
+        "note": "You need a Google Earth Engine account for large downloads."
+      },
+      "license": {
+        "name": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+        "url": "https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1",
+        "basis": "publisher_page",
+        "commercial_use": "conditions",
+        "note": "The data may be used for business with credit. But Google Earth Engine, the main way to get it, needs a paid license for business use."
+      },
+      "credit": {
+        "text": "This dataset is produced for the Dynamic World Project by Google in partnership with National Geographic Society and the World Resources Institute. Contains modified Copernicus Sentinel data [2015 to present]",
+        "required": true
+      },
+      "trust_level": "research_model",
+      "updates": "daily",
+      "care_note": "Each picture is judged alone, so a wet or bare field can look like something else for a week. Combine many dates, and leave out squares where the score is low.",
+      "personal_data": {
+        "level": "none",
+        "note": "Land cover only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1"
+        ],
+        "note": "Read as search excerpts. The Earth Engine license rule comes from an earlier Access To list."
       }
     },
     {
@@ -812,6 +1036,168 @@
           "https://www.epa.gov/enviro/envirofacts-model"
         ],
         "note": "The first page is a stored copy. The second was read as a search excerpt. The file address and the note about contacts come from earlier Access To work."
+      }
+    },
+    {
+      "id": "esa-worldcover",
+      "name": "WorldCover land cover (European Space Agency)",
+      "summary": "What covers the land in 2020 and in 2021, such as trees, crops, water, wetland or mangroves, in 10-meter squares.",
+      "publisher": "European Space Agency and VITO",
+      "topics": [
+        "land",
+        "environment"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://esa-worldcover.org",
+      "data": [
+        {
+          "label": "Data access page",
+          "url": "https://esa-worldcover.org/en/data-access",
+          "format": "Web page. Files are cloud-ready GeoTIFF",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed",
+        "url": "https://esa-worldcover.org/",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "The home page does not show the license. An earlier Access To list says CC BY 4.0, and that using it in advertising needs approval from the European Space Agency."
+      },
+      "credit": {
+        "text": "Source: ESA WorldCover project, © VITO",
+        "required": true
+      },
+      "trust_level": "research_model",
+      "updates": "one_time",
+      "care_note": "The two maps were made in different ways, so a difference between 2020 and 2021 may not be a real change. Do not use the pair to measure loss.",
+      "personal_data": {
+        "level": "none",
+        "note": "Land cover only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://esa-worldcover.org/"
+        ],
+        "note": "The caution about comparing the two years was not on the page we read."
+      }
+    },
+    {
+      "id": "esri-land-cover",
+      "name": "Yearly land cover (Esri and Impact Observatory)",
+      "summary": "What covers the land each year since 2017, such as trees, crops, water or buildings, in 10-meter squares.",
+      "publisher": "Impact Observatory, Microsoft and Esri",
+      "topics": [
+        "land",
+        "environment"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://livingatlas.arcgis.com/landcover/",
+      "data": [
+        {
+          "label": "AWS open data page, with file addresses",
+          "url": "https://registry.opendata.aws/io-lulc",
+          "format": "Web page. Files are cloud-ready GeoTIFF",
+          "note": "You do not need an AWS account.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+        "url": "https://registry.opendata.aws/io-lulc",
+        "basis": "publisher_page",
+        "commercial_use": "yes"
+      },
+      "credit": {
+        "text": "Source: Impact Observatory, Microsoft and Esri, 10m Annual Land Use Land Cover, CC BY 4.0",
+        "required": true
+      },
+      "trust_level": "research_model",
+      "updates": "yearly",
+      "care_note": "The makers say it is right a little over 75 percent of the time, so as many as one square in four can be wrong. A change between two years may be an error. Never use it to judge one person's land.",
+      "personal_data": {
+        "level": "none",
+        "note": "Land cover only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://registry.opendata.aws/io-lulc"
+        ],
+        "note": "The page listed years up to 2024."
+      }
+    },
+    {
+      "id": "eurostat-census-grid",
+      "name": "Europe census grid 2021 (Eurostat)",
+      "summary": "How many people were counted in each square kilometer of the European Union and a few nearby countries in the 2021 census.",
+      "publisher": "Eurostat",
+      "topics": [
+        "population"
+      ],
+      "coverage": {
+        "level": "region",
+        "places": [
+          "European Union and a few nearby countries"
+        ]
+      },
+      "home_page": "https://ec.europa.eu/eurostat/web/gisco/geodata/population-distribution/population-grids",
+      "data": [
+        {
+          "label": "Download page",
+          "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/population-distribution/population-grids",
+          "format": "CSV, GeoPackage and raster (zip)",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed",
+        "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/population-distribution",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "The download holds its own \"conditions of use\" file, which we have not read. An earlier Access To list says reuse is free with credit."
+      },
+      "credit": {
+        "text": "Source: Eurostat, Census grid 2021",
+        "required": true
+      },
+      "trust_level": "official_record",
+      "updates": "one_time",
+      "care_note": "These are counts, not a model, but numbers in nearly empty squares may be changed or hidden to protect people. Use groups of squares.",
+      "personal_data": {
+        "level": "none",
+        "note": "Group counts by square. In a square with few people, do not guess who they are."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://ec.europa.eu/eurostat/en/web/gisco/geodata/population-distribution/population-grids",
+          "https://ec.europa.eu/eurostat/web/gisco/geodata/population-distribution"
+        ],
+        "note": "Read as search excerpts."
       }
     },
     {
@@ -1266,6 +1652,113 @@
           "https://www.gebco.net/data_and_products/gridded_bathymetry_data/"
         ],
         "note": "Both pages were read as search excerpts. The 2026 grid came out on April 23, 2026."
+      }
+    },
+    {
+      "id": "global-building-atlas",
+      "name": "Global Building Atlas",
+      "summary": "Outlines and heights of buildings around the world, estimated by computer.",
+      "publisher": "Technical University of Munich",
+      "topics": [
+        "buildings"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://github.com/zhu-xlab/GlobalBuildingAtlas",
+      "data": [
+        {
+          "label": "Project page",
+          "url": "https://github.com/zhu-xlab/GlobalBuildingAtlas",
+          "format": "Web page. Files are GeoJSON and GeoTIFF",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "CC BY-NC 4.0 for most files, ODbL for one set",
+        "url": "https://github.com/zhu-xlab/GlobalBuildingAtlas",
+        "basis": "publisher_page",
+        "commercial_use": "no",
+        "note": "Heights, 3D models and most outlines are for non-commercial use only. One set of outlines is under ODbL, which allows business use with credit and sharing. The code is also non-commercial."
+      },
+      "credit": {
+        "text": "Source: GlobalBuildingAtlas, Technical University of Munich",
+        "required": true
+      },
+      "trust_level": "research_model",
+      "updates": "one_time",
+      "care_note": "Heights can be wrong and buildings can be missing. Mixing the two licenses in one file can cause legal trouble, so keep the sets apart.",
+      "personal_data": {
+        "level": "places",
+        "note": "Building shapes, with no names or addresses. Do not use them to pick out one family's home."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://github.com/zhu-xlab/GlobalBuildingAtlas"
+        ],
+        "note": "Read as a stored copy from December 2026."
+      }
+    },
+    {
+      "id": "global-forest-watch",
+      "name": "Tree cover loss (Global Forest Watch)",
+      "summary": "Where trees taller than 5 meters were lost each year from 2001 to 2025, in 30-meter squares.",
+      "publisher": "University of Maryland and World Resources Institute",
+      "topics": [
+        "environment",
+        "land"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://www.globalforestwatch.org",
+      "data": [
+        {
+          "label": "Dataset page (API)",
+          "url": "https://data-api.globalforestwatch.org/dataset/umd_tree_cover_loss",
+          "format": "JSON",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+        "url": "https://data-api.globalforestwatch.org/dataset/umd_tree_cover_loss",
+        "basis": "publisher_page",
+        "commercial_use": "yes"
+      },
+      "credit": {
+        "text": "Source: Hansen/UMD/Google/USGS/NASA, accessed through Global Forest Watch",
+        "required": true
+      },
+      "trust_level": "research_model",
+      "updates": "yearly",
+      "care_note": "Loss is not the same as deforestation. It also counts fires, storms and planted trees that are cut and grow back. The method changed over the years, so be careful with long trends. Do not accuse a landowner.",
+      "personal_data": {
+        "level": "none",
+        "note": "Tree cover only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://data-api.globalforestwatch.org/dataset/umd_tree_cover_loss",
+          "https://www.globalforestwatch.org/blog/data-and-tools/2025-tree-cover-loss-data-explained/"
+        ],
+        "note": "Read as search excerpts."
       }
     },
     {
@@ -1800,6 +2293,115 @@
       }
     },
     {
+      "id": "landcover-ai-training-set",
+      "name": "LandCover.ai training images",
+      "summary": "Airplane pictures of rural Poland with buildings, woods, water and roads marked by hand, for training computer models.",
+      "publisher": "Linux Polska and University of Warsaw researchers",
+      "topics": [
+        "imagery",
+        "land",
+        "buildings"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "Poland"
+        ]
+      },
+      "home_page": "https://landcover.ai.linuxpolska.com/",
+      "data": [
+        {
+          "label": "Dataset page",
+          "url": "https://landcover.ai.linuxpolska.com/",
+          "format": "GeoTIFF (zip)",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://landcover.ai.linuxpolska.com/",
+        "basis": "publisher_page",
+        "commercial_use": "no",
+        "note": "Non-commercial use only, with credit. If you change it, share it under the same license."
+      },
+      "credit": {
+        "text": "Source: Boguszewski and others (2021), LandCover.ai, CC BY-NC-SA 4.0",
+        "required": true
+      },
+      "trust_level": "compiled",
+      "updates": "one_time",
+      "care_note": "It shows farmland in one country, so a model trained on it may fail in a city or in another climate.",
+      "personal_data": {
+        "level": "none",
+        "note": "Pictures of rural land from above. Do not try to identify a home."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://landcover.ai.linuxpolska.com/",
+          "https://arxiv.org/pdf/2005.02264.pdf"
+        ],
+        "note": "Read as search excerpts."
+      }
+    },
+    {
+      "id": "maxar-open-data",
+      "name": "Disaster images (Maxar Open Data)",
+      "summary": "Very clear satellite pictures from before and after major disasters, shared to help with rescue and recovery.",
+      "publisher": "Maxar",
+      "topics": [
+        "safety",
+        "imagery"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://www.maxar.com/open-data",
+      "data": [
+        {
+          "label": "AWS open data page, with file addresses",
+          "url": "https://registry.opendata.aws/maxar-open-data",
+          "format": "Web page. Files are cloud-ready GeoTIFF",
+          "note": "You do not need an AWS account.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0)",
+        "url": "https://registry.opendata.aws/maxar-open-data",
+        "basis": "official_listing",
+        "commercial_use": "no"
+      },
+      "credit": {
+        "text": "Source: Maxar Open Data Program, CC BY-NC 4.0",
+        "required": true
+      },
+      "trust_level": "official_record",
+      "updates": "occasional",
+      "care_note": "It covers only some disasters. A picture can be hours or days old, so do not use it to send people into an area. Follow local emergency officials, and keep 911 first.",
+      "personal_data": {
+        "level": "places",
+        "note": "Clear enough to show homes, cars and yards after a disaster. Do not point out one family's home."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://registry.opendata.aws/maxar-open-data"
+        ]
+      }
+    },
+    {
       "id": "meta-canopy-height",
       "name": "Tree height maps (Meta and World Resources Institute)",
       "summary": "How tall trees are, about one meter at a time, estimated by computer from satellite images of the whole world.",
@@ -2213,6 +2815,234 @@
           "https://mo.gov/data-policy"
         ],
         "note": "The first two pages were read as search excerpts. A 2020 date appears on the store layer, so check how current it is."
+      }
+    },
+    {
+      "id": "nasa-black-marble",
+      "name": "Night lights (NASA Black Marble)",
+      "summary": "How bright the lights are at night around the world, by day, month and year since 2012, in squares about 500 meters wide.",
+      "publisher": "NASA",
+      "topics": [
+        "imagery",
+        "population"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://www.earthdata.nasa.gov/data/projects/black-marble",
+      "data": [
+        {
+          "label": "Project page",
+          "url": "https://www.earthdata.nasa.gov/data/projects/black-marble",
+          "format": "Web page. Files are HDF5",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "free_login",
+        "sign_up_url": "https://urs.earthdata.nasa.gov",
+        "note": "You need a free Earthdata login."
+      },
+      "license": {
+        "name": "Creative Commons Zero (CC0), NASA data policy",
+        "url": "https://www.earthdata.nasa.gov/learn/use-data/data-use-policy",
+        "basis": "publisher_page",
+        "commercial_use": "yes",
+        "note": "NASA says data from its missions have no limits on use unless a file is marked with its own license. It asks you to cite the data."
+      },
+      "credit": {
+        "text": "Source: NASA, Black Marble",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "daily",
+      "care_note": "Clouds, moonlight, fishing boats and gas flares change the numbers. Less light does not prove that people are poor, have left or have no power. Ask people there.",
+      "personal_data": {
+        "level": "none",
+        "note": "Too coarse to show a person or a car."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.earthdata.nasa.gov/learn/use-data/data-use-policy",
+          "https://www.earthdata.nasa.gov/earth-observation-data/data-use-policy"
+        ],
+        "note": "Read as search excerpts. They cover NASA data in general. Details of this dataset come from an earlier Access To list."
+      }
+    },
+    {
+      "id": "nasa-hls",
+      "name": "Harmonized Landsat and Sentinel-2 images",
+      "summary": "Landsat and Sentinel-2 pictures matched so they can be used together, in 30-meter squares, about every two days since 2013.",
+      "publisher": "NASA",
+      "topics": [
+        "imagery",
+        "environment"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://hls.gsfc.nasa.gov",
+      "data": [
+        {
+          "label": "Project page",
+          "url": "https://hls.gsfc.nasa.gov",
+          "format": "Web page. Files are cloud-ready GeoTIFF",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "free_login",
+        "sign_up_url": "https://urs.earthdata.nasa.gov",
+        "note": "You need a free Earthdata login."
+      },
+      "license": {
+        "name": "Creative Commons Zero (CC0), NASA data policy",
+        "url": "https://www.earthdata.nasa.gov/learn/use-data/data-use-policy",
+        "basis": "publisher_page",
+        "commercial_use": "yes",
+        "note": "NASA says data from its missions have no limits on use unless a file is marked with its own license. It asks you to cite the data."
+      },
+      "credit": {
+        "text": "Source: NASA, Harmonized Landsat and Sentinel-2 (HLS)",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "daily",
+      "care_note": "Good for watching fields, forests and water change over weeks. Clouds leave gaps, and 30 meters is too coarse for one house or one yard.",
+      "personal_data": {
+        "level": "none",
+        "note": "Too coarse to show a person or a car."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.earthdata.nasa.gov/learn/use-data/data-use-policy",
+          "https://www.earthdata.nasa.gov/earth-observation-data/data-use-policy"
+        ],
+        "note": "Read as search excerpts. They cover NASA data in general. Details of this dataset come from an earlier Access To list."
+      }
+    },
+    {
+      "id": "nasa-modis-land",
+      "name": "Daily land measures (MODIS)",
+      "summary": "Plant growth, fires, snow and more for the whole world since 2000, in squares from 250 meters to 1 kilometer wide.",
+      "publisher": "NASA",
+      "topics": [
+        "environment",
+        "imagery"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://modis.gsfc.nasa.gov/data/dataprod/",
+      "data": [
+        {
+          "label": "List of products",
+          "url": "https://modis.gsfc.nasa.gov/data/dataprod/",
+          "format": "Web page. Files are HDF",
+          "note": "Use version 6.1. Version 6.0 was retired in 2023.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "free_login",
+        "sign_up_url": "https://urs.earthdata.nasa.gov",
+        "note": "You need a free Earthdata login."
+      },
+      "license": {
+        "name": "Creative Commons Zero (CC0), NASA data policy",
+        "url": "https://www.earthdata.nasa.gov/learn/use-data/data-use-policy",
+        "basis": "publisher_page",
+        "commercial_use": "yes",
+        "note": "NASA says data from its missions have no limits on use unless a file is marked with its own license. It asks you to cite the data."
+      },
+      "credit": {
+        "text": "Source: NASA, MODIS land products",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "daily",
+      "care_note": "A fire dot marks the middle of a square up to 1 kilometer wide, not the exact place. Never use it as a fire warning. Point people to local alerts and keep 911 first.",
+      "personal_data": {
+        "level": "none",
+        "note": "Too coarse to show a person or a car."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.earthdata.nasa.gov/learn/use-data/data-use-policy",
+          "https://modaps.modaps.eosdis.nasa.gov/services/faq/LAADS_Data-Use_Citation_Policies.pdf"
+        ],
+        "note": "Read as search excerpts. They cover NASA data in general. Details of this dataset come from an earlier Access To list."
+      }
+    },
+    {
+      "id": "nasa-srtm-elevation",
+      "name": "Land height (SRTM)",
+      "summary": "Height of the land and what stood on it in February 2000, in squares about 30 meters wide.",
+      "publisher": "NASA and U.S. Geological Survey",
+      "topics": [
+        "land"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://doi.org/10.5067/MEASURES/SRTM/SRTMGL1.003",
+      "data": [
+        {
+          "label": "Dataset page",
+          "url": "https://doi.org/10.5067/MEASURES/SRTM/SRTMGL1.003",
+          "format": "Web page. Files are HGT",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "free_login",
+        "sign_up_url": "https://urs.earthdata.nasa.gov",
+        "note": "You need a free Earthdata login."
+      },
+      "license": {
+        "name": "Creative Commons Zero (CC0), NASA data policy",
+        "url": "https://www.earthdata.nasa.gov/learn/use-data/data-use-policy",
+        "basis": "publisher_page",
+        "commercial_use": "yes",
+        "note": "NASA says data from its missions have no limits on use unless a file is marked with its own license. It asks you to cite the data."
+      },
+      "credit": {
+        "text": "Source: NASA, Shuttle Radar Topography Mission (SRTM)",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "one_time",
+      "care_note": "The heights are from 2000 and include trees and buildings. The Copernicus land height source in this list is newer and is usually the better pick.",
+      "personal_data": {
+        "level": "none",
+        "note": "Land heights only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://www.earthdata.nasa.gov/learn/use-data/data-use-policy",
+          "https://www.earthdata.nasa.gov/earth-observation-data/data-use-policy"
+        ],
+        "note": "Read as search excerpts. They cover NASA data in general. Details of this dataset come from an earlier Access To list."
       }
     },
     {
@@ -2686,6 +3516,344 @@
       }
     },
     {
+      "id": "prithvi-earth-model",
+      "name": "Prithvi satellite image model (IBM and NASA)",
+      "summary": "A ready-made computer model trained on millions of satellite pictures. Developers can adapt it to map floods, crops or burned land. It is a tool, not a dataset.",
+      "publisher": "IBM, NASA and Jülich Supercomputing Centre",
+      "topics": [
+        "imagery",
+        "environment"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://huggingface.co/ibm-nasa-geospatial",
+      "data": [
+        {
+          "label": "Models on Hugging Face",
+          "url": "https://huggingface.co/ibm-nasa-geospatial",
+          "format": "Model files (PyTorch)",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Apache License 2.0",
+        "url": "https://huggingface.co/ibm-nasa-geospatial/Prithvi-EO-2.0-600M-TL/raw/main/README.md",
+        "basis": "publisher_page",
+        "commercial_use": "yes"
+      },
+      "credit": {
+        "text": "Source: Prithvi-EO-2.0, IBM and NASA, Apache License 2.0",
+        "required": true
+      },
+      "trust_level": "research_model",
+      "updates": "occasional",
+      "care_note": "It must be trained again for each task and tested in the place you care about. Have a person check its maps before anyone acts on them.",
+      "personal_data": {
+        "level": "none",
+        "note": "Model files only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://huggingface.co/ibm-nasa-geospatial/Prithvi-EO-2.0-600M-TL/raw/main/README.md",
+          "https://arxiv.org/html/2412.02732v3"
+        ],
+        "note": "Read as search excerpts."
+      }
+    },
+    {
+      "id": "scotland-lidar",
+      "name": "Laser height maps, Scotland (LiDAR)",
+      "summary": "Very detailed heights of land, trees and buildings for parts of Scotland, collected in phases since 2011.",
+      "publisher": "Scottish Government",
+      "topics": [
+        "land",
+        "buildings"
+      ],
+      "coverage": {
+        "level": "country",
+        "places": [
+          "Scotland"
+        ]
+      },
+      "home_page": "https://remotesensingdata.gov.scot",
+      "data": [
+        {
+          "label": "Data portal",
+          "url": "https://remotesensingdata.gov.scot",
+          "format": "Web page. Files are LAS and GeoTIFF",
+          "tested": null
+        },
+        {
+          "label": "AWS open data page",
+          "url": "https://registry.opendata.aws/scottish-lidar/",
+          "format": "Web page",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Open Government Licence v3, with one exception",
+        "url": "https://registry.opendata.aws/scottish-lidar/",
+        "basis": "official_listing",
+        "commercial_use": "conditions",
+        "note": "Everything is under this license except the phase 2 LAZ files, which are for non-commercial use. It asks for credit, and some phases have their own credit line."
+      },
+      "credit": {
+        "text": "© Crown copyright, Scottish Government. Check the credit line for the phase you use",
+        "required": true
+      },
+      "trust_level": "official_record",
+      "updates": "occasional",
+      "care_note": "It does not cover all of Scotland, and each phase has its own date. The surface maps include roofs and trees, so pick the terrain version for bare ground.",
+      "personal_data": {
+        "level": "none",
+        "note": "Heights only. Detailed enough to show one home, so do not single out a household."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://registry.opendata.aws/scottish-lidar/",
+          "https://spatialdata.gov.scot/geonetwork/srv/api/records/92367c84-74d3-4426-8b0f-6f4a8096f593",
+          "https://data.gov.uk/dataset/75fc7ede-9faa-4129-a43b-121e87290754/lidar-for-scotland-phase-1-las"
+        ],
+        "note": "Read as search excerpts."
+      }
+    },
+    {
+      "id": "sen12ms-training-set",
+      "name": "SEN12MS training images",
+      "summary": "180,662 matched sets of radar pictures, color pictures and land cover maps from around the world, for training computer models.",
+      "publisher": "Technical University of Munich",
+      "topics": [
+        "imagery",
+        "land"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://mediatum.ub.tum.de/1474000",
+      "data": [
+        {
+          "label": "Dataset page",
+          "url": "https://mediatum.ub.tum.de/1474000",
+          "format": "GeoTIFF patches (about 421 GB)",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed",
+        "url": "https://mediatum.ub.tum.de/1474000",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "We could not find the license in the parts we read."
+      },
+      "credit": {
+        "text": "Source: Schmitt, Hughes, Qiu and Zhu (2019), SEN12MS",
+        "required": true
+      },
+      "trust_level": "compiled",
+      "updates": "one_time",
+      "care_note": "The land cover labels come from a much coarser map, so many are wrong at this scale. Do not use them as the truth when you test a model.",
+      "personal_data": {
+        "level": "none",
+        "note": "Too coarse to show a person or a car."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://mediatum.ub.tum.de/1474000",
+          "https://arxiv.org/pdf/1906.07789"
+        ],
+        "note": "Read as search excerpts."
+      }
+    },
+    {
+      "id": "sen1floods11",
+      "name": "Sen1Floods11 flood training images",
+      "summary": "Radar pictures of 11 floods around the world, with flood water marked, for training computer models.",
+      "publisher": "Cloud to Street",
+      "topics": [
+        "flood",
+        "imagery"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://github.com/cloudtostreet/Sen1Floods11",
+      "data": [
+        {
+          "label": "Project page",
+          "url": "https://github.com/cloudtostreet/Sen1Floods11",
+          "format": "Web page. Files are GeoTIFF (about 14 GB)",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Terms to be confirmed",
+        "url": "https://github.com/cloudtostreet/Sen1Floods11",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "The project page states no license."
+      },
+      "credit": {
+        "text": "Source: Bonafilia and others (2020), Sen1Floods11",
+        "required": true
+      },
+      "trust_level": "compiled",
+      "updates": "one_time",
+      "care_note": "Eleven floods cannot teach a model about every place. Do not use a model trained on it to warn people or to say an area is dry.",
+      "personal_data": {
+        "level": "none",
+        "note": "Too coarse to show a person or a car."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://github.com/cloudtostreet/Sen1Floods11"
+        ],
+        "note": "Read as a stored copy. The number of floods comes from an earlier Access To list."
+      }
+    },
+    {
+      "id": "sentinel-1-radar",
+      "name": "Sentinel-1 radar images (corrected copy)",
+      "summary": "Radar pictures that see through clouds and at night, since 2014. Useful for floods in the rainy season.",
+      "publisher": "European Union, Copernicus programme (Microsoft Planetary Computer copy)",
+      "topics": [
+        "imagery",
+        "flood"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc",
+      "data": [
+        {
+          "label": "Dataset page",
+          "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc",
+          "format": "Web page. Files are cloud-ready GeoTIFF",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "free_login",
+        "sign_up_url": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc",
+        "note": "You need an account to get access tokens. Keep them out of web page code."
+      },
+      "license": {
+        "name": "Terms to be confirmed",
+        "url": "https://ads.atmosphere.copernicus.eu/licences/ec-sentinel",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "The original radar data are free and open under the Copernicus Sentinel license. We did not read the terms for this corrected copy."
+      },
+      "credit": {
+        "text": "Contains modified Copernicus Sentinel data [Year]",
+        "required": true
+      },
+      "trust_level": "official_record",
+      "updates": "daily",
+      "care_note": "Radar is hard to read. Wet fields, calm water and smooth roads can all look like floods. Do not tell people an area is flooded or safe from radar alone.",
+      "personal_data": {
+        "level": "none",
+        "note": "Too coarse to show a person or a car."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://ads.atmosphere.copernicus.eu/licences/ec-sentinel",
+          "https://dataspace.copernicus.eu/node/10"
+        ],
+        "note": "Read as search excerpts. The dataset page was not opened. What it holds and how to sign in come from an earlier Access To list."
+      }
+    },
+    {
+      "id": "sentinel-2-images",
+      "name": "Sentinel-2 satellite images",
+      "summary": "Color and near-infrared pictures of the whole land surface, taken every few days since 2015, in squares 10 to 60 meters wide.",
+      "publisher": "European Union, Copernicus programme (AWS copy)",
+      "topics": [
+        "imagery",
+        "environment"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://registry.opendata.aws/sentinel-2-l2a-cogs/",
+      "data": [
+        {
+          "label": "AWS open data page, with file addresses",
+          "url": "https://registry.opendata.aws/sentinel-2-l2a-cogs/",
+          "format": "Web page. Files are cloud-ready GeoTIFF",
+          "note": "You do not need an AWS account to list the files.",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Copernicus Sentinel data license",
+        "url": "https://ads.atmosphere.copernicus.eu/licences/ec-sentinel",
+        "basis": "publisher_page",
+        "commercial_use": "yes",
+        "note": "Free, full and open access. If you change the pictures, say that your work contains modified Copernicus Sentinel data, with the year."
+      },
+      "credit": {
+        "text": "Contains modified Copernicus Sentinel data [Year]",
+        "required": true
+      },
+      "trust_level": "official_record",
+      "updates": "daily",
+      "care_note": "Clouds hide the ground, so check the cloud mask first. A 10-meter square cannot show one car or a small roof.",
+      "personal_data": {
+        "level": "none",
+        "note": "Too coarse to show a person or a car."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://ads.atmosphere.copernicus.eu/licences/ec-sentinel",
+          "https://dataspace.copernicus.eu/node/10"
+        ],
+        "note": "Read as search excerpts. The AWS details come from an earlier Access To list."
+      }
+    },
+    {
       "id": "stl-recycling-dropoffs",
       "name": "Recycling drop-off sites, City of St. Louis",
       "summary": "Places where City of St. Louis residents can drop off recycling, such as bins at firehouses and on streets.",
@@ -2920,6 +4088,63 @@
       }
     },
     {
+      "id": "usgs-landsat",
+      "name": "Landsat satellite images",
+      "summary": "Pictures of the Earth's land since 1972, the longest record of its kind, now in 30-meter squares.",
+      "publisher": "U.S. Geological Survey and NASA",
+      "topics": [
+        "imagery",
+        "environment"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://www.usgs.gov/landsat-missions/landsat-collection-2",
+      "data": [
+        {
+          "label": "EarthExplorer search",
+          "url": "https://earthexplorer.usgs.gov",
+          "format": "Web search. Files are cloud-ready GeoTIFF",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "free_login",
+        "sign_up_url": "https://earthexplorer.usgs.gov",
+        "note": "You need a free USGS login to download."
+      },
+      "license": {
+        "name": "Public domain",
+        "url": "https://usgs.gov/faqs/are-landsat-data-cloud-still-considered-be-within-public-domain",
+        "basis": "publisher_page",
+        "commercial_use": "yes",
+        "note": "USGS says you do not need permission. It asks you to name it as the source."
+      },
+      "credit": {
+        "text": "Landsat image courtesy of the U.S. Geological Survey",
+        "required": false
+      },
+      "trust_level": "official_record",
+      "updates": "daily",
+      "care_note": "Old and new pictures come from different cameras. Use Collection 2 for all years, and compare the same season, or a normal change can look like damage.",
+      "personal_data": {
+        "level": "none",
+        "note": "Too coarse to show a person or a car."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://usgs.gov/faqs/are-landsat-data-cloud-still-considered-be-within-public-domain",
+          "https://www.usgs.gov/centers/eros/data-citation"
+        ],
+        "note": "Read as search excerpts. The login detail comes from an earlier Access To list."
+      }
+    },
+    {
       "id": "usgs-river-readings",
       "name": "River and stream readings (USGS)",
       "summary": "Water levels, stream flow and other readings from thousands of gauges, most sent automatically.",
@@ -2978,6 +4203,60 @@
       }
     },
     {
+      "id": "world-settlement-footprint",
+      "name": "World Settlement Footprint 2019",
+      "summary": "A yes-or-no map of where buildings and towns were in 2019, in 10-meter squares.",
+      "publisher": "German Aerospace Center (DLR)",
+      "topics": [
+        "buildings",
+        "population"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://geoservice.dlr.de/web/maps/eoc:wsf2019",
+      "data": [
+        {
+          "label": "Download page",
+          "url": "https://download.geoservice.dlr.de/WSF2019/",
+          "format": "GeoTIFF",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "open"
+      },
+      "license": {
+        "name": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+        "url": "https://geoservice.dlr.de/web/maps/eoc:wsf2019",
+        "basis": "publisher_page",
+        "commercial_use": "yes"
+      },
+      "credit": {
+        "text": "Source: WSF 2019, © DLR 2021, CC BY 4.0",
+        "required": true
+      },
+      "trust_level": "research_model",
+      "updates": "one_time",
+      "care_note": "It shows built-up land, not how many people live there. Small or spread-out homes can be missed, so a blank area may still have families in it.",
+      "personal_data": {
+        "level": "none",
+        "note": "Built-up areas only."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://geoservice.dlr.de/web/maps/eoc:wsf2019",
+          "https://geoservice.dlr.de/data-assets/twg5xsnquw84.html"
+        ],
+        "note": "Read as search excerpts."
+      }
+    },
+    {
       "id": "worldpop",
       "name": "WorldPop population grids",
       "summary": "Estimates of how many people live in each small square, for each year from 2015 to 2030, by age and sex, in 242 countries and territories.",
@@ -3031,6 +4310,65 @@
           "https://eprints.soton.ac.uk/id/eprint/515288/"
         ],
         "note": "All three pages were read as search excerpts. The note about Belize files comes from an earlier Access To list."
+      }
+    },
+    {
+      "id": "xview2-building-damage",
+      "name": "xView2 building damage images",
+      "summary": "Before and after pictures of 19 disasters, with about 850,000 buildings marked by how badly they were damaged.",
+      "publisher": "Defense Innovation Unit and Carnegie Mellon University",
+      "topics": [
+        "safety",
+        "buildings",
+        "imagery"
+      ],
+      "coverage": {
+        "level": "global",
+        "places": [
+          "Worldwide"
+        ]
+      },
+      "home_page": "https://xview2.org",
+      "data": [
+        {
+          "label": "Project page",
+          "url": "https://xview2.org",
+          "format": "Web page. Files are PNG and JSON",
+          "tested": null
+        }
+      ],
+      "access": {
+        "kind": "free_login",
+        "sign_up_url": "https://xview2.org",
+        "note": "You must register and accept the terms."
+      },
+      "license": {
+        "name": "Terms to be confirmed",
+        "url": "https://xview2.org",
+        "basis": "to_confirm",
+        "commercial_use": "unconfirmed",
+        "note": "We did not open the terms. Two other sites that quote them say CC BY-NC-SA 4.0, so treat it as non-commercial."
+      },
+      "credit": {
+        "text": "Source: Gupta and others (2019), xBD. Imagery © Maxar",
+        "required": true
+      },
+      "trust_level": "compiled",
+      "updates": "one_time",
+      "care_note": "These are real homes on someone's worst day. Use it for training only. Never tell a family that their home is safe or destroyed from a computer's guess.",
+      "personal_data": {
+        "level": "places",
+        "note": "Clear pictures of damaged homes. Do not show single homes, and do not try to find who lives there."
+      },
+      "checked": {
+        "date": "2026-12-25",
+        "method": "ai_reader",
+        "pages": [
+          "https://forums.fast.ai/t/interesting-challenge-project-xview2/58725",
+          "https://arxiv.org/pdf/1911.09296.pdf",
+          "https://huggingface.co/datasets/hannan022/xview2-xbd"
+        ],
+        "note": "Read as search excerpts. The number of disasters comes from an earlier Access To list."
       }
     }
   ]

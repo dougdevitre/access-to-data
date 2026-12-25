@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema.json",
+  "id": "sen12ms-training-set",
+  "name": "SEN12MS training images",
+  "summary": "180,662 matched sets of radar pictures, color pictures and land cover maps from around the world, for training computer models.",
+  "publisher": "Technical University of Munich",
+  "topics": [
+    "imagery",
+    "land"
+  ],
+  "coverage": {
+    "level": "global",
+    "places": [
+      "Worldwide"
+    ]
+  },
+  "home_page": "https://mediatum.ub.tum.de/1474000",
+  "data": [
+    {
+      "label": "Dataset page",
+      "url": "https://mediatum.ub.tum.de/1474000",
+      "format": "GeoTIFF patches (about 421 GB)",
+      "tested": null
+    }
+  ],
+  "access": {
+    "kind": "open"
+  },
+  "license": {
+    "name": "Terms to be confirmed",
+    "url": "https://mediatum.ub.tum.de/1474000",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "We could not find the license in the parts we read."
+  },
+  "credit": {
+    "text": "Source: Schmitt, Hughes, Qiu and Zhu (2019), SEN12MS",
+    "required": true
+  },
+  "trust_level": "compiled",
+  "updates": "one_time",
+  "care_note": "The land cover labels come from a much coarser map, so many are wrong at this scale. Do not use them as the truth when you test a model.",
+  "personal_data": {
+    "level": "none",
+    "note": "Too coarse to show a person or a car."
+  },
+  "checked": {
+    "date": "2026-12-25",
+    "method": "ai_reader",
+    "pages": [
+      "https://mediatum.ub.tum.de/1474000",
+      "https://arxiv.org/pdf/1906.07789"
+    ],
+    "note": "Read as search excerpts."
+  }
+}
