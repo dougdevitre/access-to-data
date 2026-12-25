@@ -16,10 +16,16 @@
   "home_page": "https://broadbandmap.fcc.gov",
   "data": [
     {
-      "label": "Public data API",
-      "url": "https://broadbandmap.fcc.gov/api/public/map",
-      "format": "JSON and zipped CSV, with your login",
-      "note": "Send your username and token as request headers. Never put them in web page code.",
+      "label": "Public data API: list of dates",
+      "url": "https://broadbandmap.fcc.gov/api/public/map/listAsOfDates",
+      "format": "JSON, with your login",
+      "note": "Start here. Send your username and token as request headers, up to 10 times a minute. Never put them in web page code.",
+      "tested": null
+    },
+    {
+      "label": "How the API works",
+      "url": "https://www.fcc.gov/sites/default/files/bdc-public-data-api-spec.pdf",
+      "format": "PDF",
       "tested": null
     }
   ],
@@ -51,8 +57,9 @@
     "method": "ai_reader",
     "pages": [
       "https://www.fcc.gov/general/api-terms-service",
-      "https://help.bdc.fcc.gov/hc/en-us/articles/7412732399003-Fabric-FAQs"
+      "https://help.bdc.fcc.gov/hc/en-us/articles/7412732399003-Fabric-FAQs",
+      "https://www.fcc.gov/sites/default/files/bdc-public-data-api-spec.pdf"
     ],
-    "note": "Both pages were read as search excerpts. How to sign in comes from earlier Access To work."
+    "note": "All pages were read as search excerpts. How to sign in comes from earlier Access To work."
   }
 }

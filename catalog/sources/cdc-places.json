@@ -34,15 +34,15 @@
     "kind": "open"
   },
   "license": {
-    "name": "Open Database License, as listed on data.gov",
-    "url": "https://catalog.data.gov/dataset/places-local-data-for-better-health-census-tract-data-2024-release",
+    "name": "Public domain, as listed on data.gov",
+    "url": "https://catalog.data.gov/dataset/places-local-data-for-better-health-census-tract-data-2025-release",
     "basis": "official_listing",
-    "commercial_use": "conditions",
-    "note": "This license asks for credit, and asks you to share a changed database under the same license. Government data is often in the public domain, so ask CDC (places@cdc.gov) if the difference matters to you."
+    "commercial_use": "yes",
+    "note": "The listing says that no rights are reserved. An older listing for the 2024 release, now gone, named a different license."
   },
   "credit": {
     "text": "Source: Centers for Disease Control and Prevention, PLACES",
-    "required": true
+    "required": false
   },
   "trust_level": "research_model",
   "updates": "yearly",
@@ -55,10 +55,10 @@
     "date": "2026-12-25",
     "method": "ai_reader",
     "pages": [
-      "https://catalog.data.gov/dataset/places-local-data-for-better-health-census-tract-data-2024-release",
+      "https://catalog.data.gov/dataset/places-local-data-for-better-health-census-tract-data-2025-release",
       "https://www.cdc.gov/places/faqs/using-data/index.html",
       "https://www.cdc.gov/places/about"
     ],
-    "note": "The first page is a stored copy. The other two were read as search excerpts. The listing is titled for the 2024 release, but it says the data changed on September 22, 2026. The JSON address follows the pattern an earlier Access To project used for a sister dataset. We have not opened it."
+    "note": "All three pages were read as search excerpts. The listing is for the 2025 release and points to the same dataset as our data addresses."
   }
 }

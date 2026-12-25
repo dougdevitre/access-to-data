@@ -33,15 +33,15 @@
     "kind": "open"
   },
   "license": {
-    "name": "Open Database License 1.0, as listed on data.gov",
-    "url": "https://catalog.data.gov/dataset/office-of-head-start-ohs-head-start-center-locations-search-tool",
-    "basis": "official_listing",
-    "commercial_use": "conditions",
-    "note": "The publisher's own page states no license. The data.gov listing names ODbL 1.0, which asks for credit and asks you to share a changed database under the same license."
+    "name": "Terms to be confirmed",
+    "url": "https://catalog.data.gov/dataset/head-start-service-location-dataset",
+    "basis": "to_confirm",
+    "commercial_use": "unconfirmed",
+    "note": "The data.gov listing marks the data as public and names no license. An older listing, now gone, named the Open Database License 1.0, which has a share-alike rule. Ask the Office of Head Start before you publish a changed copy."
   },
   "credit": {
     "text": "Source: Office of Head Start, Head Start Service Location Datasets",
-    "required": true
+    "required": false
   },
   "trust_level": "official_record",
   "updates": "daily",
@@ -55,7 +55,7 @@
     "method": "ai_reader",
     "pages": [
       "https://www.headstart.gov/about-us/article/head-start-service-location-datasets",
-      "https://catalog.data.gov/dataset/office-of-head-start-ohs-head-start-center-locations-search-tool"
+      "https://catalog.data.gov/dataset/head-start-service-location-dataset"
     ]
   }
 }

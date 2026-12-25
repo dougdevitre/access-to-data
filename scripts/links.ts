@@ -1,8 +1,8 @@
 // Opens every link in the catalog and the pages, and writes a short report. It runs once a month, not on every change.
-// It reads only what each site answers. It downloads no dataset, sends no key and changes no file but the report.
+// Give it entry files after the report name to check only those. It reads only what each site answers. It downloads no dataset, sends no key and changes no file but the report.
 import { readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
-import { readEntries, ROOT, ruleReport, type Source } from './catalog.ts';
+import { readEntries, ROOT, ruleReport, type Entry, type Source } from './catalog.ts';
 import { pagePath, readIdeas } from './ideas.ts';
 
 export type Outcome = 'ok' | 'blocked' | 'moved' | 'broken' | 'skipped';
@@ -158,15 +158,21 @@ export function report(results: Result[], stale: string[], date: string): { text
   return { text: text.length > MAX_REPORT ? `${text.slice(0, MAX_REPORT)}\n\n_The rest was cut to fit._` : text, needsWork };
 }
 
+/** With no file names, everything. With some, only those entries, so a small change opens few links. */
+export function chosen(entries: Entry[], files: string[]): Entry[] {
+  const names = new Set(files.map((file) => path.basename(file)));
+  return names.size ? entries.filter((entry) => names.has(entry.file)) : entries;
+}
+
 if (import.meta.main) {
-  const sources = readEntries().map((entry) => entry.source);
-  const pages = ['README.md', 'CONTRIBUTING.md', 'DISCLAIMER.md', 'ideas/README.md', ...readIdeas().map(pagePath)];
+  const [out, ...only] = process.argv.slice(2);
+  const sources = chosen(readEntries(), only).map((entry) => entry.source);
+  const pages = only.length ? [] : ['README.md', 'CONTRIBUTING.md', 'DISCLAIMER.md', 'ideas/README.md', ...readIdeas().map(pagePath)];
   const targets = joined([...catalogTargets(sources), ...pages.flatMap((file) => pageTargets(file, readFileSync(path.join(ROOT, file), 'utf8')))]);
   const date = new Date().toISOString().slice(0, 10);
-  const stale = ruleReport(readEntries()).reminders.filter((line) => line.includes('last checked'));
+  const stale = only.length ? [] : ruleReport(readEntries()).reminders.filter((line) => line.includes('last checked'));
   const results = await checkAll(targets);
   const { text, needsWork } = report(results, stale, date);
-  const out = process.argv[2];
   if (out) writeFileSync(out, `${text}\n`);
   else console.log(text);
   for (const r of results) if (r.outcome !== 'ok') console.log(`${r.outcome}: ${r.target.url} ${r.detail}`);

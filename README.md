@@ -42,7 +42,7 @@ Not sure what to build? The [project ideas](ideas/README.md) each name their sou
 | [Daily land measures (MODIS)](catalog/sources/nasa-modis-land.json) | NASA | Worldwide | Free login | Yes | 2026-12-25 |
 | [DeepSat SAT-4 and SAT-6 training images](catalog/sources/deepsat-training-set.json) | Louisiana State University and NASA Ames researchers | United States | No key | Not confirmed | 2026-12-25 |
 | [Disaster declarations](catalog/sources/fema-disaster-declarations.json) | Federal Emergency Management Agency (FEMA) | United States | No key | With conditions | 2026-12-25 |
-| [Disaster images (Maxar Open Data)](catalog/sources/maxar-open-data.json) | Maxar | Worldwide | No key | No | 2026-12-25 |
+| [Disaster images (Vantor Open Data, formerly Maxar)](catalog/sources/maxar-open-data.json) | Vantor (formerly Maxar) | Worldwide | No key | No | 2026-12-25 |
 | [Distance to a supermarket (Food Access Research Atlas)](catalog/sources/usda-food-access-atlas.json) | USDA Economic Research Service | United States | No key | Yes | 2026-12-25 |
 | [DSTL satellite image labels (Kaggle)](catalog/sources/dstl-image-labels.json) | UK Defence Science and Technology Laboratory, on Kaggle | Worldwide | Free login | Not confirmed | 2026-12-25 |
 | [Dynamic World land cover (Google and WRI)](catalog/sources/dynamic-world.json) | Google and World Resources Institute | Worldwide | Free login | With conditions | 2026-12-25 |
@@ -61,7 +61,7 @@ Not sure what to build? The [project ideas](ideas/README.md) each name their sou
 | [Global Mangrove Watch](catalog/sources/global-mangrove-watch.json) | Aberystwyth University, soloEO, Wetlands International, The Nature Conservancy and JAXA | Worldwide | No key | Yes | 2026-12-25 |
 | [Global Surface Water](catalog/sources/jrc-surface-water.json) | European Commission, Joint Research Centre, with Google | Worldwide | No key | Yes | 2026-12-25 |
 | [Harmonized Landsat and Sentinel-2 images](catalog/sources/nasa-hls.json) | NASA | Worldwide | Free login | Yes | 2026-12-25 |
-| [Head Start locations](catalog/sources/ohs-head-start-locations.json) | Office of Head Start, U.S. Department of Health and Human Services | United States | No key | With conditions | 2026-12-25 |
+| [Head Start locations](catalog/sources/ohs-head-start-locations.json) | Office of Head Start, U.S. Department of Health and Human Services | United States | No key | Not confirmed | 2026-12-25 |
 | [Hospitals](catalog/sources/cms-hospitals.json) | Centers for Medicare & Medicaid Services | United States | No key | Yes | 2026-12-25 |
 | [HUD-approved housing counselors](catalog/sources/hud-housing-counselors.json) | U.S. Department of Housing and Urban Development | United States | No key | Not confirmed | 2026-12-25 |
 | [Internet service reported by providers (National Broadband Map)](catalog/sources/fcc-broadband-map.json) | Federal Communications Commission (FCC) | United States | Free login | Not confirmed | 2026-12-25 |
@@ -75,7 +75,7 @@ Not sure what to build? The [project ideas](ideas/README.md) each name their sou
 | [Laser height maps, Scotland (LiDAR)](catalog/sources/scotland-lidar.json) | Scottish Government | Scotland | No key | With conditions | 2026-12-25 |
 | [Lead and other water service lines, City of St. Louis](catalog/sources/stl-water-service-lines.json) | City of St. Louis, Water Division | City of St. Louis, Missouri | No key | Not confirmed | 2026-12-25 |
 | [Licensed child care, Missouri](catalog/sources/mo-child-care-providers.json) | Missouri Department of Elementary and Secondary Education, Office of Childhood | Missouri | No key | Not confirmed | 2026-12-25 |
-| [Local health estimates (CDC PLACES)](catalog/sources/cdc-places.json) | Centers for Disease Control and Prevention (CDC) | United States | No key | With conditions | 2026-12-25 |
+| [Local health estimates (CDC PLACES)](catalog/sources/cdc-places.json) | Centers for Disease Control and Prevention (CDC) | United States | No key | Yes | 2026-12-25 |
 | [Metro Transit schedules and live feeds, St. Louis](catalog/sources/metro-stl-transit-feeds.json) | Metro Transit (Bi-State Development) | St. Louis region, Missouri and Illinois | No key | With conditions | 2026-12-25 |
 | [Missouri House and Senate districts](catalog/sources/mo-legislative-districts.json) | Missouri Office of Administration, Redistricting Office | Missouri | No key | Not confirmed | 2026-12-25 |
 | [National Register of Historic Places](catalog/sources/nps-historic-places.json) | National Park Service | United States | No key | Not confirmed | 2026-12-25 |
@@ -114,7 +114,7 @@ Not sure what to build? The [project ideas](ideas/README.md) each name their sou
 | [Stores that accept SNAP](catalog/sources/usda-snap-retailers.json) | USDA Food and Nutrition Administration | United States | No key | Yes | 2026-12-25 |
 | [Street cleaning days, City of St. Louis](catalog/sources/stl-street-cleaning.json) | City of St. Louis, Street Division | City of St. Louis, Missouri | No key | Not confirmed | 2026-12-25 |
 | [Toxics Release Inventory](catalog/sources/epa-toxics-release-inventory.json) | U.S. Environmental Protection Agency | United States | No key | Yes | 2026-12-25 |
-| [Tree cover loss (Global Forest Watch)](catalog/sources/global-forest-watch.json) | University of Maryland and World Resources Institute | Worldwide | No key | Yes | 2026-12-25 |
+| [Tree cover loss (Global Nature Watch)](catalog/sources/global-forest-watch.json) | University of Maryland and World Resources Institute | Worldwide | No key | Yes | 2026-12-25 |
 | [Tree height maps (Meta and World Resources Institute)](catalog/sources/meta-canopy-height.json) | Meta and World Resources Institute | Worldwide | No key | Yes | 2026-12-25 |
 | [Vacant buildings, City of St. Louis](catalog/sources/stl-vacant-buildings.json) | City of St. Louis, Building Division | City of St. Louis, Missouri | No key | Not confirmed | 2026-12-25 |
 | [Ward boundaries, City of St. Louis](catalog/sources/stl-wards.json) | City of St. Louis, Planning and Urban Design | City of St. Louis, Missouri | No key | Not confirmed | 2026-12-25 |
