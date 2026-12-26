@@ -11,3 +11,5 @@
 - **No warranty.** Provided "as is," without warranties of any kind. To the fullest extent the law allows, the maintainers and contributors are not liable for damages arising from its use.
 
 This notice is shared by every project in the [Access To](https://github.com/dougdevitre/access-to) ecosystem.
+
+<!-- Synced from dougdevitre/access-to (.github/disclaimer). Edit it there, not here. -->
