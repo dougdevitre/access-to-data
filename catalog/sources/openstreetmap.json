@@ -22,7 +22,7 @@
       "url": "https://planet.openstreetmap.org",
       "format": "PBF",
       "note": "Very large. Most projects should use a smaller regional extract.",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

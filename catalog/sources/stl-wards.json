@@ -20,13 +20,13 @@
       "label": "City map service",
       "url": "https://maps8.stlouis-mo.gov/arcgis/rest/services/WARDS/Wards_2020/MapServer/0",
       "format": "ArcGIS map service (JSON)",
-      "tested": null
+      "tested": "2026-12-25"
     },
     {
       "label": "Dataset page, with a shapefile",
       "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=131",
       "format": "Web page with downloads",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

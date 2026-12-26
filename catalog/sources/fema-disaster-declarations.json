@@ -19,7 +19,7 @@
       "label": "Data API",
       "url": "https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries",
       "format": "JSON and CSV",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

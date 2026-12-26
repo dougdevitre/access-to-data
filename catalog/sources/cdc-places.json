@@ -20,14 +20,14 @@
       "url": "https://data.cdc.gov/resource/cwsq-ngmh.json",
       "format": "JSON",
       "note": "One row for each measure and tract.",
-      "tested": null
+      "tested": "2026-12-25"
     },
     {
       "label": "Census tracts, CSV",
       "url": "https://data.cdc.gov/api/v3/views/cwsq-ngmh/export.csv?accessType=DOWNLOAD",
       "format": "CSV",
       "note": "A very large file. Filter by county instead if you can.",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

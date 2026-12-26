@@ -22,7 +22,7 @@
       "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=6",
       "format": "Web page with downloads",
       "note": "We link to the City's page and not to the file, because the file holds names of owners and renters. Use only counts.",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

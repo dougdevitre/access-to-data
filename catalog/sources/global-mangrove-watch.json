@@ -20,14 +20,14 @@
       "label": "2020 map, version 4.0",
       "url": "https://zenodo.org/records/12756047",
       "format": "GeoTIFF and vector files (zip)",
-      "tested": null
+      "tested": "2026-12-25"
     },
     {
       "label": "Yearly maps, version 4.1",
       "url": "https://www.eorc.jaxa.jp/ALOS/en/dataset/gmw_e.htm",
       "format": "Raster files",
       "note": "This page did not load for us, so read its terms before you use version 4.1.",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

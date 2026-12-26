@@ -21,7 +21,7 @@
       "url": "https://registry.opendata.aws/copernicus-dem/",
       "format": "Web page. Files are GeoTIFF",
       "note": "You do not need an AWS account.",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

@@ -20,13 +20,13 @@
       "label": "City map service",
       "url": "https://services6.arcgis.com/HZXbCkpCSqbGd0vK/arcgis/rest/services/2020_Census_Neighborhoods/FeatureServer/0",
       "format": "ArcGIS feature service (JSON, GeoJSON)",
-      "tested": null
+      "tested": "2026-12-25"
     },
     {
       "label": "Boundaries only, shapefile",
       "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=85",
       "format": "Web page with downloads",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

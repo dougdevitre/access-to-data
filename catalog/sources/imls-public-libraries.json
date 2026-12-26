@@ -20,7 +20,7 @@
       "url": "https://www.imls.gov/sites/default/files/2026-06/pls_fy2024_csv.zip",
       "format": "CSV (zip)",
       "note": "Use the outlet file for single buildings. The address changes with each yearly release.",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

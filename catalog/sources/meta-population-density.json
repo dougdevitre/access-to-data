@@ -19,7 +19,7 @@
       "label": "Belize files",
       "url": "https://data.humdata.org/dataset/f7d96503-3e3b-457b-afdb-84aecccac0a9",
       "format": "CSV and GeoTIFF (zip)",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

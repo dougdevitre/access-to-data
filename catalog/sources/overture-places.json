@@ -20,14 +20,14 @@
       "url": "https://docs.overturemaps.org/guides/places",
       "format": "Web page. Files are GeoParquet",
       "note": "Each monthly release has a new address.",
-      "tested": null
+      "tested": "2026-12-25"
     },
     {
       "label": "Release catalog",
       "url": "https://stac.overturemaps.org",
       "format": "STAC (JSON)",
       "note": "Use it to find the newest release.",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

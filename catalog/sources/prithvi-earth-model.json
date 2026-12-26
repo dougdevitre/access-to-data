@@ -20,7 +20,7 @@
       "label": "Models on Hugging Face",
       "url": "https://huggingface.co/ibm-nasa-geospatial",
       "format": "Model files (PyTorch)",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

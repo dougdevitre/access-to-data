@@ -174,6 +174,7 @@ These are search tools and collections, not single datasets. Each dataset inside
 ## How we keep it current
 
 - Once a month, a [link check](.github/workflows/links.yml) opens every link. It puts broken links, moved pages and entries over 90 days old in one issue.
+- In each entry, `tested` is the day a data address last answered our program. It does not mean that a person checked the data.
 - A link that answers does not prove that the data or the license is unchanged. A person still has to read the page.
 
 ## We link to data. We do not store it

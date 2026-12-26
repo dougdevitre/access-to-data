@@ -19,25 +19,25 @@
       "label": "Assisted multifamily properties",
       "url": "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/MULTIFAMILY_PROPERTIES_ASSISTED/FeatureServer",
       "format": "ArcGIS feature service (JSON)",
-      "tested": null
+      "tested": "2026-12-25"
     },
     {
       "label": "Assisted multifamily properties, CSV",
       "url": "https://hudgis-hud.opendata.arcgis.com/api/download/v1/items/f4721da932a94b218bdb5a861fd7429e/csv?layers=0",
       "format": "CSV",
-      "tested": null
+      "tested": "2026-12-25"
     },
     {
       "label": "Public housing developments",
       "url": "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/Public_Housing_Developments/FeatureServer/0",
       "format": "ArcGIS feature service (JSON)",
-      "tested": null
+      "tested": "2026-12-25"
     },
     {
       "label": "Low-Income Housing Tax Credit properties",
       "url": "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/LIHTC/FeatureServer/0",
       "format": "ArcGIS feature service (JSON)",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

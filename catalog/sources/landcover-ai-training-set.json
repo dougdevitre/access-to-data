@@ -21,7 +21,7 @@
       "label": "Dataset page",
       "url": "https://landcover.ai.linuxpolska.com/",
       "format": "GeoTIFF (zip)",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

@@ -19,7 +19,7 @@
       "label": "How to get the data",
       "url": "https://docs.foursquare.com/data-products/docs/access-fsq-os-places",
       "format": "Web page. Data are Iceberg tables",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

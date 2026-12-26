@@ -20,7 +20,7 @@
       "url": "https://api.fdic.gov/banks/locations",
       "format": "JSON or CSV",
       "note": "Filter by state or county. The field guide is linked from the API documentation page.",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

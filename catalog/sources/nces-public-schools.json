@@ -19,19 +19,19 @@
       "label": "Current schools, map service",
       "url": "https://services1.arcgis.com/Ua5sjt3LWTPigjyD/arcgis/rest/services/School_Characteristics_Current/FeatureServer/1",
       "format": "ArcGIS feature service (JSON)",
-      "tested": null
+      "tested": "2026-12-25"
     },
     {
       "label": "2024-25 schools, download page",
       "url": "https://data-nces.opendata.arcgis.com/datasets/nces::public-school-characteristics-2024-25",
       "format": "Web page with downloads",
-      "tested": null
+      "tested": "2026-12-25"
     },
     {
       "label": "2024-25 schools, CSV",
       "url": "https://data-nces.opendata.arcgis.com/api/download/v1/items/b05af34a43c44a9b86ab45534e9f2724/csv?layers=1",
       "format": "CSV",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

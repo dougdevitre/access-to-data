@@ -20,7 +20,7 @@
       "url": "https://registry.opendata.aws/dataforgood-fb-forests/",
       "format": "Web page. Files are GeoTIFF",
       "note": "You do not need an AWS account.",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

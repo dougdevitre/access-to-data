@@ -20,7 +20,7 @@
       "label": "City map service",
       "url": "https://maps8.stlouis-mo.gov/arcgis/rest/services/STREETS/Snow_Routes/MapServer/0",
       "format": "ArcGIS map service (JSON)",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

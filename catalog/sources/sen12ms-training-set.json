@@ -20,7 +20,7 @@
       "label": "Dataset page",
       "url": "https://mediatum.ub.tum.de/1474000",
       "format": "GeoTIFF patches (about 421 GB)",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

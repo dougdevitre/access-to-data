@@ -24,7 +24,7 @@
           "label": "Atlas and downloads",
           "url": "https://allencoralatlas.org/atlas",
           "format": "Web map. Files are GeoJSON or GeoTIFF",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -144,14 +144,14 @@
           "url": "https://data.cdc.gov/resource/cwsq-ngmh.json",
           "format": "JSON",
           "note": "One row for each measure and tract.",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "Census tracts, CSV",
           "url": "https://data.cdc.gov/api/v3/views/cwsq-ngmh/export.csv?accessType=DOWNLOAD",
           "format": "CSV",
           "note": "A very large file. Filter by county instead if you can.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -210,7 +210,7 @@
           "url": "https://api.census.gov/data.html",
           "format": "JSON, with your key",
           "note": "Lists every dataset and year. The 5-year survey is under acs/acs5.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -330,7 +330,7 @@
           "url": "https://lehd.ces.census.gov/data/lodes/LODES8/",
           "format": "CSV (gzip)",
           "note": "\"wac\" files count jobs at the workplace, \"rac\" files at the worker's home, and \"od\" files link the two.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -386,7 +386,7 @@
           "label": "Map service",
           "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/PUMA_TAD_TAZ_UGA_ZCTA/MapServer",
           "format": "ArcGIS map service (JSON, GeoJSON)",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -441,7 +441,7 @@
           "url": "https://data.cms.gov/provider-data/api/1/metastore/schemas/dataset/items/xubh-q36u",
           "format": "JSON",
           "note": "The CSV address changes with each release, so read it from here.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -551,7 +551,7 @@
           "url": "https://registry.opendata.aws/copernicus-dem/",
           "format": "Web page. Files are GeoTIFF",
           "note": "You do not need an AWS account.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -605,7 +605,7 @@
           "label": "List of emergencies",
           "url": "https://mapping.emergency.copernicus.eu",
           "format": "Web page. Files are PDF, vector and GeoTIFF",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -662,7 +662,7 @@
           "label": "Dataset page",
           "url": "https://csc.lsu.edu/~saikat/deepsat/",
           "format": "MATLAB files",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -724,7 +724,7 @@
           "label": "Download page",
           "url": "https://afdc.energy.gov/data_download",
           "format": "Web page with downloads",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -780,7 +780,7 @@
           "label": "Contest page",
           "url": "https://www.kaggle.com/c/dstl-satellite-imagery-feature-detection",
           "format": "Web page. Files are GeoTIFF and CSV",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -837,7 +837,7 @@
           "label": "Earth Engine page",
           "url": "https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1",
           "format": "Earth Engine collection",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -950,7 +950,7 @@
           "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Cleanups_in_my_Community_Sites/FeatureServer/0",
           "format": "ArcGIS feature service (JSON)",
           "note": "This layer holds several cleanup programs. Use its grant markers to pick out Brownfields properties.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -1005,13 +1005,13 @@
           "label": "City-area measures, map service",
           "url": "https://enviroatlas.epa.gov/arcgis/rest/services/Communities/Community_BGmetrics/MapServer",
           "format": "ArcGIS map service (JSON)",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "Download page",
           "url": "https://www.epa.gov/enviroatlas/forms/enviroatlas-data-download",
           "format": "Web page with downloads",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -1069,7 +1069,7 @@
           "url": "https://data.epa.gov/efservice/downloads/tri/mv_tri_basic_download/2023_MO/csv",
           "format": "CSV",
           "note": "Change the year and the state letters in the address.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -1124,7 +1124,7 @@
           "label": "Data access page",
           "url": "https://esa-worldcover.org/en/data-access",
           "format": "Web page. Files are cloud-ready GeoTIFF",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -1179,7 +1179,7 @@
           "url": "https://registry.opendata.aws/io-lulc",
           "format": "Web page. Files are cloud-ready GeoTIFF",
           "note": "You do not need an AWS account.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -1231,7 +1231,7 @@
           "label": "Download page",
           "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/population-distribution/population-grids",
           "format": "CSV, GeoPackage and raster (zip)",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -1350,7 +1350,7 @@
           "url": "https://api.fdic.gov/banks/locations",
           "format": "JSON or CSV",
           "note": "Filter by state or county. The field guide is linked from the API documentation page.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -1406,7 +1406,7 @@
           "label": "Data API",
           "url": "https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries",
           "format": "JSON and CSV",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -1462,7 +1462,7 @@
           "url": "https://www.fema.gov/api/open/v3/NfipClaims",
           "format": "JSON and CSV",
           "note": "Millions of rows. Ask for one state or county at a time.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -1519,7 +1519,7 @@
           "url": "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer",
           "format": "ArcGIS map service (JSON)",
           "note": "Find the \"Flood Hazard Zones\" layer by its name. Detailed layers show only when you zoom in past 1:50,000.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -1572,14 +1572,14 @@
           "label": "Map service",
           "url": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Bridge_Inventory/FeatureServer/0",
           "format": "ArcGIS feature service (JSON)",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "All bridges, CSV",
           "url": "https://data.transportation.gov/api/v3/views/pced-83j4/export.csv?accessType=DOWNLOAD",
           "format": "CSV",
           "note": "A large file with every bridge in the country.",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "Yearly files",
@@ -1639,7 +1639,7 @@
           "label": "How to get the data",
           "url": "https://docs.foursquare.com/data-products/docs/access-fsq-os-places",
           "format": "Web page. Data are Iceberg tables",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -1698,7 +1698,7 @@
           "url": "https://www.gebco.net/data-products/gridded-bathymetry-data",
           "format": "NetCDF, GeoTIFF or ASCII",
           "note": "You can download one area instead of the whole world.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -1752,7 +1752,7 @@
           "label": "Project page",
           "url": "https://github.com/zhu-xlab/GlobalBuildingAtlas",
           "format": "Web page. Files are GeoJSON and GeoTIFF",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -1806,7 +1806,7 @@
           "label": "Dataset page (API)",
           "url": "https://data-api.globalforestwatch.org/dataset/umd_tree_cover_loss",
           "format": "JSON",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -1862,14 +1862,14 @@
           "label": "2020 map, version 4.0",
           "url": "https://zenodo.org/records/12756047",
           "format": "GeoTIFF and vector files (zip)",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "Yearly maps, version 4.1",
           "url": "https://www.eorc.jaxa.jp/ALOS/en/dataset/gmw_e.htm",
           "format": "Raster files",
           "note": "This page did not load for us, so read its terms before you use version 4.1.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -1926,14 +1926,14 @@
           "label": "Download page",
           "url": "https://researchsites.withgoogle.com/open-buildings/download",
           "format": "Web page. Files are CSV",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "Files by country",
           "url": "https://data.humdata.org/organization/google-open-buildings",
           "format": "Web page with downloads",
           "note": "Only about 20 countries are listed here.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -1986,13 +1986,13 @@
           "label": "Download page: Health Center Service Delivery and Look-Alike Sites",
           "url": "https://data.hrsa.gov/data/download",
           "format": "CSV and Excel",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "Map service",
           "url": "https://gisportal.hrsa.gov/server/rest/services/HealthCareFacilities/PrimaryHealthCareFacilities_FS/MapServer/0",
           "format": "ArcGIS map service (JSON)",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -2047,25 +2047,25 @@
           "label": "Assisted multifamily properties",
           "url": "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/MULTIFAMILY_PROPERTIES_ASSISTED/FeatureServer",
           "format": "ArcGIS feature service (JSON)",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "Assisted multifamily properties, CSV",
           "url": "https://hudgis-hud.opendata.arcgis.com/api/download/v1/items/f4721da932a94b218bdb5a861fd7429e/csv?layers=0",
           "format": "CSV",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "Public housing developments",
           "url": "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/Public_Housing_Developments/FeatureServer/0",
           "format": "ArcGIS feature service (JSON)",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "Low-Income Housing Tax Credit properties",
           "url": "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/LIHTC/FeatureServer/0",
           "format": "ArcGIS feature service (JSON)",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -2121,7 +2121,7 @@
           "url": "https://data.hud.gov/Housing_Counselor/search?AgencyName=&City=&State=MO",
           "format": "JSON",
           "note": "Change MO to another state's two-letter code. HUD's page writes this address with http. Use https.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -2177,7 +2177,7 @@
           "url": "https://www.imls.gov/sites/default/files/2026-06/pls_fy2024_csv.zip",
           "format": "CSV (zip)",
           "note": "Use the outlet file for single buildings. The address changes with each yearly release.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -2285,7 +2285,7 @@
           "label": "Download page",
           "url": "https://global-surface-water.appspot.com/download",
           "format": "GeoTIFF",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -2340,7 +2340,7 @@
           "label": "Dataset page",
           "url": "https://data.humdata.org/dataset/kontur-population-dataset",
           "format": "GeoPackage (zipped)",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -2394,7 +2394,7 @@
           "label": "Dataset page",
           "url": "https://landcover.ai.linuxpolska.com/",
           "format": "GeoTIFF (zip)",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -2450,14 +2450,14 @@
           "url": "https://registry.opendata.aws/vantor-open-data/",
           "format": "Web page. Files are cloud-ready GeoTIFF",
           "note": "You do not need an AWS account.",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "Older images: AWS open data page, with file addresses",
           "url": "https://registry.opendata.aws/maxar-open-data",
           "format": "Web page. Files are cloud-ready GeoTIFF tiles",
           "note": "Some older images may move to the newer set.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -2513,7 +2513,7 @@
           "url": "https://registry.opendata.aws/dataforgood-fb-forests/",
           "format": "Web page. Files are GeoTIFF",
           "note": "You do not need an AWS account.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -2565,7 +2565,7 @@
           "label": "Belize files",
           "url": "https://data.humdata.org/dataset/f7d96503-3e3b-457b-afdb-84aecccac0a9",
           "format": "CSV and GeoTIFF (zip)",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -2620,25 +2620,25 @@
           "label": "Schedules, stops and routes",
           "url": "https://www.metrostlouis.org/Transit/google_transit.zip",
           "format": "GTFS (zipped CSV files)",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "Live trip updates",
           "url": "https://www.metrostlouis.org/RealTimeData/StlRealTimeTrips.pb",
           "format": "GTFS Realtime (protocol buffer)",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "Live vehicle positions",
           "url": "https://www.metrostlouis.org/RealTimeData/StlRealTimeVehicles.pb",
           "format": "GTFS Realtime (protocol buffer)",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "Live service alerts",
           "url": "https://www.metrostlouis.org/RealTimeData/StlRealTimeAlerts.pb",
           "format": "GTFS Realtime (protocol buffer)",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -2693,7 +2693,7 @@
           "url": "https://github.com/microsoft/GlobalMLBuildingFootprints",
           "format": "Web page. Files are GeoJSON lines, by country",
           "note": "The index address changes with each release, so read it from this page.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -2748,14 +2748,14 @@
           "url": "https://dese.mo.gov/childhood/child-care/find-care",
           "format": "Web page with downloads",
           "note": "Read the link from this page each time, because the file's address changes with each release.",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "Search page for families",
           "url": "https://healthapps.dhss.mo.gov/childcaresearch/",
           "format": "Web page",
           "note": "The best link for a family looking for care.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -2816,7 +2816,7 @@
           "label": "House districts",
           "url": "https://gis.mo.gov/arcgis/rest/services/LEGIS/StateHouseDistricts/MapServer",
           "format": "ArcGIS map service (JSON, GeoJSON)",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -2873,7 +2873,7 @@
           "url": "https://gis.mo.gov/arcgis/rest/services/DHSS/WIC/MapServer",
           "format": "ArcGIS map service (JSON, GeoJSON)",
           "note": "Returns up to 2,000 records per request.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -2986,7 +2986,7 @@
           "label": "Project page",
           "url": "https://hls.gsfc.nasa.gov",
           "format": "Web page. Files are cloud-ready GeoTIFF",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -3156,13 +3156,13 @@
           "label": "Map service, 2023-24",
           "url": "https://nces.ed.gov/opengis/rest/services/K12_School_Locations/EDGE_GEOCODE_PRIVATESCH_2324/MapServer/0",
           "format": "ArcGIS map service (JSON)",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "Current list, CSV",
           "url": "https://data-nces.opendata.arcgis.com/api/download/v1/items/1c004a108b18460bba1ddb29ec1f7982/csv?layers=0",
           "format": "CSV",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -3213,19 +3213,19 @@
           "label": "Current schools, map service",
           "url": "https://services1.arcgis.com/Ua5sjt3LWTPigjyD/arcgis/rest/services/School_Characteristics_Current/FeatureServer/1",
           "format": "ArcGIS feature service (JSON)",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "2024-25 schools, download page",
           "url": "https://data-nces.opendata.arcgis.com/datasets/nces::public-school-characteristics-2024-25",
           "format": "Web page with downloads",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "2024-25 schools, CSV",
           "url": "https://data-nces.opendata.arcgis.com/api/download/v1/items/b05af34a43c44a9b86ab45534e9f2724/csv?layers=1",
           "format": "CSV",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -3281,7 +3281,7 @@
           "url": "https://api.water.noaa.gov/nwps/v1/gauges/EADM7",
           "format": "JSON",
           "note": "EADM7 is the Mississippi River at St. Louis. The guide to every request is at api.water.noaa.gov/nwps/v1/docs.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -3392,14 +3392,14 @@
           "url": "https://api.weather.gov/alerts/active?area=MO",
           "format": "GeoJSON",
           "note": "Change MO to another state's two-letter code.",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "Forecast lookup for a point",
           "url": "https://api.weather.gov/points/38.627,-90.1994",
           "format": "GeoJSON",
           "note": "This example is downtown St. Louis. The answer holds the address of that place's forecast. Ask for that address next.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -3453,13 +3453,13 @@
           "label": "Whole country, JSON",
           "url": "https://s3foa.s3.us-east-1.amazonaws.com/HS_Service_Locations.json",
           "format": "JSON",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "Whole country, CSV",
           "url": "https://s3foa.s3.us-east-1.amazonaws.com/HS_Service_Locations.csv",
           "format": "CSV",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -3515,7 +3515,7 @@
           "url": "https://planet.openstreetmap.org",
           "format": "PBF",
           "note": "Very large. Most projects should use a smaller regional extract.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -3571,14 +3571,14 @@
           "url": "https://docs.overturemaps.org/guides/places",
           "format": "Web page. Files are GeoParquet",
           "note": "Each monthly release has a new address.",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "Release catalog",
           "url": "https://stac.overturemaps.org",
           "format": "STAC (JSON)",
           "note": "Use it to find the newest release.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -3632,7 +3632,7 @@
           "label": "Models on Hugging Face",
           "url": "https://huggingface.co/ibm-nasa-geospatial",
           "format": "Model files (PyTorch)",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -3686,13 +3686,13 @@
           "label": "Data portal",
           "url": "https://remotesensingdata.gov.scot",
           "format": "Web page. Files are LAS and GeoTIFF",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "AWS open data page",
           "url": "https://registry.opendata.aws/scottish-lidar/",
           "format": "Web page",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -3748,7 +3748,7 @@
           "label": "Dataset page",
           "url": "https://mediatum.ub.tum.de/1474000",
           "format": "GeoTIFF patches (about 421 GB)",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -3803,7 +3803,7 @@
           "label": "Project page",
           "url": "https://github.com/cloudtostreet/Sen1Floods11",
           "format": "Web page. Files are GeoTIFF (about 14 GB)",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -3857,7 +3857,7 @@
           "label": "Dataset page",
           "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc",
           "format": "Web page. Files are cloud-ready GeoTIFF",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -3915,7 +3915,7 @@
           "url": "https://registry.opendata.aws/sentinel-2-l2a-cogs/",
           "format": "Web page. Files are cloud-ready GeoTIFF",
           "note": "You do not need an AWS account to list the files.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -3970,7 +3970,7 @@
           "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=5",
           "format": "Web page with downloads",
           "note": "We link to the City's page and not to the file, because the file holds addresses and callers' own words. Use only counts.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -4024,7 +4024,7 @@
           "label": "City map service",
           "url": "https://maps8.stlouis-mo.gov/arcgis/rest/services/PDA/Biking_Infrastructure_Map/MapServer/2",
           "format": "ArcGIS map service (JSON)",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -4079,13 +4079,13 @@
           "url": "https://maps9.stlouis-mo.gov/arcgis/rest/services/FORESTRY/FORESTRY_TREES/MapServer/0",
           "format": "ArcGIS map service (JSON)",
           "note": "Layer 4 holds Forest Park's trees.",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "Dataset page",
           "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=121",
           "format": "Web page with downloads",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -4139,13 +4139,13 @@
           "label": "City map service",
           "url": "https://services6.arcgis.com/HZXbCkpCSqbGd0vK/ArcGIS/rest/services/PlanSTL_PLANET/FeatureServer/8",
           "format": "ArcGIS feature service (JSON, GeoJSON)",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "City list",
           "url": "https://www.stlouis-mo.gov/government/departments/public-safety/fire/firehouse-locations.cfm",
           "format": "Web page",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -4202,20 +4202,20 @@
           "url": "https://static.stlouis-mo.gov/open-data/SLDC/REAL-ESTATE/LRA_INVENTORY.csv",
           "format": "CSV",
           "note": "Leaves out property that was sold or retired.",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "Land bank map service",
           "url": "https://maps9.stlouis-mo.gov/arcgis/rest/services/SLDC/Available_LRA_Real_Estate/MapServer/0",
           "format": "ArcGIS map service (JSON)",
-          "tested": null,
+          "tested": "2026-12-25",
           "note": "The City says this holds property that is available and property that is not. Keep only rows with the status \"Available\"."
         },
         {
           "label": "For sale, download page",
           "url": "https://www.stlouis-mo.gov/data/datasets/distribution.cfm?id=146",
           "format": "CSV",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -4272,13 +4272,13 @@
           "label": "City map service",
           "url": "https://services6.arcgis.com/HZXbCkpCSqbGd0vK/arcgis/rest/services/2020_Census_Neighborhoods/FeatureServer/0",
           "format": "ArcGIS feature service (JSON, GeoJSON)",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "Boundaries only, shapefile",
           "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=85",
           "format": "Web page with downloads",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -4336,7 +4336,7 @@
           "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=6",
           "format": "Web page with downloads",
           "note": "We link to the City's page and not to the file, because the file holds names of owners and renters. Use only counts.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -4394,13 +4394,13 @@
           "url": "https://maps8.stlouis-mo.gov/arcgis/rest/services/ASSESSOR/Assessor_Public_Parcels/MapServer/11",
           "format": "ArcGIS map service (JSON)",
           "note": "Ask the service for counts by area, so you never download names.",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "Yearly files",
           "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=82",
           "format": "Web page with downloads",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -4456,13 +4456,13 @@
           "label": "City map service",
           "url": "https://maps9.stlouis-mo.gov/arcgis/rest/services/PARKS/Reservable_Park_Amenities/MapServer/0",
           "format": "ArcGIS map service (JSON)",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "City list",
           "url": "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/rentable-amenities.cfm",
           "format": "Web page",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -4516,7 +4516,7 @@
           "label": "City map service",
           "url": "https://maps8.stlouis-mo.gov/arcgis/rest/services/PARKS/Restrooms/MapServer/0",
           "format": "ArcGIS map service (JSON)",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -4570,7 +4570,7 @@
           "label": "City map service",
           "url": "https://maps8.stlouis-mo.gov/arcgis/rest/services/CDA/Community_Wifi/MapServer/0",
           "format": "ArcGIS map service (JSON)",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -4624,7 +4624,7 @@
           "label": "Page with the monthly files",
           "url": "https://slmpd.org/stats/",
           "format": "Web page with CSV files",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -4679,13 +4679,13 @@
           "url": "https://static.stlouis-mo.gov/open-data/ASSESSOR/sales_history/public-sales-history-2026.csv",
           "format": "CSV",
           "note": "Change the year in the address for other years.",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "Dataset page",
           "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=31",
           "format": "Web page",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -4740,7 +4740,7 @@
           "label": "City map service",
           "url": "https://maps9.stlouis-mo.gov/arcgis/rest/services/STREETS/Railroad_Crossings_at_Grade/MapServer/2",
           "format": "ArcGIS map service (JSON)",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -4796,13 +4796,13 @@
           "url": "https://services6.arcgis.com/HZXbCkpCSqbGd0vK/ArcGIS/rest/services/PlanSTL_PLANET/FeatureServer",
           "format": "ArcGIS feature service (JSON, GeoJSON)",
           "note": "The service holds many layers. Find the two you need by name.",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "City page, with hours and closures",
           "url": "https://www.stlouis-mo.gov/government/departments/parks/recreation/centers/index.cfm",
           "format": "Web page",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -4913,7 +4913,7 @@
           "label": "City map service",
           "url": "https://maps8.stlouis-mo.gov/arcgis/rest/services/STREETS/Snow_Routes/MapServer/0",
           "format": "ArcGIS map service (JSON)",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -4967,13 +4967,13 @@
           "label": "City map service",
           "url": "https://maps8.stlouis-mo.gov/arcgis/rest/services/STREETS/Street_Sweeping/MapServer/0",
           "format": "ArcGIS map service (JSON)",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "Map page, with a printable list",
           "url": "https://www.stlouis-mo.gov/government/departments/street/street-division/street-cleaning/street-cleaning-map.cfm",
           "format": "Web page and PDF",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -5030,7 +5030,7 @@
           "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=108",
           "format": "Web page with downloads",
           "note": "We link to the City's page and not to the lists, because a record can name an owner. The lists are slow, and the City asks people not to repeat a request.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -5086,13 +5086,13 @@
           "label": "City map service",
           "url": "https://maps8.stlouis-mo.gov/arcgis/rest/services/WARDS/Wards_2020/MapServer/0",
           "format": "ArcGIS map service (JSON)",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "Dataset page, with a shapefile",
           "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=131",
           "format": "Web page with downloads",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -5147,14 +5147,14 @@
           "label": "City map service",
           "url": "https://services6.arcgis.com/HZXbCkpCSqbGd0vK/arcgis/rest/services/STLWD_LSLI__Read_Only_View/FeatureServer/0",
           "format": "ArcGIS feature service (JSON, GeoJSON)",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "City tool for one address",
           "url": "https://www.stlwater.com/resources/get-the-lead-out/",
           "format": "Web page",
           "note": "The best link for a person who wants to check their own home.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -5266,7 +5266,7 @@
           "label": "Map service, 2019",
           "url": "https://gisportal.ers.usda.gov/server/rest/services/FARA/FARA_2019/MapServer",
           "format": "ArcGIS map service (JSON)",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -5327,13 +5327,13 @@
           "label": "Download page (CSV and other formats)",
           "url": "https://usda-snap-retailers-usda-fns.hub.arcgis.com/datasets/8b260f9a10b0459aa441ad8588c2251c/explore",
           "format": "Web page with downloads",
-          "tested": null
+          "tested": "2026-12-25"
         },
         {
           "label": "Stores authorized in the past 20 years",
           "url": "https://www.fna.usda.gov/snap/retailer-locator/data",
           "format": "Zipped CSV, through December 31, 2025",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -5389,7 +5389,7 @@
           "label": "EarthExplorer search",
           "url": "https://earthexplorer.usgs.gov",
           "format": "Web search. Files are cloud-ready GeoTIFF",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -5447,7 +5447,7 @@
           "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/latest-continuous/items",
           "format": "GeoJSON",
           "note": "Add monitoring_location_id, such as USGS-07010000 for the Mississippi River at St. Louis. Some USGS pages still show v0 in the address.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -5504,7 +5504,7 @@
           "label": "Download page",
           "url": "https://download.geoservice.dlr.de/WSF2019/",
           "format": "GeoTIFF",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -5558,7 +5558,7 @@
           "url": "https://hub.worldpop.org",
           "format": "GeoTIFF, by country and year",
           "note": "Belize has its own files.",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
@@ -5615,7 +5615,7 @@
           "label": "Project page",
           "url": "https://xview2.org",
           "format": "Web page. Files are PNG and JSON",
-          "tested": null
+          "tested": "2026-12-25"
         }
       ],
       "access": {
