@@ -3081,15 +3081,10 @@
       "distribution": [
         {
           "@type": "Distribution",
-          "title": "All requests, CSV",
-          "accessURL": "https://www.stlouis-mo.gov/data/upload/data-files/csb.zip",
-          "format": "CSV (zip)"
-        },
-        {
-          "@type": "Distribution",
-          "title": "Dataset page, with a live API",
+          "title": "City dataset page, with a live API",
           "accessURL": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=5",
-          "format": "Web page"
+          "format": "Web page with downloads",
+          "description": "We link to the City's page and not to the file, because the file holds addresses and callers' own words. Use only counts."
         }
       ]
     },
@@ -3365,9 +3360,10 @@
       "distribution": [
         {
           "@type": "Distribution",
-          "title": "All permits, CSV",
-          "accessURL": "https://www.stlouis-mo.gov/data/upload/data-files/occupancy-permits.zip",
-          "format": "CSV (zip)"
+          "title": "City dataset page",
+          "accessURL": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=6",
+          "format": "Web page with downloads",
+          "description": "We link to the City's page and not to the file, because the file holds names of owners and renters. Use only counts."
         }
       ]
     },
@@ -3888,17 +3884,10 @@
       "distribution": [
         {
           "@type": "Distribution",
-          "title": "Short list",
-          "accessURL": "https://www.stlcitypermits.com/API/VacantBuilding/GetVacantBuildingOverview",
-          "format": "JSON",
-          "description": "The City says it can take time and asks people not to repeat the request."
-        },
-        {
-          "@type": "Distribution",
-          "title": "Full list",
-          "accessURL": "https://www.stlcitypermits.com/API/VacantBuilding/GetAllVacantBuildings",
-          "format": "JSON",
-          "description": "Can take up to 5 minutes."
+          "title": "City dataset page",
+          "accessURL": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=108",
+          "format": "Web page with downloads",
+          "description": "We link to the City's page and not to the lists, because a record can name an owner. The lists are slow, and the City asks people not to repeat a request."
         }
       ]
     },

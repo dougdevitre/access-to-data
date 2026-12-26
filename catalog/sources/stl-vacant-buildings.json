@@ -18,17 +18,10 @@
   "home_page": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=108",
   "data": [
     {
-      "label": "Short list",
-      "url": "https://www.stlcitypermits.com/API/VacantBuilding/GetVacantBuildingOverview",
-      "format": "JSON",
-      "note": "The City says it can take time and asks people not to repeat the request.",
-      "tested": null
-    },
-    {
-      "label": "Full list",
-      "url": "https://www.stlcitypermits.com/API/VacantBuilding/GetAllVacantBuildings",
-      "format": "JSON",
-      "note": "Can take up to 5 minutes.",
+      "label": "City dataset page",
+      "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=108",
+      "format": "Web page with downloads",
+      "note": "We link to the City's page and not to the lists, because a record can name an owner. The lists are slow, and the City asks people not to repeat a request.",
       "tested": null
     }
   ],

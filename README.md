@@ -174,7 +174,6 @@ These are search tools and collections, not single datasets. Each dataset inside
 ## How we keep it current
 
 - Once a month, a [link check](.github/workflows/links.yml) opens every link. It puts broken links, moved pages and entries over 90 days old in one issue.
-- It skips the City's vacant building service, because the City asks people not to repeat that request.
 - A link that answers does not prove that the data or the license is unchanged. A person still has to read the page.
 
 ## We link to data. We do not store it
@@ -189,6 +188,11 @@ These are search tools and collections, not single datasets. Each dataset inside
 
 The code and the text of this catalog are under the [MIT license](LICENSE). **That license does not cover the datasets.** Each one keeps its publisher's own license. What we write about a license is our reading of it, not legal advice.
 
-## Suggest a source or an idea
+## Report a mistake or suggest a source
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for sources and the [ideas page](ideas/README.md#add-an-idea) for ideas.
+Open the **Issues** tab and pick a form. Issues are public, so please leave out names, addresses, phone numbers and case numbers.
+
+- **A mistake or a harm:** use "Something is wrong". Tell us which entry and what could happen.
+- **A record about you:** we do not hold any data. Ask the publisher named in the entry to fix or remove it.
+- **A security problem in this repo:** see [SECURITY.md](SECURITY.md).
+- **A new source or idea:** use "Suggest a source", or see [CONTRIBUTING.md](CONTRIBUTING.md) and the [ideas page](ideas/README.md#add-an-idea).

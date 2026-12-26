@@ -16,15 +16,10 @@
   "home_page": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=5",
   "data": [
     {
-      "label": "All requests, CSV",
-      "url": "https://www.stlouis-mo.gov/data/upload/data-files/csb.zip",
-      "format": "CSV (zip)",
-      "tested": null
-    },
-    {
-      "label": "Dataset page, with a live API",
+      "label": "City dataset page, with a live API",
       "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=5",
-      "format": "Web page",
+      "format": "Web page with downloads",
+      "note": "We link to the City's page and not to the file, because the file holds addresses and callers' own words. Use only counts.",
       "tested": null
     }
   ],

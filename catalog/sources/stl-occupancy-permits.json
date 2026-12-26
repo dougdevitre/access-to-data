@@ -18,9 +18,10 @@
   "home_page": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=6",
   "data": [
     {
-      "label": "All permits, CSV",
-      "url": "https://www.stlouis-mo.gov/data/upload/data-files/occupancy-permits.zip",
-      "format": "CSV (zip)",
+      "label": "City dataset page",
+      "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=6",
+      "format": "Web page with downloads",
+      "note": "We link to the City's page and not to the file, because the file holds names of owners and renters. Use only counts.",
       "tested": null
     }
   ],
