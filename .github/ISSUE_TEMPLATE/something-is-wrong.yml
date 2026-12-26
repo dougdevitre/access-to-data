@@ -1,0 +1,49 @@
+name: Something is wrong
+description: A mistake, a broken link, a wrong license, or something that could hurt people.
+title: "Wrong: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This form is public.** Please leave out names, addresses, phone numbers and case numbers, yours or anyone else's.
+
+        **Is it a record about you?** We only link to data and do not hold any. Ask the publisher named in the entry to fix or remove it.
+  - type: input
+    id: entry
+    attributes:
+      label: Which entry or page?
+      placeholder: For example, Farmers markets
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem is it?
+      options:
+        - It could hurt or mislead someone
+        - The license or terms are wrong
+        - A link is broken or goes to the wrong place
+        - The facts are wrong or out of date
+        - The words are hard to understand
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong?
+      description: Tell us what the entry says and what it should say.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Where can we check it?
+      description: A link to the publisher's own page helps the most.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Before you send
+      options:
+        - label: I left out names, addresses, phone numbers and case numbers.
+          required: true

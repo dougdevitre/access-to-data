@@ -1,0 +1,41 @@
+name: Suggest a source
+description: Open data that helps people, with a page we can link to.
+title: "Source: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You do not need to write code. Give us the name and the link, and we can write the entry.
+
+        **This form is public.** Please do not send keys, passwords, or data about people who can be identified.
+  - type: input
+    id: name
+    attributes:
+      label: What is it called?
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the publisher's own page
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: help
+    attributes:
+      label: Who could it help, and how?
+    validations:
+      required: true
+  - type: textarea
+    id: care
+    attributes:
+      label: Could it mislead or hurt someone?
+      description: For example, it holds home addresses, or it is several years old. "I don't know" is fine.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Before you send
+      options:
+        - label: The publisher offers this data to the public, and I included no keys or personal details.
+          required: true

@@ -175,7 +175,7 @@ if (import.meta.main) {
   const { text, needsWork } = report(results, stale, date);
   if (out) writeFileSync(out, `${text}\n`);
   else console.log(text);
-  for (const r of results) if (r.outcome !== 'ok') console.log(`${r.outcome}: ${r.target.url} ${r.detail}`);
+  for (const r of results) console.log(`${r.outcome}: ${r.target.url} ${r.detail}`);
   if (process.env['GITHUB_OUTPUT']) writeFileSync(process.env['GITHUB_OUTPUT'], `needs_work=${needsWork}\n`, { flag: 'a' });
   console.log(text.split('\n')[0]);
 }

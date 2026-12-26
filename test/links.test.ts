@@ -32,6 +32,10 @@ describe('which links are checked', () => {
     assert.deepEqual(chosen(entries, ['catalog/sources/fdic-bank-branches.json']).map((e) => e.source.id), ['fdic-bank-branches']);
     assert.deepEqual(chosen(entries, ['none']), []);
   });
+  test('City files that hold names of residents or owners are linked by page, not by file', () => {
+    const urls = catalogTargets(readEntries().map((e) => e.source)).map((t) => t.url).join(' ');
+    for (const file of ['occupancy-permits.zip', 'csb.zip', 'API/VacantBuilding']) assert.ok(!urls.includes(file), file);
+  });
   test('web links on a page, and not links inside the repo', () => {
     assert.deepEqual(pageTargets('a.md', '[x](https://example.org/a) [y](README.md) [z](http://example.org)').map((t) => t.url), ['https://example.org/a']);
   });
@@ -95,10 +99,8 @@ describe('how links are opened', () => {
   });
   test('the vacant building service is never asked, because the City asks people not to repeat it', async () => {
     const { calls, fetchImpl } = web(() => say(200));
-    const urls = joined(catalogTargets(readEntries().map((e) => e.source).filter((s) => s.id === 'stl-vacant-buildings'))).filter((t) => t.kind === 'data');
-    const results = await checkAll(urls, fetchImpl, 0);
-    assert.ok(results.length > 0);
-    assert.ok(results.every((r) => r.outcome === 'skipped'));
+    const [result] = await checkAll([target('https://www.stlcitypermits.com/API/VacantBuilding/GetAllVacantBuildings', 'data')], fetchImpl, 0);
+    assert.equal(result!.outcome, 'skipped');
     assert.deepEqual(calls, []);
   });
 });
