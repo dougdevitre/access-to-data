@@ -20,7 +20,7 @@
       "label": "Dataset page (API)",
       "url": "https://data-api.globalforestwatch.org/dataset/umd_tree_cover_loss",
       "format": "JSON",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

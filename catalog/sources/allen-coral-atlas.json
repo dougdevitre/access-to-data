@@ -20,7 +20,7 @@
       "label": "Atlas and downloads",
       "url": "https://allencoralatlas.org/atlas",
       "format": "Web map. Files are GeoJSON or GeoTIFF",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

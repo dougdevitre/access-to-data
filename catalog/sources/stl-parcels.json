@@ -22,13 +22,13 @@
       "url": "https://maps8.stlouis-mo.gov/arcgis/rest/services/ASSESSOR/Assessor_Public_Parcels/MapServer/11",
       "format": "ArcGIS map service (JSON)",
       "note": "Ask the service for counts by area, so you never download names.",
-      "tested": null
+      "tested": "2026-12-25"
     },
     {
       "label": "Yearly files",
       "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=82",
       "format": "Web page with downloads",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

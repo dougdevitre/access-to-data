@@ -20,7 +20,7 @@
       "label": "Project page",
       "url": "https://hls.gsfc.nasa.gov",
       "format": "Web page. Files are cloud-ready GeoTIFF",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

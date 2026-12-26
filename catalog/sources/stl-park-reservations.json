@@ -19,13 +19,13 @@
       "label": "City map service",
       "url": "https://maps9.stlouis-mo.gov/arcgis/rest/services/PARKS/Reservable_Park_Amenities/MapServer/0",
       "format": "ArcGIS map service (JSON)",
-      "tested": null
+      "tested": "2026-12-25"
     },
     {
       "label": "City list",
       "url": "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/rentable-amenities.cfm",
       "format": "Web page",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

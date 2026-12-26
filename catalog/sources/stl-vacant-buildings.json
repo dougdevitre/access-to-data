@@ -22,7 +22,7 @@
       "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=108",
       "format": "Web page with downloads",
       "note": "We link to the City's page and not to the lists, because a record can name an owner. The lists are slow, and the City asks people not to repeat a request.",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

@@ -20,7 +20,7 @@
       "url": "https://github.com/microsoft/GlobalMLBuildingFootprints",
       "format": "Web page. Files are GeoJSON lines, by country",
       "note": "The index address changes with each release, so read it from this page.",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

@@ -20,7 +20,7 @@
       "url": "https://lehd.ces.census.gov/data/lodes/LODES8/",
       "format": "CSV (gzip)",
       "note": "\"wac\" files count jobs at the workplace, \"rac\" files at the worker's home, and \"od\" files link the two.",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

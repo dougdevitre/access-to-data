@@ -20,14 +20,14 @@
       "label": "City map service",
       "url": "https://services6.arcgis.com/HZXbCkpCSqbGd0vK/arcgis/rest/services/STLWD_LSLI__Read_Only_View/FeatureServer/0",
       "format": "ArcGIS feature service (JSON, GeoJSON)",
-      "tested": null
+      "tested": "2026-12-25"
     },
     {
       "label": "City tool for one address",
       "url": "https://www.stlwater.com/resources/get-the-lead-out/",
       "format": "Web page",
       "note": "The best link for a person who wants to check their own home.",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

@@ -19,7 +19,7 @@
       "label": "Dataset page",
       "url": "https://data.humdata.org/dataset/kontur-population-dataset",
       "format": "GeoPackage (zipped)",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

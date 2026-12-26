@@ -27,7 +27,7 @@
       "label": "Download page",
       "url": "https://afdc.energy.gov/data_download",
       "format": "Web page with downloads",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

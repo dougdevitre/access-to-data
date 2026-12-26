@@ -21,13 +21,13 @@
       "url": "https://services6.arcgis.com/HZXbCkpCSqbGd0vK/ArcGIS/rest/services/PlanSTL_PLANET/FeatureServer",
       "format": "ArcGIS feature service (JSON, GeoJSON)",
       "note": "The service holds many layers. Find the two you need by name.",
-      "tested": null
+      "tested": "2026-12-25"
     },
     {
       "label": "City page, with hours and closures",
       "url": "https://www.stlouis-mo.gov/government/departments/parks/recreation/centers/index.cfm",
       "format": "Web page",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

@@ -21,13 +21,13 @@
       "url": "https://static.stlouis-mo.gov/open-data/ASSESSOR/sales_history/public-sales-history-2026.csv",
       "format": "CSV",
       "note": "Change the year in the address for other years.",
-      "tested": null
+      "tested": "2026-12-25"
     },
     {
       "label": "Dataset page",
       "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=31",
       "format": "Web page",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

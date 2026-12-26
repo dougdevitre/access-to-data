@@ -22,20 +22,20 @@
       "url": "https://static.stlouis-mo.gov/open-data/SLDC/REAL-ESTATE/LRA_INVENTORY.csv",
       "format": "CSV",
       "note": "Leaves out property that was sold or retired.",
-      "tested": null
+      "tested": "2026-12-25"
     },
     {
       "label": "Land bank map service",
       "url": "https://maps9.stlouis-mo.gov/arcgis/rest/services/SLDC/Available_LRA_Real_Estate/MapServer/0",
       "format": "ArcGIS map service (JSON)",
-      "tested": null,
+      "tested": "2026-12-25",
       "note": "The City says this holds property that is available and property that is not. Keep only rows with the status \"Available\"."
     },
     {
       "label": "For sale, download page",
       "url": "https://www.stlouis-mo.gov/data/datasets/distribution.cfm?id=146",
       "format": "CSV",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

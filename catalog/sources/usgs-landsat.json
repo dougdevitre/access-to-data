@@ -20,7 +20,7 @@
       "label": "EarthExplorer search",
       "url": "https://earthexplorer.usgs.gov",
       "format": "Web search. Files are cloud-ready GeoTIFF",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

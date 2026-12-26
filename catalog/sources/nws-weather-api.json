@@ -21,14 +21,14 @@
       "url": "https://api.weather.gov/alerts/active?area=MO",
       "format": "GeoJSON",
       "note": "Change MO to another state's two-letter code.",
-      "tested": null
+      "tested": "2026-12-25"
     },
     {
       "label": "Forecast lookup for a point",
       "url": "https://api.weather.gov/points/38.627,-90.1994",
       "format": "GeoJSON",
       "note": "This example is downtown St. Louis. The answer holds the address of that place's forecast. Ask for that address next.",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

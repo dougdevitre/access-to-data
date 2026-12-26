@@ -20,7 +20,7 @@
       "label": "Map service, 2019",
       "url": "https://gisportal.ers.usda.gov/server/rest/services/FARA/FARA_2019/MapServer",
       "format": "ArcGIS map service (JSON)",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

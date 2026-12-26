@@ -20,13 +20,13 @@
       "url": "https://maps9.stlouis-mo.gov/arcgis/rest/services/FORESTRY/FORESTRY_TREES/MapServer/0",
       "format": "ArcGIS map service (JSON)",
       "note": "Layer 4 holds Forest Park's trees.",
-      "tested": null
+      "tested": "2026-12-25"
     },
     {
       "label": "Dataset page",
       "url": "https://www.stlouis-mo.gov/data/datasets/dataset.cfm?id=121",
       "format": "Web page with downloads",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

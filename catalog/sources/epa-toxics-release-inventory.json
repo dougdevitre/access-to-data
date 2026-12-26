@@ -21,7 +21,7 @@
       "url": "https://data.epa.gov/efservice/downloads/tri/mv_tri_basic_download/2023_MO/csv",
       "format": "CSV",
       "note": "Change the year and the state letters in the address.",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

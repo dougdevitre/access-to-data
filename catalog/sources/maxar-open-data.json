@@ -21,14 +21,14 @@
       "url": "https://registry.opendata.aws/vantor-open-data/",
       "format": "Web page. Files are cloud-ready GeoTIFF",
       "note": "You do not need an AWS account.",
-      "tested": null
+      "tested": "2026-12-25"
     },
     {
       "label": "Older images: AWS open data page, with file addresses",
       "url": "https://registry.opendata.aws/maxar-open-data",
       "format": "Web page. Files are cloud-ready GeoTIFF tiles",
       "note": "Some older images may move to the newer set.",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

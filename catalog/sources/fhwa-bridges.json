@@ -19,14 +19,14 @@
       "label": "Map service",
       "url": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Bridge_Inventory/FeatureServer/0",
       "format": "ArcGIS feature service (JSON)",
-      "tested": null
+      "tested": "2026-12-25"
     },
     {
       "label": "All bridges, CSV",
       "url": "https://data.transportation.gov/api/v3/views/pced-83j4/export.csv?accessType=DOWNLOAD",
       "format": "CSV",
       "note": "A large file with every bridge in the country.",
-      "tested": null
+      "tested": "2026-12-25"
     },
     {
       "label": "Yearly files",

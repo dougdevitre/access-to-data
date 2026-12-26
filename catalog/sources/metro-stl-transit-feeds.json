@@ -4,16 +4,46 @@
   "name": "Metro Transit schedules and live feeds, St. Louis",
   "summary": "Bus and MetroLink stops, routes and schedules for the St. Louis area, plus live trip updates, vehicle positions and service alerts.",
   "publisher": "Metro Transit (Bi-State Development)",
-  "topics": ["transit"],
-  "coverage": { "level": "region", "places": ["St. Louis region, Missouri and Illinois"] },
+  "topics": [
+    "transit"
+  ],
+  "coverage": {
+    "level": "region",
+    "places": [
+      "St. Louis region, Missouri and Illinois"
+    ]
+  },
   "home_page": "https://www.metrostlouis.org/developer-resources",
   "data": [
-    { "label": "Schedules, stops and routes", "url": "https://www.metrostlouis.org/Transit/google_transit.zip", "format": "GTFS (zipped CSV files)", "tested": null },
-    { "label": "Live trip updates", "url": "https://www.metrostlouis.org/RealTimeData/StlRealTimeTrips.pb", "format": "GTFS Realtime (protocol buffer)", "tested": null },
-    { "label": "Live vehicle positions", "url": "https://www.metrostlouis.org/RealTimeData/StlRealTimeVehicles.pb", "format": "GTFS Realtime (protocol buffer)", "tested": null },
-    { "label": "Live service alerts", "url": "https://www.metrostlouis.org/RealTimeData/StlRealTimeAlerts.pb", "format": "GTFS Realtime (protocol buffer)", "tested": null }
+    {
+      "label": "Schedules, stops and routes",
+      "url": "https://www.metrostlouis.org/Transit/google_transit.zip",
+      "format": "GTFS (zipped CSV files)",
+      "tested": "2026-12-25"
+    },
+    {
+      "label": "Live trip updates",
+      "url": "https://www.metrostlouis.org/RealTimeData/StlRealTimeTrips.pb",
+      "format": "GTFS Realtime (protocol buffer)",
+      "tested": "2026-12-25"
+    },
+    {
+      "label": "Live vehicle positions",
+      "url": "https://www.metrostlouis.org/RealTimeData/StlRealTimeVehicles.pb",
+      "format": "GTFS Realtime (protocol buffer)",
+      "tested": "2026-12-25"
+    },
+    {
+      "label": "Live service alerts",
+      "url": "https://www.metrostlouis.org/RealTimeData/StlRealTimeAlerts.pb",
+      "format": "GTFS Realtime (protocol buffer)",
+      "tested": "2026-12-25"
+    }
   ],
-  "access": { "kind": "open", "note": "Downloading a feed means you accept the terms on the home page." },
+  "access": {
+    "kind": "open",
+    "note": "Downloading a feed means you accept the terms on the home page."
+  },
   "license": {
     "name": "Metro Transit developer terms of use",
     "url": "https://www.metrostlouis.org/developer-resources",
@@ -21,15 +51,23 @@
     "commercial_use": "conditions",
     "note": "The terms allow use, copying and sharing, but Metro can change or end them at any time. They do not mention commercial use. Metro's logos and trademarks need its approval."
   },
-  "credit": { "text": "Schedule and live data: Metro Transit, St. Louis. Not affiliated with or endorsed by Metro.", "required": false },
+  "credit": {
+    "text": "Schedule and live data: Metro Transit, St. Louis. Not affiliated with or endorsed by Metro.",
+    "required": false
+  },
   "trust_level": "official_record",
   "updates": "not_stated",
   "care_note": "A stop nearby does not mean a bus comes often. Check how many trips serve the stop before you call a place easy to reach.",
-  "personal_data": { "level": "none", "note": "Stops, routes, vehicles and times only." },
+  "personal_data": {
+    "level": "none",
+    "note": "Stops, routes, vehicles and times only."
+  },
   "checked": {
     "date": "2026-12-25",
     "method": "ai_reader",
-    "pages": ["https://www.metrostlouis.org/developer-resources"],
+    "pages": [
+      "https://www.metrostlouis.org/developer-resources"
+    ],
     "note": "The feed addresses are copied from this page. The feeds were not downloaded."
   }
 }

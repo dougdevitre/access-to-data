@@ -22,7 +22,7 @@
       "url": "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer",
       "format": "ArcGIS map service (JSON)",
       "note": "Find the \"Flood Hazard Zones\" layer by its name. Detailed layers show only when you zoom in past 1:50,000.",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

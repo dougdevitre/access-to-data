@@ -21,7 +21,7 @@
       "url": "https://www.fema.gov/api/open/v3/NfipClaims",
       "format": "JSON and CSV",
       "note": "Millions of rows. Ask for one state or county at a time.",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

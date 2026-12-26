@@ -20,7 +20,7 @@
       "label": "Earth Engine page",
       "url": "https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1",
       "format": "Earth Engine collection",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

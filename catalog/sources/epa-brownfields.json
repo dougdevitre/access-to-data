@@ -21,7 +21,7 @@
       "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Cleanups_in_my_Community_Sites/FeatureServer/0",
       "format": "ArcGIS feature service (JSON)",
       "note": "This layer holds several cleanup programs. Use its grant markers to pick out Brownfields properties.",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

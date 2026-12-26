@@ -20,13 +20,13 @@
       "label": "Download page: Health Center Service Delivery and Look-Alike Sites",
       "url": "https://data.hrsa.gov/data/download",
       "format": "CSV and Excel",
-      "tested": null
+      "tested": "2026-12-25"
     },
     {
       "label": "Map service",
       "url": "https://gisportal.hrsa.gov/server/rest/services/HealthCareFacilities/PrimaryHealthCareFacilities_FS/MapServer/0",
       "format": "ArcGIS map service (JSON)",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

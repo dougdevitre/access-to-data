@@ -20,7 +20,7 @@
       "label": "Dataset page",
       "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc",
       "format": "Web page. Files are cloud-ready GeoTIFF",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {
