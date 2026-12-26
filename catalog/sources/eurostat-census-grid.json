@@ -19,7 +19,7 @@
       "label": "Download page",
       "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/population-distribution/population-grids",
       "format": "CSV, GeoPackage and raster (zip)",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

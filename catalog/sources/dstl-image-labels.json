@@ -19,7 +19,7 @@
       "label": "Contest page",
       "url": "https://www.kaggle.com/c/dstl-satellite-imagery-feature-detection",
       "format": "Web page. Files are GeoTIFF and CSV",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

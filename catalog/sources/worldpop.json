@@ -20,7 +20,7 @@
       "url": "https://hub.worldpop.org",
       "format": "GeoTIFF, by country and year",
       "note": "Belize has its own files.",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

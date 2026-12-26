@@ -19,7 +19,7 @@
       "label": "Page with the monthly files",
       "url": "https://slmpd.org/stats/",
       "format": "Web page with CSV files",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

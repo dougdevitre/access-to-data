@@ -27,7 +27,7 @@
       "label": "House districts",
       "url": "https://gis.mo.gov/arcgis/rest/services/LEGIS/StateHouseDistricts/MapServer",
       "format": "ArcGIS map service (JSON, GeoJSON)",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

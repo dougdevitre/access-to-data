@@ -19,7 +19,7 @@
       "label": "Project page",
       "url": "https://github.com/zhu-xlab/GlobalBuildingAtlas",
       "format": "Web page. Files are GeoJSON and GeoTIFF",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

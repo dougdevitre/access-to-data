@@ -20,7 +20,7 @@
       "label": "Download page",
       "url": "https://global-surface-water.appspot.com/download",
       "format": "GeoTIFF",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

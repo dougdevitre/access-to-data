@@ -20,7 +20,7 @@
       "label": "Dataset page",
       "url": "https://csc.lsu.edu/~saikat/deepsat/",
       "format": "MATLAB files",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

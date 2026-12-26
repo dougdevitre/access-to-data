@@ -20,7 +20,7 @@
       "label": "List of emergencies",
       "url": "https://mapping.emergency.copernicus.eu",
       "format": "Web page. Files are PDF, vector and GeoTIFF",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

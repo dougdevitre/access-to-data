@@ -20,13 +20,13 @@
       "label": "City-area measures, map service",
       "url": "https://enviroatlas.epa.gov/arcgis/rest/services/Communities/Community_BGmetrics/MapServer",
       "format": "ArcGIS map service (JSON)",
-      "tested": null
+      "tested": "2026-12-25"
     },
     {
       "label": "Download page",
       "url": "https://www.epa.gov/enviroatlas/forms/enviroatlas-data-download",
       "format": "Web page with downloads",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

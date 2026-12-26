@@ -22,7 +22,7 @@
       "url": "https://gis.mo.gov/arcgis/rest/services/DHSS/WIC/MapServer",
       "format": "ArcGIS map service (JSON, GeoJSON)",
       "note": "Returns up to 2,000 records per request.",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

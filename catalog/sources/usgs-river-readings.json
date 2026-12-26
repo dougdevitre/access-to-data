@@ -21,7 +21,7 @@
       "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/latest-continuous/items",
       "format": "GeoJSON",
       "note": "Add monitoring_location_id, such as USGS-07010000 for the Mississippi River at St. Louis. Some USGS pages still show v0 in the address.",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

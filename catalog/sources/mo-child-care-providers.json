@@ -21,14 +21,14 @@
       "url": "https://dese.mo.gov/childhood/child-care/find-care",
       "format": "Web page with downloads",
       "note": "Read the link from this page each time, because the file's address changes with each release.",
-      "tested": null
+      "tested": "2026-12-25"
     },
     {
       "label": "Search page for families",
       "url": "https://healthapps.dhss.mo.gov/childcaresearch/",
       "format": "Web page",
       "note": "The best link for a family looking for care.",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

@@ -20,7 +20,7 @@
       "label": "Data access page",
       "url": "https://esa-worldcover.org/en/data-access",
       "format": "Web page. Files are cloud-ready GeoTIFF",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

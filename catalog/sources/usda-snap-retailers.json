@@ -4,8 +4,16 @@
   "name": "Stores that accept SNAP",
   "summary": "Stores and markets across the United States that are authorized to accept SNAP benefits, with name, address, kind of store and map point.",
   "publisher": "USDA Food and Nutrition Administration",
-  "topics": ["food", "benefits"],
-  "coverage": { "level": "country", "places": ["United States"] },
+  "topics": [
+    "food",
+    "benefits"
+  ],
+  "coverage": {
+    "level": "country",
+    "places": [
+      "United States"
+    ]
+  },
   "home_page": "https://www.fna.usda.gov/snap/retailer-locator",
   "data": [
     {
@@ -19,16 +27,18 @@
       "label": "Download page (CSV and other formats)",
       "url": "https://usda-snap-retailers-usda-fns.hub.arcgis.com/datasets/8b260f9a10b0459aa441ad8588c2251c/explore",
       "format": "Web page with downloads",
-      "tested": null
+      "tested": "2026-12-25"
     },
     {
       "label": "Stores authorized in the past 20 years",
       "url": "https://www.fna.usda.gov/snap/retailer-locator/data",
       "format": "Zipped CSV, through December 31, 2025",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
-  "access": { "kind": "open" },
+  "access": {
+    "kind": "open"
+  },
   "license": {
     "name": "Creative Commons Attribution 4.0, as listed on data.gov",
     "url": "https://catalog.data.gov/dataset/snap-retail-locator",
@@ -36,11 +46,17 @@
     "commercial_use": "yes",
     "note": "The publisher's own page states no license. The data.gov listing names CC BY 4.0, but it describes an older version of the locator and was last changed in 2014."
   },
-  "credit": { "text": "Source: USDA Food and Nutrition Administration, SNAP Retailer Locator", "required": true },
+  "credit": {
+    "text": "Source: USDA Food and Nutrition Administration, SNAP Retailer Locator",
+    "required": true
+  },
   "trust_level": "official_record",
   "updates": "not_stated",
   "care_note": "A store on the list is authorized to accept SNAP. That does not mean it is open today or sells fresh food. Tell people to call first.",
-  "personal_data": { "level": "places", "note": "Business names and addresses. A few small sellers may use a home address." },
+  "personal_data": {
+    "level": "places",
+    "note": "Business names and addresses. A few small sellers may use a home address."
+  },
   "checked": {
     "date": "2026-12-25",
     "method": "ai_reader",

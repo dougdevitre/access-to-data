@@ -20,13 +20,13 @@
       "label": "Data portal",
       "url": "https://remotesensingdata.gov.scot",
       "format": "Web page. Files are LAS and GeoTIFF",
-      "tested": null
+      "tested": "2026-12-25"
     },
     {
       "label": "AWS open data page",
       "url": "https://registry.opendata.aws/scottish-lidar/",
       "format": "Web page",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

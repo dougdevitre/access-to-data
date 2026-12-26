@@ -21,7 +21,7 @@
       "url": "https://registry.opendata.aws/sentinel-2-l2a-cogs/",
       "format": "Web page. Files are cloud-ready GeoTIFF",
       "note": "You do not need an AWS account to list the files.",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

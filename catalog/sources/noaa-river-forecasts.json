@@ -22,7 +22,7 @@
       "url": "https://api.water.noaa.gov/nwps/v1/gauges/EADM7",
       "format": "JSON",
       "note": "EADM7 is the Mississippi River at St. Louis. The guide to every request is at api.water.noaa.gov/nwps/v1/docs.",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

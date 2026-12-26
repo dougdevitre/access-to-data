@@ -20,13 +20,13 @@
       "label": "Whole country, JSON",
       "url": "https://s3foa.s3.us-east-1.amazonaws.com/HS_Service_Locations.json",
       "format": "JSON",
-      "tested": null
+      "tested": "2026-12-25"
     },
     {
       "label": "Whole country, CSV",
       "url": "https://s3foa.s3.us-east-1.amazonaws.com/HS_Service_Locations.csv",
       "format": "CSV",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {

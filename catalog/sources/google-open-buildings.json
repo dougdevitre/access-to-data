@@ -22,14 +22,14 @@
       "label": "Download page",
       "url": "https://researchsites.withgoogle.com/open-buildings/download",
       "format": "Web page. Files are CSV",
-      "tested": null
+      "tested": "2026-12-25"
     },
     {
       "label": "Files by country",
       "url": "https://data.humdata.org/organization/google-open-buildings",
       "format": "Web page with downloads",
       "note": "Only about 20 countries are listed here.",
-      "tested": null
+      "tested": "2026-12-25"
     }
   ],
   "access": {
